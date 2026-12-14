@@ -57,6 +57,18 @@ tasks:
       - pbpaste > config/glove80.keymap
       - git diff --stat -- config/glove80.keymap
 
+  docs:
+    desc: Regenerate docs/keymap.md, the per-layer reference by physical keycap
+    sources:
+      - config/layout.json
+      - config/keycaps.json
+      - config/info.json
+      - scripts/keymap-reference.py
+    generates:
+      - docs/keymap.md
+    cmds:
+      - python3 scripts/keymap-reference.py
+
   clean:
     desc: Remove build output
     cmds:

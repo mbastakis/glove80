@@ -1,0 +1,21 @@
+{
+  "description": "The legend printed on each physical keycap, by key position (see docs/keyboard.jpg). These are MoErgo's stock keycaps, laid out as the Factory layer.",
+  "legends": [
+    "F1", "F2", "F3", "F4", "F5",
+    "F6", "F7", "F8", "F9", "F10",
+    "=", "1", "2", "3", "4", "5",
+    "6", "7", "8", "9", "0", "-",
+    "Tab", "Q", "W", "E", "R", "T",
+    "Y", "U", "I", "O", "P", "\\",
+    "Esc", "A", "S", "D", "F", "G",
+    "H", "J", "K", "L", ";", "'",
+    "`", "Z", "X", "C", "V", "B",
+    "Shift (L thumb)", "Control (L thumb)", "Layer (L thumb)",
+    "System (R thumb)", "Control (R thumb)", "Shift (R thumb)",
+    "N", "M", ",", ".", "/", "PgUp",
+    "MoErgo logo (L)", "Home", "End", "←", "→",
+    "Bksp (L thumb)", "Delete (L thumb)", "Alt (L thumb)",
+    "Alt (R thumb)", "Enter (R thumb)", "Space (R thumb)",
+    "↑", "↓", "[", "]", "PgDn"
+  ]
+}
