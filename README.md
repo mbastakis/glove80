@@ -20,13 +20,25 @@ Needs Docker (Colima) and [go-task](https://taskfile.dev).
 
 ```sh
 task build          # build/glove80.uf2
-task flash          # build, then flash the left half, then the right
+task flash          # build, then flash the right half, then the left
 task flash -- left  # one half only
 ```
 
-`task flash` waits for each half to appear as a USB drive. Connect the half
-over USB, hold Magic and press the outermost home-row key on that half. It
-reboots by itself when the copy ends.
+`task flash` waits for each half to appear as a USB drive, then copies the
+firmware to it. Plugging in USB is not enough: the half must be in bootloader
+mode. Connect it over USB, then either:
+
+- with the keyboard on, hold Magic and press the outermost home-row key on that
+  half, or
+- switch that half off, hold its C6R6 + C3R3 keys (left: Magic + E, right:
+  PgDn + I on the default layout) and switch it on. This works even when the
+  halves can't talk to each other.
+
+The half reboots by itself when the copy ends. The right half goes first,
+because the Magic shortcut needs both halves on the same firmware.
+
+If the halves don't connect to each other after a firmware version change, do
+MoErgo's configuration factory reset and re-pair them.
 
 The first build takes a while because it builds the image and fetches the
 toolchain. Later builds reuse the image and take a couple of minutes.
