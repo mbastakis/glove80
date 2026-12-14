@@ -2,7 +2,13 @@ version: "3"
 
 vars:
   IMAGE: glove80-zmk-builder
-  ZMK_REF: v26.09
+  # PR36 per-key RGB community build (v26.09 + per-layer lighting), the exact
+  # commit MoErgo's Layout Editor builds as community.pr36.per-key-rgb.
+  # For the stable release: ZMK_REPO https://github.com/moergo-sc/zmk, ZMK_REF v26.09.
+  ZMK_REPO: https://github.com/darknao/zmk
+  ZMK_REF: 22d6941d055bf05f006c9d4d7088e9564d31ba3a
+  IMAGE_TAG:
+    sh: echo "{{.ZMK_REF}}" | cut -c1-12
   FIRMWARE: build/glove80.uf2
   LAYOUT_UUID: 446f48b8-a21c-41dc-acec-89a60e99514b
 
@@ -16,9 +22,9 @@ tasks:
     sources:
       - Dockerfile
     status:
-      - docker image inspect {{.IMAGE}}:{{.ZMK_REF}} >/dev/null 2>&1
+      - docker image inspect {{.IMAGE}}:{{.IMAGE_TAG}} >/dev/null 2>&1
     cmds:
-      - docker build --build-arg ZMK_REF={{.ZMK_REF}} -t {{.IMAGE}}:{{.ZMK_REF}} .
+      - docker build --build-arg ZMK_REPO={{.ZMK_REPO}} --build-arg ZMK_REF={{.ZMK_REF}} -t {{.IMAGE}}:{{.IMAGE_TAG}} .
 
   build:
     desc: Build build/glove80.uf2 from config/
@@ -28,6 +34,7 @@ tasks:
       - config/glove80.conf
       - config/default.nix
       - Dockerfile
+      - Taskfile.yml
     generates:
       - "{{.FIRMWARE}}"
     cmds:
@@ -36,7 +43,7 @@ tasks:
         docker run --rm
         -v "$PWD:/config:ro" -v "$PWD/build:/out"
         -e UID="$(id -u)" -e GID="$(id -g)"
-        {{.IMAGE}}:{{.ZMK_REF}}
+        {{.IMAGE}}:{{.IMAGE_TAG}}
       - ls -lh {{.FIRMWARE}}
 
   flash:
@@ -68,6 +75,30 @@ tasks:
       - docs/keymap.md
     cmds:
       - python3 scripts/keymap-reference.py
+
+  draw:
+    desc: Draw docs/layers/*.svg, one diagram per layer with keymap-drawer
+    sources:
+      - config/glove80.keymap
+      - config/keycaps.json
+      - config/keymap-drawer.yaml
+      - scripts/draw.sh
+      - scripts/add-keycap-legends.py
+    generates:
+      - docs/layers/*.svg
+    cmds:
+      - mkdir -p docs/layers
+      - scripts/draw.sh
+
+  lighting:
+    desc: Write the per-key lighting into the keymap from config/lighting.json
+    cmds:
+      - python3 scripts/lighting.py
+
+  firmware:check:
+    desc: Say whether MoErgo offers firmware newer than the one we build
+    cmds:
+      - python3 scripts/check-firmware.py {{.ZMK_REF}}
 
   clean:
     desc: Remove build output

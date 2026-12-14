@@ -1,5 +1,8 @@
 FROM nixpkgs/nix:nixos-23.11
 
+# The ZMK source to build against: MoErgo's fork, or a fork carrying a
+# community build (see ZMK_REPO and ZMK_REF in Taskfile.yml).
+ARG ZMK_REPO=https://github.com/moergo-sc/zmk
 ARG ZMK_REF=v26.09
 
 ENV PATH=/root/.nix-profile/bin:/usr/bin:/bin
@@ -8,15 +11,17 @@ RUN <<EOF
     set -euo pipefail
     nix-env -iA cachix -f https://cachix.org/api/v1/install
     cachix use moergo-glove80-zmk-dev
-    git clone --depth 1 --branch "${ZMK_REF}" https://github.com/moergo-sc/zmk /src
+    git init -q /src
     cd /src
+    git fetch -q --depth 1 "${ZMK_REPO}" "${ZMK_REF}"
+    git checkout -q FETCH_HEAD
     nix-shell --run true -A zmk ./default.nix
 EOF
 
 COPY --chmod=755 <<EOF /bin/entrypoint.sh
 #!/usr/bin/env bash
 set -euo pipefail
-echo "Building Glove80 firmware with moergo-sc/zmk ${ZMK_REF}" >&2
+echo "Building Glove80 firmware with ${ZMK_REPO} ${ZMK_REF}" >&2
 nix-build /config/config --arg firmware 'import /src/default.nix {}' -j2 -o /tmp/combined --show-trace
 install -o "\$UID" -g "\$GID" /tmp/combined/glove80.uf2 /out/glove80.uf2
 EOF

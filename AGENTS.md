@@ -14,6 +14,8 @@ left thumb's lower row". Never name a key by what it types in a layer.
 
 - `docs/keymap.md` lists every layer's bindings by keycap legend and ZMK
   position, and says which keys reach each layer. Look up answers there.
+- `docs/layers/<Layer>.svg` draws each layer. `docs/tuning.md` maps typing
+  problems to keymap settings.
 - `config/keycaps.json` maps each key position (0-79, the order of
   `config/info.json` and of every layer in `config/layout.json`) to its legend.
   Update it if the owner changes keycaps.
@@ -25,5 +27,10 @@ left thumb's lower row". Never name a key by what it types in a layer.
 
 `config/glove80.keymap` is what the firmware is built from. `config/layout.json`
 is the Layout Editor's copy of the same layout and feeds `docs/keymap.md`. When
-you change the keymap, make the same change in both, run `task docs`, and
-commit `docs/keymap.md`.
+you change the keymap, make the same change in both, run `task docs` and
+`task draw`, and commit `docs/`.
+
+Per-key lighting is generated: edit `config/lighting.json` and run
+`task lighting`, never the `underglow-layer` block it writes. Layer colours
+follow each layer's active keys, so rerun `task lighting` after any keymap
+change. The README's Lighting section is the owner's legend; keep it in step.

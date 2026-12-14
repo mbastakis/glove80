@@ -1,0 +1,50 @@
+# keymap-drawer settings for `task draw`.
+# https://github.com/caksoylar/keymap-drawer/blob/main/CONFIGURATION.md
+parse_config:
+  preprocess: true
+  skip_binding_parsing: false
+  raw_binding_map:
+    "&magic LAYER_Magic 0": { t: Magic, h: hold }
+    "&bootloader": Flash
+    "&sys_reset": Reset
+    "&reset": Reset
+    "&rgb_ug_status_macro": Status
+    "&bt BT_CLR": Clear BT
+    "&bt BT_CLR_ALL": Clear all BT
+    "&bt_0": BT 1
+    "&bt_1": BT 2
+    "&bt_2": BT 3
+    "&bt_3": BT 4
+    "&out OUT_USB": USB
+    "&rgb_ug RGB_TOG": Light on/off
+    "&rgb_ug RGB_EFF": Effect +
+    "&rgb_ug RGB_EFR": Effect -
+    "&rgb_ug RGB_BRI": Bright +
+    "&rgb_ug RGB_BRD": Bright -
+    "&rgb_ug RGB_HUI": Hue +
+    "&rgb_ug RGB_HUD": Hue -
+    "&rgb_ug RGB_SAI": Sat +
+    "&rgb_ug RGB_SAD": Sat -
+    "&rgb_ug RGB_SPI": Speed +
+    "&rgb_ug RGB_SPD": Speed -
+    "&select_line_right": Select line
+    "&select_word_right": Select word
+    "&extend_line_right": Extend line
+    "&extend_word_right": Extend word
+    "&select_none": Select none
+    "&dot_dot": ".."
+  zmk_keycode_map:
+    _HOME: Home
+    _END: End
+    _LOCK: Lock
+    _SLEEP: Sleep
+    _POWER: Power
+draw_config:
+  key_w: 72
+  key_h: 64
+  shrink_wide_legends: 7
+  dark_mode: auto
+  draw_key_sides: true
+  svg_extra_style: |
+    /* Printed keycap legend in the top-left corner, small and faint */
+    text.tl { font-size: 9px; fill: #8a8f98; }

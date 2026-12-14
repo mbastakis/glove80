@@ -1,0 +1,247 @@
+{
+  "description": "Per-key lighting, applied by `task lighting`. Colours are RRGGBB hex; the firmware scales them by the brightness set with Magic + R / F. Key numbers are positions 0-79 (see config/keycaps.json).",
+  "colors": {
+    "Cursor": "0000FF",
+    "Number": "FF8000",
+    "Function": "FFFF00",
+    "Symbol": "00FF00",
+    "Symbol_Dvorak": "00FF00",
+    "Mouse": "FF80BF",
+    "MouseSlow": "FF7C4D",
+    "MouseFast": "FFD900",
+    "MouseWarp": "80FF00",
+    "System": "FF0000",
+    "World": "00FFFF",
+    "Emoji": "FF00FF",
+    "Gaming": "7A00FF",
+    "Factory": "FFFFFF",
+    "Lower": "6B1FCE"
+  },
+  "badge": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "base": {
+    "layers": [
+      "QWERTY",
+      "Dvorak",
+      "Typing"
+    ],
+    "home_row_mods": {
+      "layers": [
+        "QWERTY",
+        "Dvorak"
+      ],
+      "keys": {
+        "35": "400040",
+        "36": "004040",
+        "37": "004000",
+        "38": "404000",
+        "44": "400040",
+        "43": "004040",
+        "42": "004000",
+        "41": "404000"
+      }
+    },
+    "battery": {
+      "color": "00FF00",
+      "warn_color": "FFFF00",
+      "warn_level": 40,
+      "left": {
+        "bar": {
+          "80": 0,
+          "60": 10,
+          "40": 22
+        },
+        "warn": 34
+      },
+      "right": {
+        "bar": {
+          "80": 9,
+          "60": 21,
+          "40": 33
+        },
+        "warn": 45
+      }
+    },
+    "caps_lock": {
+      "keys": [
+        71
+      ],
+      "on": "FF8000"
+    },
+    "fade_delay": 5
+  },
+  "home_row_layers": {
+    "LeftPinky": [
+      35,
+      "FF00FF"
+    ],
+    "LeftRingy": [
+      36,
+      "00FFFF"
+    ],
+    "LeftMiddy": [
+      37,
+      "00FF00"
+    ],
+    "LeftIndex": [
+      38,
+      "FFFF00"
+    ],
+    "RightPinky": [
+      44,
+      "FF00FF"
+    ],
+    "RightRingy": [
+      43,
+      "00FFFF"
+    ],
+    "RightMiddy": [
+      42,
+      "00FF00"
+    ],
+    "RightIndex": [
+      41,
+      "FFFF00"
+    ]
+  },
+  "badge_only": [
+    "MouseSlow",
+    "MouseFast",
+    "MouseWarp",
+    "Factory"
+  ],
+  "guides": {
+    "Magic": {
+      "0": "FF0000",
+      "9": "FF0000",
+      "10": "FFFFFF",
+      "11": "FFFFFF",
+      "54": "FFFFFF",
+      "23": "00FFFF",
+      "24": "7A00FF",
+      "25": "7A00FF",
+      "26": "7A00FF",
+      "27": "7A00FF",
+      "35": "00FFFF",
+      "36": "7A00FF",
+      "37": "7A00FF",
+      "38": "7A00FF",
+      "39": "7A00FF",
+      "34": "FF8000",
+      "45": "FF8000",
+      "46": "FFFF00",
+      "63": "FFFF00",
+      "52": "0000FF",
+      "53": "0000FF",
+      "69": "0000FF",
+      "70": "0000FF",
+      "71": "00FF00"
+    }
+  },
+  "groups": [
+    {
+      "name": "Layer switch",
+      "color": "target",
+      "match": [
+        "&(tog|mo) LAYER_(\\w+)"
+      ]
+    },
+    {
+      "name": "Shared (thumbs, modifiers)",
+      "color": "202020",
+      "match": [
+        "&kp (BSPC|DEL|RET|TAB|ESC|INS|SPACE|LS TAB)$",
+        "_MOD$",
+        "&s?k [LR](SHFT|CTRL|ALT)$",
+        "&sk [LR](SHFT|CTRL|ALT)$"
+      ]
+    },
+    {
+      "name": "Edit (clipboard, undo, select, find)",
+      "color": "FF00FF",
+      "match": [
+        "_(COPY|CUT|PASTE|UNDO|REDO|FIND\\w*)$",
+        "&select_",
+        "&extend_"
+      ]
+    },
+    {
+      "name": "Brackets",
+      "color": "00FFFF",
+      "match": [
+        "&kp (LBKT|RBKT|LT|GT|KP_LPAR|KP_RPAR)$",
+        "&parang_"
+      ]
+    },
+    {
+      "name": "Operators",
+      "color": "FFFF00",
+      "match": [
+        "&kp (PLUS|MINUS|STAR|EQUAL|FSLH|BSLH|PRCNT|CARET|PIPE|KP_(PLUS|MINUS|MULTIPLY|SLASH|EQUAL))$"
+      ]
+    },
+    {
+      "name": "Media, volume, brightness",
+      "color": "00FF00",
+      "match": [
+        "&kp (C|K)_"
+      ]
+    },
+    {
+      "name": "Mouse buttons",
+      "color": "FF8000",
+      "match": [
+        "&mkp "
+      ]
+    },
+    {
+      "name": "Scroll",
+      "color": "00FFFF",
+      "match": [
+        "&msc "
+      ]
+    },
+    {
+      "name": "Lighting controls",
+      "color": "7A00FF",
+      "match": [
+        "&rgb_ug "
+      ]
+    }
+  ],
+  "only_groups": {
+    "Gaming": [
+      {
+        "name": "WASD",
+        "color": "FFFFFF",
+        "match": [
+          "&kp [WASD]$"
+        ]
+      },
+      {
+        "name": "Action keys",
+        "color": "7A00FF",
+        "match": [
+          "&kp ([QERFGZXCV]|N[1-5])$"
+        ]
+      },
+      {
+        "name": "Space, Shift, Ctrl, Alt, Tab, Esc",
+        "color": "202020",
+        "match": [
+          "&kp (SPACE|LSHFT|LCTRL|LALT|TAB|ESC)$"
+        ]
+      }
+    ]
+  }
+}
