@@ -17,6 +17,7 @@ The firmware is built locally in Docker and flashed with one command.
 | `docs/layers/*.svg` | A diagram of each layer, keycap legend in each key's corner (`task draw`) |
 | `docs/tuning.md` | Typing problems and the keymap setting that fixes each |
 | `docs/keyboard.jpg` | Photo of the keyboard and its keycaps |
+| `config/lighting.json` | Per-key lighting: layer colours, battery bars, guides (`task lighting`) |
 | `config/keymap-drawer.yaml` | How `task draw` names keys in the diagrams |
 | `config/default.nix` | Builds both halves and joins them into one `glove80.uf2` |
 | `Dockerfile` | The toolchain, with the ZMK source set by `ZMK_REPO` and `ZMK_REF` in `Taskfile.yml` |
@@ -70,8 +71,41 @@ reference and diagrams.
 The firmware is the per-key RGB community build
 ([moergo-sc/zmk#36](https://github.com/moergo-sc/zmk/pull/36), v26.09 plus
 per-layer lighting), pinned to the commit the Layout Editor builds as
-`community.pr36.per-key-rgb`. Each layer lights the keys it uses, and holding
-Magic lights only its active keys:
+`community.pr36.per-key-rgb`.
+
+Per-key lighting is the fifth lighting effect. To turn it on, hold Magic, tap
+`T` (lights on), then tap `G` (next effect) until the animation stops and only
+the battery bars stay lit. The keyboard remembers it.
+
+**Typing (nothing held)**
+
+| Keys | Shows |
+| --- | --- |
+| Outer column: `F1` `=` `Tab` `Esc` (left), `F10` `-` `\` `'` (right) | That half's battery, one key per 20%: four green is above 80%; the bottom key turns red below 20% |
+| `A` `S` `D` `F` / `J` `K` `L` `;`, dim | Home row mods: Ctrl, Alt, Cmd, Shift |
+| `Alt` (left thumb, lower row, outer), orange | Caps Lock is on (toggle: `Shift` + `Delete` on the left thumb, or `Shift` + `Enter` on the right) |
+
+**Holding a layer key**: the keys that do something on that layer light in its
+colour, and the whole F-row shows the colour as a badge.
+
+| Colour | Layer | Held with |
+| --- | --- | --- |
+| Blue | Cursor | `Bksp` (left thumb) |
+| Orange | Number | `Delete` (left thumb) |
+| Yellow | Function | `Shift` (left thumb) |
+| Green | Symbol | `Space` (right thumb) |
+| Pink | Mouse | `Enter` (right thumb) |
+| Red | System | `Shift` (right thumb) |
+| Cyan | World | `↑` |
+| Magenta | Emoji | `→` |
+| Lilac | Lower | `` ` `` or `PgUp` |
+| Purple | Gaming | toggle: press `B` and `→` together |
+
+In the Mouse layer, the F-row changes colour for slow (coral), fast (gold) and
+warp (chartreuse) speed. Holding one home row mod lights only that key, in its
+full colour.
+
+**Holding Magic**: only its active keys light up.
 
 | Colour | Keys | Does |
 | --- | --- | --- |
@@ -83,9 +117,12 @@ Magic lights only its active keys:
 | Purple | `Q`-`T`, `A`-`G` | Lighting controls |
 | White | `=`, `1`, `Layer` (left thumb) | Switch to QWERTY, Dvorak, Factory |
 
-The lights turn off after 30 seconds idle to save battery
-(`CONFIG_ZMK_RGB_UNDERGLOW_AUTO_OFF_IDLE`). The colours are the
-`underglow-layer` section of the keymap's Custom Device-tree.
+Tapping Magic (not holding) shows MoErgo's status display for a few seconds:
+battery, Bluetooth and USB connection, and the active layers.
+
+The lights turn off after 30 seconds idle to save battery. To change any of
+this, edit `config/lighting.json` and run `task lighting`, which rewrites the
+`underglow-layer` section of the keymap.
 
 ## Firmware updates
 

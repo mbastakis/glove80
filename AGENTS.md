@@ -30,6 +30,7 @@ is the Layout Editor's copy of the same layout and feeds `docs/keymap.md`. When
 you change the keymap, make the same change in both, run `task docs` and
 `task draw`, and commit `docs/`.
 
-Per-key lighting is the `underglow-layer` section in the Custom Device-tree:
-one `bindings` grid per layer, in the same 80-key order. When a layer gains or
-loses keys, update its colours too.
+Per-key lighting is generated: edit `config/lighting.json` and run
+`task lighting`, never the `underglow-layer` block it writes. Layer colours
+follow each layer's active keys, so rerun `task lighting` after any keymap
+change. The README's Lighting section is the owner's legend; keep it in step.

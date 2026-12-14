@@ -90,6 +90,11 @@ tasks:
       - mkdir -p docs/layers
       - scripts/draw.sh
 
+  lighting:
+    desc: Write the per-key lighting into the keymap from config/lighting.json
+    cmds:
+      - python3 scripts/lighting.py
+
   firmware:check:
     desc: Say whether MoErgo offers firmware newer than the one we build
     cmds:
