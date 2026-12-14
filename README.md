@@ -77,16 +77,31 @@ Per-key lighting is the fifth lighting effect. To turn it on, hold Magic, tap
 `T` (lights on), then tap `G` (next effect) until the animation stops and only
 the battery bars stay lit. The keyboard remembers it.
 
-**Typing (nothing held)**
+**Typing (nothing held)**: lit for 5 seconds after any layer or Caps Lock
+change, then the lights fade out to save battery. Release any layer key to see
+it again.
 
 | Keys | Shows |
 | --- | --- |
-| Outer column: `F1` `=` `Tab` `Esc` (left), `F10` `-` `\` `'` (right) | That half's battery, one key per 20%: four green is above 80%; the bottom key turns red below 20% |
+| Outer column: `F1` `=` `Tab` `Esc` (left), `F10` `-` `\` `'` (right) | That half's battery: four green is above 80%, three above 60%, two above 40%. Below 40% only the bottom key is lit, in yellow: charge soon |
 | `A` `S` `D` `F` / `J` `K` `L` `;`, dim | Home row mods: Ctrl, Alt, Cmd, Shift |
 | `Alt` (left thumb, lower row, outer), orange | Caps Lock is on (toggle: `Shift` + `Delete` on the left thumb, or `Shift` + `Enter` on the right) |
 
-**Holding a layer key**: the keys that do something on that layer light in its
-colour, and the whole F-row shows the colour as a badge.
+**Holding a layer key**: the whole F-row shows the layer's colour as a badge.
+The layer's keys are coloured by what they do; keys outside these groups take
+the layer's colour.
+
+| Colour | Keys |
+| --- | --- |
+| Dim white | Shared keys: Esc, Enter, Space, Tab, Backspace, Delete, Insert, modifiers |
+| Magenta | Edit: copy, cut, paste, undo, redo, select, find |
+| Cyan | Brackets, mouse scroll |
+| Yellow | Operators: `+ - * / = \ % ^ \|` |
+| Green | Media, volume, screen brightness |
+| Orange | Mouse buttons |
+| Purple | Lighting controls (System layer) |
+| Layer colour | Switch to that layer (Lower); white locks the held layer on |
+
 
 | Colour | Layer | Held with |
 | --- | --- | --- |
@@ -99,7 +114,7 @@ colour, and the whole F-row shows the colour as a badge.
 | Cyan | World | `↑` |
 | Magenta | Emoji | `→` |
 | Lilac | Lower | `` ` `` or `PgUp` |
-| Purple | Gaming | toggle: press `B` and `→` together |
+| Purple | Gaming | toggle: press `B` and `→` together. Lights only WASD (white), action keys and numbers (purple), and Space, Shift, Ctrl, Alt, Tab, Esc (dim); stays lit |
 
 In the Mouse layer, the F-row changes colour for slow (coral), fast (gold) and
 warp (chartreuse) speed. Holding one home row mod lights only that key, in its
@@ -114,13 +129,14 @@ full colour.
 | Red | `F1`, `F10` | Clear this / all Bluetooth pairings |
 | Orange | `Esc`, `'` | Bootloader (flash mode) |
 | Yellow | `` ` ``, `PgUp` | Restart |
-| Purple | `Q`-`T`, `A`-`G` | Lighting controls |
+| Cyan | `Q`, `A` | Fade speed faster / slower (how quickly layer lights fade out), also the animation speed |
+| Purple | `W`-`T`, `S`-`G` | Lighting controls: saturation, hue, brightness, on/off, effect |
 | White | `=`, `1`, `Layer` (left thumb) | Switch to QWERTY, Dvorak, Factory |
 
 Tapping Magic (not holding) shows MoErgo's status display for a few seconds:
 battery, Bluetooth and USB connection, and the active layers.
 
-The lights turn off after 30 seconds idle to save battery. To change any of
+The lights also turn off after 30 seconds idle. To change any of
 this, edit `config/lighting.json` and run `task lighting`, which rewrites the
 `underglow-layer` section of the keymap.
 

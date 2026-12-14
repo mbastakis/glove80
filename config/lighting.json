@@ -53,18 +53,23 @@
     },
     "battery": {
       "color": "00FF00",
-      "low_color": "FF0000",
+      "warn_color": "FFFF00",
+      "warn_level": 40,
       "left": {
-        "80": 0,
-        "60": 10,
-        "40": 22,
-        "20": 34
+        "bar": {
+          "80": 0,
+          "60": 10,
+          "40": 22
+        },
+        "warn": 34
       },
       "right": {
-        "80": 9,
-        "60": 21,
-        "40": 33,
-        "20": 45
+        "bar": {
+          "80": 9,
+          "60": 21,
+          "40": 33
+        },
+        "warn": 45
       }
     },
     "caps_lock": {
@@ -72,7 +77,8 @@
         71
       ],
       "on": "FF8000"
-    }
+    },
+    "fade_delay": 5
   },
   "home_row_layers": {
     "LeftPinky": [
@@ -121,12 +127,12 @@
       "10": "FFFFFF",
       "11": "FFFFFF",
       "54": "FFFFFF",
-      "23": "7A00FF",
+      "23": "00FFFF",
       "24": "7A00FF",
       "25": "7A00FF",
       "26": "7A00FF",
       "27": "7A00FF",
-      "35": "7A00FF",
+      "35": "00FFFF",
       "36": "7A00FF",
       "37": "7A00FF",
       "38": "7A00FF",
@@ -141,5 +147,101 @@
       "70": "0000FF",
       "71": "00FF00"
     }
+  },
+  "groups": [
+    {
+      "name": "Layer switch",
+      "color": "target",
+      "match": [
+        "&(tog|mo) LAYER_(\\w+)"
+      ]
+    },
+    {
+      "name": "Shared (thumbs, modifiers)",
+      "color": "202020",
+      "match": [
+        "&kp (BSPC|DEL|RET|TAB|ESC|INS|SPACE|LS TAB)$",
+        "_MOD$",
+        "&s?k [LR](SHFT|CTRL|ALT)$",
+        "&sk [LR](SHFT|CTRL|ALT)$"
+      ]
+    },
+    {
+      "name": "Edit (clipboard, undo, select, find)",
+      "color": "FF00FF",
+      "match": [
+        "_(COPY|CUT|PASTE|UNDO|REDO|FIND\\w*)$",
+        "&select_",
+        "&extend_"
+      ]
+    },
+    {
+      "name": "Brackets",
+      "color": "00FFFF",
+      "match": [
+        "&kp (LBKT|RBKT|LT|GT|KP_LPAR|KP_RPAR)$",
+        "&parang_"
+      ]
+    },
+    {
+      "name": "Operators",
+      "color": "FFFF00",
+      "match": [
+        "&kp (PLUS|MINUS|STAR|EQUAL|FSLH|BSLH|PRCNT|CARET|PIPE|KP_(PLUS|MINUS|MULTIPLY|SLASH|EQUAL))$"
+      ]
+    },
+    {
+      "name": "Media, volume, brightness",
+      "color": "00FF00",
+      "match": [
+        "&kp (C|K)_"
+      ]
+    },
+    {
+      "name": "Mouse buttons",
+      "color": "FF8000",
+      "match": [
+        "&mkp "
+      ]
+    },
+    {
+      "name": "Scroll",
+      "color": "00FFFF",
+      "match": [
+        "&msc "
+      ]
+    },
+    {
+      "name": "Lighting controls",
+      "color": "7A00FF",
+      "match": [
+        "&rgb_ug "
+      ]
+    }
+  ],
+  "only_groups": {
+    "Gaming": [
+      {
+        "name": "WASD",
+        "color": "FFFFFF",
+        "match": [
+          "&kp [WASD]$"
+        ]
+      },
+      {
+        "name": "Action keys",
+        "color": "7A00FF",
+        "match": [
+          "&kp ([QERFGZXCV]|N[1-5])$"
+        ]
+      },
+      {
+        "name": "Space, Shift, Ctrl, Alt, Tab, Esc",
+        "color": "202020",
+        "match": [
+          "&kp (SPACE|LSHFT|LCTRL|LALT|TAB|ESC)$"
+        ]
+      }
+    ]
   }
 }

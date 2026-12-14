@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Write the per-key lighting into the keymap from config/lighting.json.
 
-Each held layer lights the keys that do something on it in the layer's colour,
-plus the badge keys (the F-row). The base layers show battery bars, Caps Lock
+Each held layer lights the keys that do something on it, coloured by group
+(edit, brackets, operators, ...) or else in the layer's colour, plus the badge
+keys (the F-row) in the layer's colour. Layers in only_groups light only their
+groups. The base layers fade out fade_delay seconds after each change. The base layers show battery bars, Caps Lock
 and dimmed home row mod colours. Home row mod layers light only the held key
 and badge-only layers only the badge, showing the layer below elsewhere.
 Guides (Magic) set colours per key.
@@ -11,6 +13,7 @@ Rewrites the `underglow-layer` block between the PER-KEY-RGB markers in both
 config/glove80.keymap and config/layout.json (custom_devicetree).
 """
 import json
+import re
 from pathlib import Path
 
 root = Path(__file__).resolve().parent.parent
@@ -31,6 +34,25 @@ def active(key):
     return str(key["value"]) not in ("&trans", "&none")
 
 
+def binding(key):
+    return " ".join([str(key["value"])] + [binding(p) for p in key.get("params", [])])
+
+
+def group_color(groups, name, key):
+    text = binding(key)
+    for group in groups:
+        for pattern in group["match"]:
+            m = re.search(pattern, text)
+            if not m:
+                continue
+            if group["color"] != "target":
+                return group["color"]
+            target = m.group(m.lastindex)
+            # Locking the held layer shows as a dim white; other layers in their colour.
+            return "FFFFFF" if target == name else cfg["colors"].get(target, "FFFFFF")
+    return None
+
+
 def ug(hex_color):
     return f"&ug 0x{hex_color.upper()}"
 
@@ -42,9 +64,10 @@ def grid(cells):
     return "\n".join(out)
 
 
-def node(name, cells):
+def node(name, cells, fade_delay=None):
+    fade = f"        fade-delay = <{fade_delay}>;\n" if fade_delay is not None else ""
     return (f"      {name} {{\n        bindings = <\n{grid(cells)}\n        >;\n"
-            f"        layer-id = <LAYER_{name}>;\n      }};\n")
+            f"        layer-id = <LAYER_{name}>;\n{fade}      }};\n")
 
 
 def base_cells(name):
@@ -55,9 +78,10 @@ def base_cells(name):
             cells[int(pos)] = ug(color)
     bat = base["battery"]
     for side in ("left", "right"):
-        for level, pos in bat[side].items():
-            low = bat["low_color"] if int(level) <= 20 else "000000"
-            cells[pos] = f"&ug_b{int(level) // 10} 0x{low} 0x{bat['color']}"
+        for level, pos in bat[side]["bar"].items():
+            cells[pos] = f"&ug_b{int(level) // 10} 0x000000 0x{bat['color']}"
+        warn = bat["warn_level"] // 10
+        cells[bat[side]["warn"]] = f"&ug_b{warn} 0x{bat['warn_color']} 0x{bat['color']}"
     for pos in base["caps_lock"]["keys"]:
         cells[pos] = f"&ug_cl 0x000000 0x{base['caps_lock']['on']}"
     return cells
@@ -68,7 +92,12 @@ def layer_cells(i, name):
     if name in cfg["badge_only"]:
         cells = [TRANS] * 80
     else:
-        cells = [ug(color) if active(k) else OFF for k in layers[i]]
+        only = cfg["only_groups"].get(name)
+        groups = only or cfg["groups"]
+        cells = []
+        for key in layers[i]:
+            c = group_color(groups, name, key) if active(key) else None
+            cells.append(ug(c) if c else ug(color) if active(key) and not only else OFF)
     for pos in cfg["badge"]:
         cells[pos] = ug(color)
     return cells
@@ -95,7 +124,8 @@ for i, name in enumerate(names):
         cells = layer_cells(i, name)
     else:
         continue
-    blocks.append(node(name, cells))
+    fade = cfg["base"]["fade_delay"] if name in cfg["base"]["layers"] else None
+    blocks.append(node(name, cells, fade))
 
 section = (
     BEGIN

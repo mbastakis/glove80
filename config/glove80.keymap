@@ -231,11 +231,12 @@
           &ug_b8 0x000000 0x00FF00  &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug_b8 0x000000 0x00FF00
           &ug_b6 0x000000 0x00FF00  &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug_b6 0x000000 0x00FF00
           &ug_b4 0x000000 0x00FF00  &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug_b4 0x000000 0x00FF00
-          &ug_b2 0xFF0000 0x00FF00  &ug 0x400040          &ug 0x004040          &ug 0x004000          &ug 0x404000          &ug 0x000000          &ug 0x000000          &ug 0x404000          &ug 0x004000          &ug 0x004040          &ug 0x400040          &ug_b2 0xFF0000 0x00FF00
+          &ug_b4 0xFFFF00 0x00FF00  &ug 0x400040          &ug 0x004040          &ug 0x004000          &ug 0x404000          &ug 0x000000          &ug 0x000000          &ug 0x404000          &ug 0x004000          &ug 0x004040          &ug 0x400040          &ug_b4 0xFFFF00 0x00FF00
           &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000
           &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug_cl 0x000000 0xFF8000  &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000
         >;
         layer-id = <LAYER_QWERTY>;
+        fade-delay = <5>;
       };
 
       Dvorak {
@@ -243,11 +244,12 @@
           &ug_b8 0x000000 0x00FF00  &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug_b8 0x000000 0x00FF00
           &ug_b6 0x000000 0x00FF00  &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug_b6 0x000000 0x00FF00
           &ug_b4 0x000000 0x00FF00  &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug_b4 0x000000 0x00FF00
-          &ug_b2 0xFF0000 0x00FF00  &ug 0x400040          &ug 0x004040          &ug 0x004000          &ug 0x404000          &ug 0x000000          &ug 0x000000          &ug 0x404000          &ug 0x004000          &ug 0x004040          &ug 0x400040          &ug_b2 0xFF0000 0x00FF00
+          &ug_b4 0xFFFF00 0x00FF00  &ug 0x400040          &ug 0x004040          &ug 0x004000          &ug 0x404000          &ug 0x000000          &ug 0x000000          &ug 0x404000          &ug 0x004000          &ug 0x004040          &ug 0x400040          &ug_b4 0xFFFF00 0x00FF00
           &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000
           &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug_cl 0x000000 0xFF8000  &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000
         >;
         layer-id = <LAYER_Dvorak>;
+        fade-delay = <5>;
       };
 
       Typing {
@@ -255,11 +257,12 @@
           &ug_b8 0x000000 0x00FF00  &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug_b8 0x000000 0x00FF00
           &ug_b6 0x000000 0x00FF00  &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug_b6 0x000000 0x00FF00
           &ug_b4 0x000000 0x00FF00  &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug_b4 0x000000 0x00FF00
-          &ug_b2 0xFF0000 0x00FF00  &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug_b2 0xFF0000 0x00FF00
+          &ug_b4 0xFFFF00 0x00FF00  &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug_b4 0xFFFF00 0x00FF00
           &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000
           &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug_cl 0x000000 0xFF8000  &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000
         >;
         layer-id = <LAYER_Typing>;
+        fade-delay = <5>;
       };
 
       LeftPinky {
@@ -361,11 +364,11 @@
       Cursor {
         bindings = <
           &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF
-          &ug 0x000000          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000
-          &ug 0x000000          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x000000
-          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF
-          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x000000          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF
-          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x000000          &ug 0x000000          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF
+          &ug 0x000000          &ug 0x202020          &ug 0x202020          &ug 0x202020          &ug 0x202020          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000
+          &ug 0x000000          &ug 0x202020          &ug 0x202020          &ug 0x202020          &ug 0x202020          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0x202020          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0x202020          &ug 0x000000
+          &ug 0x202020          &ug 0x202020          &ug 0x202020          &ug 0x202020          &ug 0x202020          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x202020
+          &ug 0x0000FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0x202020          &ug 0x202020          &ug 0x000000          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF          &ug 0x0000FF
+          &ug 0x0000FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFFFFFF          &ug 0x000000          &ug 0x000000          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0x0000FF          &ug 0x0000FF
         >;
         layer-id = <LAYER_Cursor>;
       };
@@ -373,11 +376,11 @@
       Number {
         bindings = <
           &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000
-          &ug 0x000000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0x000000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000
-          &ug 0x000000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000
-          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000
-          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000
-          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0x000000          &ug 0xFF8000          &ug 0x000000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000
+          &ug 0x000000          &ug 0x202020          &ug 0x202020          &ug 0x202020          &ug 0x202020          &ug 0x000000          &ug 0xFFFF00          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFFFF00          &ug 0xFF8000          &ug 0xFF8000
+          &ug 0x000000          &ug 0x202020          &ug 0x202020          &ug 0x202020          &ug 0x202020          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFFFF00
+          &ug 0x202020          &ug 0x202020          &ug 0x202020          &ug 0x202020          &ug 0x202020          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFFFF00          &ug 0xFFFF00
+          &ug 0xFF8000          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF8000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x00FFFF          &ug 0x00FFFF          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFFFF00          &ug 0xFFFF00
+          &ug 0xFF8000          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0x000000          &ug 0xFFFFFF          &ug 0x000000          &ug 0xFFFF00          &ug 0xFF8000          &ug 0xFF8000          &ug 0x00FFFF          &ug 0x00FFFF          &ug 0x00FFFF          &ug 0x00FFFF          &ug 0xFF8000
         >;
         layer-id = <LAYER_Number>;
       };
@@ -385,11 +388,11 @@
       Function {
         bindings = <
           &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00
-          &ug 0x000000          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0x000000          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00
-          &ug 0x000000          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00
-          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00
-          &ug 0x000000          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0x000000          &ug 0x000000          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00
-          &ug 0x000000          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00
+          &ug 0x000000          &ug 0x202020          &ug 0x202020          &ug 0x202020          &ug 0x202020          &ug 0x000000          &ug 0x00FF00          &ug 0x00FF00          &ug 0x00FF00          &ug 0x00FF00          &ug 0x00FF00          &ug 0x00FF00
+          &ug 0x000000          &ug 0x202020          &ug 0x202020          &ug 0x202020          &ug 0x202020          &ug 0x00FF00          &ug 0x00FF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00
+          &ug 0x202020          &ug 0x202020          &ug 0x202020          &ug 0x202020          &ug 0x202020          &ug 0x00FF00          &ug 0x00FF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00
+          &ug 0x000000          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFFFF00          &ug 0xFFFFFF          &ug 0x000000          &ug 0x000000          &ug 0x00FF00          &ug 0x00FF00          &ug 0x00FF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0xFFFF00
+          &ug 0x000000          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x00FF00          &ug 0x00FF00          &ug 0x00FF00          &ug 0x00FF00          &ug 0x00FF00          &ug 0x00FF00          &ug 0x00FF00          &ug 0x00FF00
         >;
         layer-id = <LAYER_Function>;
       };
@@ -401,7 +404,7 @@
           &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF
           &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF
           &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF
-          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF
+          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFFFFFF          &ug 0x202020          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF          &ug 0xFF00FF
         >;
         layer-id = <LAYER_Emoji>;
       };
@@ -410,10 +413,10 @@
         bindings = <
           &ug 0x00FFFF          &ug 0x00FFFF          &ug 0x00FFFF          &ug 0x00FFFF          &ug 0x00FFFF          &ug 0x00FFFF          &ug 0x00FFFF          &ug 0x00FFFF          &ug 0x00FFFF          &ug 0x00FFFF
           &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000
-          &ug 0x000000          &ug 0x00FFFF          &ug 0x00FFFF          &ug 0x00FFFF          &ug 0x00FFFF          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x00FFFF          &ug 0x00FFFF          &ug 0x000000          &ug 0x000000
-          &ug 0x00FFFF          &ug 0x00FFFF          &ug 0x00FFFF          &ug 0x00FFFF          &ug 0x00FFFF          &ug 0x000000          &ug 0x000000          &ug 0x00FFFF          &ug 0x00FFFF          &ug 0x00FFFF          &ug 0x00FFFF          &ug 0x000000
+          &ug 0x000000          &ug 0x00FFFF          &ug 0x00FFFF          &ug 0x00FFFF          &ug 0x00FFFF          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x202020          &ug 0x202020          &ug 0x000000          &ug 0x000000
+          &ug 0x00FFFF          &ug 0x00FFFF          &ug 0x00FFFF          &ug 0x00FFFF          &ug 0x00FFFF          &ug 0x000000          &ug 0x000000          &ug 0x202020          &ug 0x202020          &ug 0x202020          &ug 0x202020          &ug 0x000000
           &ug 0x00FFFF          &ug 0x00FFFF          &ug 0x00FFFF          &ug 0x00FFFF          &ug 0x00FFFF          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000
-          &ug 0x00FFFF          &ug 0x00FFFF          &ug 0x00FFFF          &ug 0x00FFFF          &ug 0x00FFFF          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x00FFFF          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000
+          &ug 0x00FFFF          &ug 0x00FFFF          &ug 0x00FFFF          &ug 0x00FFFF          &ug 0x00FFFF          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0xFFFFFF          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000
         >;
         layer-id = <LAYER_World>;
       };
@@ -422,10 +425,10 @@
         bindings = <
           &ug 0x00FF00          &ug 0x00FF00          &ug 0x00FF00          &ug 0x00FF00          &ug 0x00FF00          &ug 0x00FF00          &ug 0x00FF00          &ug 0x00FF00          &ug 0x00FF00          &ug 0x00FF00
           &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000
-          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x00FF00          &ug 0x00FF00          &ug 0x000000          &ug 0x00FF00          &ug 0x00FF00          &ug 0x00FF00          &ug 0x00FF00          &ug 0x000000
-          &ug 0x000000          &ug 0x00FF00          &ug 0x00FF00          &ug 0x00FF00          &ug 0x00FF00          &ug 0x00FF00          &ug 0x000000          &ug 0x00FF00          &ug 0x00FF00          &ug 0x00FF00          &ug 0x00FF00          &ug 0x000000
-          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x00FF00          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x00FF00          &ug 0x00FF00          &ug 0x00FF00          &ug 0x00FF00          &ug 0x000000
-          &ug 0x00FF00          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x00FF00          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x00FF00          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000
+          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x00FF00          &ug 0x00FF00          &ug 0x000000          &ug 0x202020          &ug 0x202020          &ug 0x202020          &ug 0x202020          &ug 0x000000
+          &ug 0x000000          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0x00FFFF          &ug 0x00FFFF          &ug 0x00FF00          &ug 0x000000          &ug 0x00FF00          &ug 0x202020          &ug 0x202020          &ug 0x202020          &ug 0x000000
+          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0xFFFF00          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x202020          &ug 0x202020          &ug 0x202020          &ug 0x202020          &ug 0x000000
+          &ug 0x00FF00          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0xFFFF00          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0xFFFFFF          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000
         >;
         layer-id = <LAYER_Symbol>;
       };
@@ -434,10 +437,10 @@
         bindings = <
           &ug 0x00FF00          &ug 0x00FF00          &ug 0x00FF00          &ug 0x00FF00          &ug 0x00FF00          &ug 0x00FF00          &ug 0x00FF00          &ug 0x00FF00          &ug 0x00FF00          &ug 0x00FF00
           &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000
-          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x00FF00          &ug 0x000000          &ug 0x00FF00          &ug 0x00FF00          &ug 0x00FF00          &ug 0x00FF00          &ug 0x000000
-          &ug 0x000000          &ug 0x00FF00          &ug 0x00FF00          &ug 0x00FF00          &ug 0x00FF00          &ug 0x00FF00          &ug 0x000000          &ug 0x00FF00          &ug 0x00FF00          &ug 0x00FF00          &ug 0x00FF00          &ug 0x000000
-          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x00FF00          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x00FF00          &ug 0x00FF00          &ug 0x00FF00          &ug 0x00FF00          &ug 0x000000
-          &ug 0x00FF00          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x00FF00          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x00FF00          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000
+          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x00FF00          &ug 0x000000          &ug 0x202020          &ug 0x202020          &ug 0x202020          &ug 0x202020          &ug 0x000000
+          &ug 0x000000          &ug 0x00FFFF          &ug 0x00FF00          &ug 0xFFFF00          &ug 0xFFFF00          &ug 0x00FF00          &ug 0x000000          &ug 0x00FF00          &ug 0x202020          &ug 0x202020          &ug 0x202020          &ug 0x000000
+          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0xFFFF00          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x202020          &ug 0x202020          &ug 0x202020          &ug 0x202020          &ug 0x000000
+          &ug 0x00FF00          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x00FFFF          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x00FF00          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000
         >;
         layer-id = <LAYER_Symbol_Dvorak>;
       };
@@ -446,9 +449,9 @@
         bindings = <
           &ug 0xFF0000          &ug 0xFF0000          &ug 0xFF0000          &ug 0xFF0000          &ug 0xFF0000          &ug 0xFF0000          &ug 0xFF0000          &ug 0xFF0000          &ug 0xFF0000          &ug 0xFF0000
           &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000
-          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0xFF0000          &ug 0xFF0000          &ug 0xFF0000          &ug 0xFF0000          &ug 0xFF0000          &ug 0xFF0000          &ug 0xFF0000          &ug 0xFF0000          &ug 0x000000
-          &ug 0x000000          &ug 0xFF0000          &ug 0xFF0000          &ug 0xFF0000          &ug 0xFF0000          &ug 0xFF0000          &ug 0xFF0000          &ug 0xFF0000          &ug 0xFF0000          &ug 0xFF0000          &ug 0xFF0000          &ug 0xFF0000
-          &ug 0x000000          &ug 0xFF0000          &ug 0xFF0000          &ug 0xFF0000          &ug 0xFF0000          &ug 0xFF0000          &ug 0xFF0000          &ug 0xFF0000          &ug 0xFF0000          &ug 0x000000          &ug 0xFF0000          &ug 0xFF0000          &ug 0xFF0000          &ug 0xFF0000          &ug 0xFF0000          &ug 0xFF0000          &ug 0xFF0000          &ug 0xFF0000
+          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0xFF0000          &ug 0xFF0000          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x202020          &ug 0x202020          &ug 0x202020          &ug 0x202020          &ug 0x000000
+          &ug 0x000000          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0xFF0000
+          &ug 0x000000          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0xFF0000          &ug 0xFF0000          &ug 0xFF0000          &ug 0x000000          &ug 0xFF0000          &ug 0xFFFFFF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0xFF0000
           &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0xFF0000          &ug 0xFF0000          &ug 0xFF0000          &ug 0xFF0000          &ug 0x000000          &ug 0xFF0000          &ug 0x000000          &ug 0xFF0000          &ug 0xFF0000          &ug 0xFF0000          &ug 0xFF0000          &ug 0xFF0000
         >;
         layer-id = <LAYER_System>;
@@ -458,10 +461,10 @@
         bindings = <
           &ug 0xFF80BF          &ug 0xFF80BF          &ug 0xFF80BF          &ug 0xFF80BF          &ug 0xFF80BF          &ug 0xFF80BF          &ug 0xFF80BF          &ug 0xFF80BF          &ug 0xFF80BF          &ug 0xFF80BF
           &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000
-          &ug 0x000000          &ug 0x000000          &ug 0xFF80BF          &ug 0xFF80BF          &ug 0xFF80BF          &ug 0x000000          &ug 0x000000          &ug 0xFF80BF          &ug 0xFF80BF          &ug 0xFF80BF          &ug 0xFF80BF          &ug 0x000000
-          &ug 0x000000          &ug 0xFF80BF          &ug 0xFF80BF          &ug 0xFF80BF          &ug 0xFF80BF          &ug 0xFF80BF          &ug 0xFF80BF          &ug 0xFF80BF          &ug 0xFF80BF          &ug 0xFF80BF          &ug 0xFF80BF          &ug 0xFF80BF
-          &ug 0x000000          &ug 0xFF80BF          &ug 0xFF80BF          &ug 0xFF80BF          &ug 0xFF80BF          &ug 0xFF80BF          &ug 0xFF80BF          &ug 0xFF80BF          &ug 0xFF80BF          &ug 0x000000          &ug 0x000000          &ug 0xFF80BF          &ug 0xFF80BF          &ug 0xFF80BF          &ug 0xFF80BF          &ug 0xFF80BF          &ug 0xFF80BF          &ug 0xFF80BF
-          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0xFF80BF          &ug 0xFF80BF          &ug 0xFF80BF          &ug 0xFF80BF          &ug 0xFF80BF          &ug 0xFF80BF          &ug 0xFF80BF          &ug 0xFF80BF          &ug 0xFF80BF          &ug 0xFF80BF          &ug 0xFF80BF
+          &ug 0x000000          &ug 0x000000          &ug 0x00FFFF          &ug 0xFF80BF          &ug 0x00FFFF          &ug 0x000000          &ug 0x000000          &ug 0x202020          &ug 0x202020          &ug 0x202020          &ug 0x202020          &ug 0x000000
+          &ug 0x000000          &ug 0x00FFFF          &ug 0xFF80BF          &ug 0xFF80BF          &ug 0xFF80BF          &ug 0x00FFFF          &ug 0x00FFFF          &ug 0xFFD900          &ug 0x80FF00          &ug 0xFF7C4D          &ug 0xFF8000          &ug 0xFF8000
+          &ug 0x000000          &ug 0x00FFFF          &ug 0xFF7C4D          &ug 0x80FF00          &ug 0xFFD900          &ug 0x00FFFF          &ug 0xFF8000          &ug 0x00FF00          &ug 0xFF8000          &ug 0x000000          &ug 0x000000          &ug 0xFF00FF          &ug 0x00FFFF          &ug 0x00FFFF          &ug 0xFF80BF          &ug 0x00FFFF          &ug 0xFF8000          &ug 0xFF8000
+          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF8000          &ug 0xFF00FF          &ug 0xFFFFFF          &ug 0xFF00FF          &ug 0xFF80BF          &ug 0xFF80BF          &ug 0xFF80BF          &ug 0xFF8000          &ug 0x00FF00
         >;
         layer-id = <LAYER_Mouse>;
       };
@@ -505,11 +508,11 @@
       Gaming {
         bindings = <
           &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF
-          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF
-          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF
-          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF
-          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF
-          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF
+          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000
+          &ug 0x000000          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000
+          &ug 0x000000          &ug 0x202020          &ug 0x7A00FF          &ug 0xFFFFFF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000
+          &ug 0x7A00FF          &ug 0x202020          &ug 0xFFFFFF          &ug 0xFFFFFF          &ug 0xFFFFFF          &ug 0x7A00FF          &ug 0x202020          &ug 0x202020          &ug 0x7A00FF          &ug 0x202020          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000
+          &ug 0x000000          &ug 0x202020          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x202020          &ug 0x202020          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000
         >;
         layer-id = <LAYER_Gaming>;
       };
@@ -529,11 +532,11 @@
       Lower {
         bindings = <
           &ug 0x6B1FCE          &ug 0x6B1FCE          &ug 0x6B1FCE          &ug 0x6B1FCE          &ug 0x6B1FCE          &ug 0x6B1FCE          &ug 0x6B1FCE          &ug 0x6B1FCE          &ug 0x6B1FCE          &ug 0x6B1FCE
-          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x6B1FCE          &ug 0x6B1FCE          &ug 0x6B1FCE          &ug 0x6B1FCE          &ug 0x6B1FCE          &ug 0x6B1FCE
-          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x6B1FCE          &ug 0x6B1FCE          &ug 0x6B1FCE          &ug 0x6B1FCE          &ug 0x6B1FCE          &ug 0x6B1FCE
-          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x6B1FCE          &ug 0x6B1FCE          &ug 0x6B1FCE          &ug 0x6B1FCE          &ug 0x6B1FCE          &ug 0x6B1FCE
-          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x6B1FCE          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x6B1FCE          &ug 0x6B1FCE          &ug 0x6B1FCE          &ug 0x6B1FCE          &ug 0x6B1FCE          &ug 0x6B1FCE          &ug 0x000000
-          &ug 0x6B1FCE          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x6B1FCE          &ug 0x6B1FCE          &ug 0x6B1FCE          &ug 0x000000          &ug 0x000000          &ug 0x6B1FCE          &ug 0x6B1FCE          &ug 0x6B1FCE          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000
+          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x6B1FCE          &ug 0x6B1FCE          &ug 0x6B1FCE          &ug 0x6B1FCE          &ug 0xFFFF00          &ug 0xFFFF00
+          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x00FFFF          &ug 0x6B1FCE          &ug 0x6B1FCE          &ug 0x6B1FCE          &ug 0xFFFF00          &ug 0xFFFF00
+          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x00FFFF          &ug 0x6B1FCE          &ug 0x6B1FCE          &ug 0x6B1FCE          &ug 0x6B1FCE          &ug 0xFFFF00
+          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0xFFFF00          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0xFF0000          &ug 0x6B1FCE          &ug 0x6B1FCE          &ug 0x6B1FCE          &ug 0x6B1FCE          &ug 0x6B1FCE          &ug 0x000000
+          &ug 0x6B1FCE          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0xFF00FF          &ug 0x0000FF          &ug 0xFF8000          &ug 0x000000          &ug 0x000000          &ug 0xFF80BF          &ug 0x00FF00          &ug 0x00FFFF          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000
         >;
         layer-id = <LAYER_Lower>;
       };
@@ -542,8 +545,8 @@
         bindings = <
           &ug 0xFF0000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0xFF0000
           &ug 0xFFFFFF          &ug 0xFFFFFF          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000
-          &ug 0x000000          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000
-          &ug 0xFF8000          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0xFF8000
+          &ug 0x000000          &ug 0x00FFFF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000
+          &ug 0xFF8000          &ug 0x00FFFF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x7A00FF          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0xFF8000
           &ug 0xFFFF00          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x0000FF          &ug 0x0000FF          &ug 0xFFFFFF          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0xFFFF00
           &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x0000FF          &ug 0x0000FF          &ug 0x00FF00          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000          &ug 0x000000
         >;
