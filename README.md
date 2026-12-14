@@ -14,9 +14,12 @@ The firmware is built locally in Docker and flashed with one command.
 | `config/keycaps.json` | The legend printed on each physical keycap, by key position |
 | `config/info.json` | Key positions and their row/column names |
 | `docs/keymap.md` | Every layer, by physical keycap (`task docs` regenerates it) |
+| `docs/layers/*.svg` | A diagram of each layer, keycap legend in each key's corner (`task draw`) |
+| `docs/tuning.md` | Typing problems and the keymap setting that fixes each |
 | `docs/keyboard.jpg` | Photo of the keyboard and its keycaps |
+| `config/keymap-drawer.yaml` | How `task draw` names keys in the diagrams |
 | `config/default.nix` | Builds both halves and joins them into one `glove80.uf2` |
-| `Dockerfile` | The toolchain: MoErgo's ZMK fork, pinned to the editor's firmware version |
+| `Dockerfile` | The toolchain, with the ZMK source set by `ZMK_REPO` and `ZMK_REF` in `Taskfile.yml` |
 
 ## Build and flash
 
@@ -59,6 +62,34 @@ bring it back:
 If you change Advanced Configuration in the editor, update
 `config/glove80.conf` too. Each option becomes a `CONFIG_ZMK_...=value` line.
 
-To build with a newer firmware release, change `ZMK_REF` in `Taskfile.yml`.
-It is a tag of [moergo-sc/zmk](https://github.com/moergo-sc/zmk), shown in the
-editor under Settings > Firmware version.
+After a keymap change, run `task docs` and `task draw` to refresh the
+reference and diagrams.
+
+## Lighting
+
+The firmware is the per-key RGB community build
+([moergo-sc/zmk#36](https://github.com/moergo-sc/zmk/pull/36), v26.09 plus
+per-layer lighting), pinned to the commit the Layout Editor builds as
+`community.pr36.per-key-rgb`. Each layer lights the keys it uses, and holding
+Magic lights only its active keys:
+
+| Colour | Keys | Does |
+| --- | --- | --- |
+| Blue | `Bksp`, `Delete`, `Shift`, `Control` (left thumb) | Bluetooth device 1-4 |
+| Green | `Alt` (left thumb, lower row, outer) | USB |
+| Red | `F1`, `F10` | Clear this / all Bluetooth pairings |
+| Orange | `Esc`, `'` | Bootloader (flash mode) |
+| Yellow | `` ` ``, `PgUp` | Restart |
+| Purple | `Q`-`T`, `A`-`G` | Lighting controls |
+| White | `=`, `1`, `Layer` (left thumb) | Switch to QWERTY, Dvorak, Factory |
+
+The lights turn off after 30 seconds idle to save battery
+(`CONFIG_ZMK_RGB_UNDERGLOW_AUTO_OFF_IDLE`). The colours are the
+`underglow-layer` section of the keymap's Custom Device-tree.
+
+## Firmware updates
+
+`task firmware:check` compares what we build with what MoErgo's editor
+offers. To go back to the stable release, set `ZMK_REPO` to
+`https://github.com/moergo-sc/zmk` and `ZMK_REF` to its tag (e.g. `v26.09`) in
+`Taskfile.yml`, and remove the two `RGB` lines from `config/glove80.conf`.

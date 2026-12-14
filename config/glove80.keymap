@@ -573,6 +573,23 @@
       };
       #endif
 
+      #ifdef LAYER_Magic
+      // Guide while Magic is held: only keys that do something light up.
+      // Blue = Bluetooth device 1-4, green = USB, red = clear pairings,
+      // orange = bootloader, yellow = restart, purple = lighting, white = layers.
+      Magic {
+        bindings = <
+          RED ___ ___ ___ ___                                             ___ ___ ___ ___ RED
+          WHT WHT ___ ___ ___ ___                                     ___ ___ ___ ___ ___ ___
+          ___ PUR PUR PUR PUR PUR                                     ___ ___ ___ ___ ___ ___
+          ORN PUR PUR PUR PUR PUR                                     ___ ___ ___ ___ ___ ORN
+          YLW ___ ___ ___ ___ ___     BLU BLU WHT     ___ ___ ___     ___ ___ ___ ___ ___ YLW
+          ___ ___ ___ ___ ___         BLU BLU GRN     ___ ___ ___         ___ ___ ___ ___ ___
+        >;
+        layer-id = <LAYER_Magic>;
+      };
+      #endif
+
     };
   };
   // ==== PER-KEY-RGB <section ends> =====
