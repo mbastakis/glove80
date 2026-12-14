@@ -11,6 +11,10 @@ The firmware is built locally in Docker and flashed with one command.
 | `config/glove80.keymap` | The ZMK keymap the firmware is built from, exported from the editor |
 | `config/glove80.conf` | Kconfig options (the editor's Advanced Configuration) |
 | `config/layout.json` | The editor's own copy of the layout, to re-import it there |
+| `config/keycaps.json` | The legend printed on each physical keycap, by key position |
+| `config/info.json` | Key positions and their row/column names |
+| `docs/keymap.md` | Every layer, by physical keycap (`task docs` regenerates it) |
+| `docs/keyboard.jpg` | Photo of the keyboard and its keycaps |
 | `config/default.nix` | Builds both halves and joins them into one `glove80.uf2` |
 | `Dockerfile` | The toolchain: MoErgo's ZMK fork, pinned to the editor's firmware version |
 
