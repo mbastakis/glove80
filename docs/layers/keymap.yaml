@@ -1589,7 +1589,8 @@ layers:
     tl: Alt
   - t: Mouse
     tl: Enter
-  - t: Symbol_Dvorak
+  - t: ▽
+    type: trans
     tl: Space
   - t: World
     tl: ↑
@@ -1791,7 +1792,8 @@ layers:
     tl: Alt
   - t: Mouse
     tl: Enter
-  - t: Symbol_Dvorak
+  - t: ▽
+    type: trans
     tl: Space
   - t: World
     tl: ↑
@@ -1993,7 +1995,8 @@ layers:
     tl: Alt
   - t: Mouse
     tl: Enter
-  - t: Symbol_Dvorak
+  - t: ▽
+    type: trans
     tl: Space
   - t: World
     tl: ↑
@@ -2195,7 +2198,8 @@ layers:
     tl: Alt
   - t: Mouse
     tl: Enter
-  - t: Symbol_Dvorak
+  - t: ▽
+    type: trans
     tl: Space
   - t: World
     tl: ↑
