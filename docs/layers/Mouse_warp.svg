@@ -138,8 +138,8 @@ path.combo { stroke: #7f7f7f; }
 /* Printed keycap legend in the top-left corner, small and faint */
 text.tl { font-size: 9px; fill: #8a8f98; }
 </style>
-<g transform="translate(30, 0)" class="layer-MouseFast">
-<text x="0" y="28" class="label" id="MouseFast">MouseFast:</text>
+<g transform="translate(30, 0)" class="layer-Mouse_warp">
+<text x="0" y="28" class="label" id="Mouse_warp">Mouse_warp:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(32, 64)" class="key trans keypos-0">
 <rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key trans side"/>
@@ -387,16 +387,16 @@ text.tl { font-size: 9px; fill: #8a8f98; }
 <text x="0" y="-4" class="key trans tap">▽</text>
 <text x="-28" y="-28" class="key trans tl">H</text>
 </g>
-<g transform="translate(864, 224)" class="key held keypos-41">
-<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key held side"/>
-<rect rx="4" ry="4" x="-24" y="-28" width="48" height="48" class="key held"/>
-<text x="-28" y="-28" class="key held tl">J</text>
-</g>
-<g transform="translate(928, 224)" class="key trans keypos-42">
+<g transform="translate(864, 224)" class="key trans keypos-41">
 <rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key trans side"/>
 <rect rx="4" ry="4" x="-24" y="-28" width="48" height="48" class="key trans"/>
 <text x="0" y="-4" class="key trans tap">▽</text>
-<text x="-28" y="-28" class="key trans tl">K</text>
+<text x="-28" y="-28" class="key trans tl">J</text>
+</g>
+<g transform="translate(928, 224)" class="key held keypos-42">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key held side"/>
+<rect rx="4" ry="4" x="-24" y="-28" width="48" height="48" class="key held"/>
+<text x="-28" y="-28" class="key held tl">K</text>
 </g>
 <g transform="translate(992, 224)" class="key trans keypos-43">
 <rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key trans side"/>

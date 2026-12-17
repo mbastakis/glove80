@@ -42,39 +42,39 @@ reach a layer.
 | L (R_C4R4) | `&RightRingy (L, LAYER_QWERTY)` |
 | ; (R_C5R4) | `&RightPinky (SEMI, LAYER_QWERTY)` |
 | ' (R_C6R4) | `&kp SQT` |
-| ` (L_C6R5) | `&mo LAYER_Lower` |
+| ` (L_C6R5) | `&sticky_key_modtap LSFT LSFT` |
 | Z (L_C5R5) | `&kp Z` |
 | X (L_C4R5) | `&kp X` |
 | C (L_C3R5) | `&kp C` |
 | V (L_C2R5) | `&kp V` |
 | B (L_C1R5) | `&kp B` |
 | Shift (L thumb) (L_T1) | `&thumb LAYER_Function ESC` |
-| Control (L thumb) (L_T2) | `&kp LBKT` |
-| Layer (L thumb) (L_T3) | `&kp RBKT` |
-| System (R thumb) (R_T3) | `&kp _HOME` |
-| Control (R thumb) (R_T2) | `&kp _END` |
+| Control (L thumb) (L_T2) | `&mo LAYER_Lower` |
+| Layer (L thumb) (L_T3) | `&kp PG_UP` |
+| System (R thumb) (R_T3) | `&thums_up` |
+| Control (R thumb) (R_T2) | `&thumb LAYER_Lower INSERT` |
 | Shift (R thumb) (R_T1) | `&thumb LAYER_System ENTER` |
 | N (R_C1R5) | `&kp N` |
 | M (R_C2R5) | `&kp M` |
 | , (R_C3R5) | `&kp COMMA` |
 | . (R_C4R5) | `&kp DOT` |
 | / (R_C5R5) | `&kp FSLH` |
-| PgUp (R_C6R5) | `&mo LAYER_Lower` |
+| PgUp (R_C6R5) | `&sticky_key_modtap RSFT RSFT` |
 | MoErgo logo (L) (L_C6R6) | `&magic` |
 | Home (L_C5R6) | `&kp BSLH` |
 | End (L_C4R6) | `&parang_left` |
 | ← (L_C3R6) | `&parang_right` |
-| → (L_C2R6) | `&thumb LAYER_Emoji GRAVE` |
+| → (L_C2R6) | `&stumb LAYER_Emoji LSFT` |
 | Bksp (L thumb) (L_T4) | `&thumb LAYER_Cursor BACKSPACE` |
 | Delete (L thumb) (L_T5) | `&thumb LAYER_Number DELETE` |
-| Alt (L thumb) (L_T6) | `&thumb LAYER_Typing INSERT` |
-| Alt (R thumb) (R_T6) | `&mo LAYER_Typing` |
+| Alt (L thumb) (L_T6) | `&kp PG_DN` |
+| Alt (R thumb) (R_T6) | `&thums_down` |
 | Enter (R thumb) (R_T5) | `&thumb LAYER_Mouse TAB` |
 | Space (R thumb) (R_T4) | `&space LAYER_Symbol_Dvorak SPACE` |
-| ↑ (R_C2R6) | `&thumb LAYER_World PAGE_UP` |
-| ↓ (R_C3R6) | `&msc SCRL_UP` |
-| [ (R_C4R6) | `&msc SCRL_DOWN` |
-| ] (R_C5R6) | `&kp PG_DN` |
+| ↑ (R_C2R6) | `&stumb LAYER_World RSFT` |
+| ↓ (R_C3R6) | `&kp LBKT` |
+| [ (R_C4R6) | `&kp RBKT` |
+| ] (R_C5R6) | `&kp GRAVE` |
 | PgDn (R_C6R6) | `&magic` |
 
 ## 1 Dvorak
@@ -114,44 +114,42 @@ reach a layer.
 | L (R_C4R4) | `&RightRingy (N, LAYER_Dvorak)` |
 | ; (R_C5R4) | `&RightPinky (S, LAYER_Dvorak)` |
 | ' (R_C6R4) | `&kp MINUS` |
-| ` (L_C6R5) | `&mo LAYER_Lower` |
+| ` (L_C6R5) | `&sticky_key_modtap LSFT LSFT` |
 | Z (L_C5R5) | `&kp SEMI` |
 | X (L_C4R5) | `&kp Q` |
 | C (L_C3R5) | `&kp J` |
 | V (L_C2R5) | `&kp K` |
 | B (L_C1R5) | `&kp X` |
 | Shift (L thumb) (L_T1) | `&thumb LAYER_Function ESC` |
-| Control (L thumb) (L_T2) | `&kp LBKT` |
-| Layer (L thumb) (L_T3) | `&kp RBKT` |
-| System (R thumb) (R_T3) | `&kp _HOME` |
-| Control (R thumb) (R_T2) | `&kp _END` |
+| Control (L thumb) (L_T2) | `&mo LAYER_Lower` |
+| Layer (L thumb) (L_T3) | `&kp PG_UP` |
+| System (R thumb) (R_T3) | `&thums_up` |
+| Control (R thumb) (R_T2) | `&thumb LAYER_Lower INSERT` |
 | Shift (R thumb) (R_T1) | `&thumb LAYER_System ENTER` |
 | N (R_C1R5) | `&kp B` |
 | M (R_C2R5) | `&kp M` |
 | , (R_C3R5) | `&kp W` |
 | . (R_C4R5) | `&kp V` |
 | / (R_C5R5) | `&kp Z` |
-| PgUp (R_C6R5) | `&mo LAYER_Lower` |
+| PgUp (R_C6R5) | `&sticky_key_modtap RSFT RSFT` |
 | MoErgo logo (L) (L_C6R6) | `&magic` |
 | Home (L_C5R6) | `&kp BSLH` |
 | End (L_C4R6) | `&parang_left` |
 | ← (L_C3R6) | `&parang_right` |
-| → (L_C2R6) | `&thumb LAYER_Emoji GRAVE` |
+| → (L_C2R6) | `&stumb LAYER_Emoji LSFT` |
 | Bksp (L thumb) (L_T4) | `&thumb LAYER_Cursor BACKSPACE` |
 | Delete (L thumb) (L_T5) | `&thumb LAYER_Number DELETE` |
-| Alt (L thumb) (L_T6) | `&thumb LAYER_Typing INSERT` |
-| Alt (R thumb) (R_T6) | `&mo LAYER_Typing` |
+| Alt (L thumb) (L_T6) | `&kp PG_DN` |
+| Alt (R thumb) (R_T6) | `&thums_down` |
 | Enter (R thumb) (R_T5) | `&thumb LAYER_Mouse TAB` |
 | Space (R thumb) (R_T4) | `&space LAYER_Symbol SPACE` |
-| ↑ (R_C2R6) | `&thumb LAYER_World PAGE_UP` |
-| ↓ (R_C3R6) | `&msc SCRL_UP` |
-| [ (R_C4R6) | `&msc SCRL_DOWN` |
-| ] (R_C5R6) | `&kp PG_DN` |
+| ↑ (R_C2R6) | `&stumb LAYER_World RSFT` |
+| ↓ (R_C3R6) | `&kp LBKT` |
+| [ (R_C4R6) | `&kp RBKT` |
+| ] (R_C5R6) | `&kp GRAVE` |
 | PgDn (R_C6R6) | `&magic` |
 
 ## 2 Typing
-
-From: Dvorak: Alt (L thumb), Dvorak: Alt (R thumb), QWERTY: Alt (L thumb), QWERTY: Alt (R thumb)
 
 | Keycap | Binding |
 | --- | --- |
@@ -164,12 +162,12 @@ From: Dvorak: Alt (L thumb), Dvorak: Alt (R thumb), QWERTY: Alt (L thumb), QWERT
 | L (R_C4R4) | `&kp RIGHT_RINGY_KEY` |
 | ; (R_C5R4) | `&kp RIGHT_PINKY_KEY` |
 | Shift (L thumb) (L_T1) | `&kp KEY_LH_T1` |
+| Control (L thumb) (L_T2) | `&kp KEY_LH_T2` |
+| Control (R thumb) (R_T2) | `&kp KEY_RH_T2` |
 | Shift (R thumb) (R_T1) | `&kp KEY_RH_T1` |
 | → (L_C2R6) | `&kp KEY_LH_C2R6` |
 | Bksp (L thumb) (L_T4) | `&kp KEY_LH_T4` |
 | Delete (L thumb) (L_T5) | `&kp KEY_LH_T5` |
-| Alt (L thumb) (L_T6) | `&kp KEY_LH_T6` |
-| Alt (R thumb) (R_T6) | `&kp KEY_RH_T6` |
 | Enter (R thumb) (R_T5) | `&kp KEY_RH_T5` |
 | Space (R thumb) (R_T4) | `&kp KEY_RH_T4` |
 | ↑ (R_C2R6) | `&kp KEY_RH_C2R6` |
@@ -209,10 +207,16 @@ From: Dvorak: Alt (L thumb), Dvorak: Alt (R thumb), QWERTY: Alt (L thumb), QWERT
 | C (L_C3R5) | `&left_pinky_tap KEY_LH_C3R5` |
 | V (L_C2R5) | `&left_pinky_tap KEY_LH_C2R5` |
 | B (L_C1R5) | `&left_pinky_tap KEY_LH_C1R5` |
+| Shift (L thumb) (L_T1) | `&mo LAY_LH_T1` |
+| Control (L thumb) (L_T2) | `&mo LAY_LH_T2` |
+| Layer (L thumb) (L_T3) | `&left_pinky_tap KEY_LH_T3` |
 | Home (L_C5R6) | `&left_pinky_tap KEY_LH_C5R6` |
 | End (L_C4R6) | `&left_pinky_tap KEY_LH_C4R6` |
 | ← (L_C3R6) | `&left_pinky_tap KEY_LH_C3R6` |
-| → (L_C2R6) | `&left_pinky_tap KEY_LH_C2R6` |
+| → (L_C2R6) | `&mo LAY_LH_C2R6` |
+| Bksp (L thumb) (L_T4) | `&mo LAY_LH_T4` |
+| Delete (L thumb) (L_T5) | `&mo LAY_LH_T5` |
+| Alt (L thumb) (L_T6) | `&left_pinky_tap KEY_LH_T6` |
 
 ## 4 LeftRingy
 
@@ -249,10 +253,16 @@ From: Dvorak: Alt (L thumb), Dvorak: Alt (R thumb), QWERTY: Alt (L thumb), QWERT
 | C (L_C3R5) | `&left_ringy_tap KEY_LH_C3R5` |
 | V (L_C2R5) | `&left_ringy_tap KEY_LH_C2R5` |
 | B (L_C1R5) | `&left_ringy_tap KEY_LH_C1R5` |
+| Shift (L thumb) (L_T1) | `&mo LAY_LH_T1` |
+| Control (L thumb) (L_T2) | `&mo LAY_LH_T2` |
+| Layer (L thumb) (L_T3) | `&left_ringy_tap KEY_LH_T3` |
 | Home (L_C5R6) | `&left_ringy_tap KEY_LH_C5R6` |
 | End (L_C4R6) | `&left_ringy_tap KEY_LH_C4R6` |
 | ← (L_C3R6) | `&left_ringy_tap KEY_LH_C3R6` |
-| → (L_C2R6) | `&left_ringy_tap KEY_LH_C2R6` |
+| → (L_C2R6) | `&mo LAY_LH_C2R6` |
+| Bksp (L thumb) (L_T4) | `&mo LAY_LH_T4` |
+| Delete (L thumb) (L_T5) | `&mo LAY_LH_T5` |
+| Alt (L thumb) (L_T6) | `&left_ringy_tap KEY_LH_T6` |
 
 ## 5 LeftMiddy
 
@@ -289,10 +299,16 @@ From: Dvorak: Alt (L thumb), Dvorak: Alt (R thumb), QWERTY: Alt (L thumb), QWERT
 | C (L_C3R5) | `&left_middy_tap KEY_LH_C3R5` |
 | V (L_C2R5) | `&left_middy_tap KEY_LH_C2R5` |
 | B (L_C1R5) | `&left_middy_tap KEY_LH_C1R5` |
+| Shift (L thumb) (L_T1) | `&mo LAY_LH_T1` |
+| Control (L thumb) (L_T2) | `&mo LAY_LH_T2` |
+| Layer (L thumb) (L_T3) | `&left_middy_tap KEY_LH_T3` |
 | Home (L_C5R6) | `&left_middy_tap KEY_LH_C5R6` |
 | End (L_C4R6) | `&left_middy_tap KEY_LH_C4R6` |
 | ← (L_C3R6) | `&left_middy_tap KEY_LH_C3R6` |
-| → (L_C2R6) | `&left_middy_tap KEY_LH_C2R6` |
+| → (L_C2R6) | `&mo LAY_LH_C2R6` |
+| Bksp (L thumb) (L_T4) | `&mo LAY_LH_T4` |
+| Delete (L thumb) (L_T5) | `&mo LAY_LH_T5` |
+| Alt (L thumb) (L_T6) | `&left_middy_tap KEY_LH_T6` |
 
 ## 6 LeftIndex
 
@@ -329,132 +345,18 @@ From: Dvorak: Alt (L thumb), Dvorak: Alt (R thumb), QWERTY: Alt (L thumb), QWERT
 | C (L_C3R5) | `&left_index_tap KEY_LH_C3R5` |
 | V (L_C2R5) | `&left_index_tap KEY_LH_C2R5` |
 | B (L_C1R5) | `&left_index_tap KEY_LH_C1R5` |
+| Shift (L thumb) (L_T1) | `&mo LAY_LH_T1` |
+| Control (L thumb) (L_T2) | `&mo LAY_LH_T2` |
+| Layer (L thumb) (L_T3) | `&left_index_tap KEY_LH_T3` |
 | Home (L_C5R6) | `&left_index_tap KEY_LH_C5R6` |
 | End (L_C4R6) | `&left_index_tap KEY_LH_C4R6` |
 | ← (L_C3R6) | `&left_index_tap KEY_LH_C3R6` |
-| → (L_C2R6) | `&left_index_tap KEY_LH_C2R6` |
+| → (L_C2R6) | `&mo LAY_LH_C2R6` |
+| Bksp (L thumb) (L_T4) | `&mo LAY_LH_T4` |
+| Delete (L thumb) (L_T5) | `&mo LAY_LH_T5` |
+| Alt (L thumb) (L_T6) | `&left_index_tap KEY_LH_T6` |
 
-## 7 RightPinky
-
-| Keycap | Binding |
-| --- | --- |
-| F6 (R_C2R1) | `&right_pinky_tap KEY_RH_C2R1` |
-| F7 (R_C3R1) | `&right_pinky_tap KEY_RH_C3R1` |
-| F8 (R_C4R1) | `&right_pinky_tap KEY_RH_C4R1` |
-| F9 (R_C5R1) | `&right_pinky_tap KEY_RH_C5R1` |
-| F10 (R_C6R1) | `&right_pinky_tap KEY_RH_C6R1` |
-| 6 (R_C1R2) | `&right_pinky_tap KEY_RH_C1R2` |
-| 7 (R_C2R2) | `&right_pinky_tap KEY_RH_C2R2` |
-| 8 (R_C3R2) | `&right_pinky_tap KEY_RH_C3R2` |
-| 9 (R_C4R2) | `&right_pinky_tap KEY_RH_C4R2` |
-| 0 (R_C5R2) | `&right_pinky_tap KEY_RH_C5R2` |
-| - (R_C6R2) | `&right_pinky_tap KEY_RH_C6R2` |
-| Y (R_C1R3) | `&right_pinky_tap KEY_RH_C1R3` |
-| U (R_C2R3) | `&right_pinky_tap KEY_RH_C2R3` |
-| I (R_C3R3) | `&right_pinky_tap KEY_RH_C3R3` |
-| O (R_C4R3) | `&right_pinky_tap KEY_RH_C4R3` |
-| P (R_C5R3) | `&right_pinky_tap KEY_RH_C5R3` |
-| \ (R_C6R3) | `&right_pinky_tap KEY_RH_C6R3` |
-| A (L_C5R4) | `&kp LEFT_PINKY_KEY` |
-| S (L_C4R4) | `&kp LEFT_RINGY_KEY` |
-| D (L_C3R4) | `&kp LEFT_MIDDY_KEY` |
-| F (L_C2R4) | `&kp LEFT_INDEX_KEY` |
-| H (R_C1R4) | `&right_pinky_tap KEY_RH_C1R4` |
-| J (R_C2R4) | `&RightPinkyIndex` |
-| K (R_C3R4) | `&RightPinkyMiddy` |
-| L (R_C4R4) | `&RightPinkyRingy` |
-| ' (R_C6R4) | `&right_pinky_tap KEY_RH_C6R4` |
-| N (R_C1R5) | `&right_pinky_tap KEY_RH_C1R5` |
-| M (R_C2R5) | `&right_pinky_tap KEY_RH_C2R5` |
-| , (R_C3R5) | `&right_pinky_tap KEY_RH_C3R5` |
-| . (R_C4R5) | `&right_pinky_tap KEY_RH_C4R5` |
-| / (R_C5R5) | `&right_pinky_tap KEY_RH_C5R5` |
-| ↑ (R_C2R6) | `&right_pinky_tap KEY_RH_C2R6` |
-| ↓ (R_C3R6) | `&right_pinky_tap KEY_RH_C3R6` |
-| [ (R_C4R6) | `&right_pinky_tap KEY_RH_C4R6` |
-| ] (R_C5R6) | `&right_pinky_tap KEY_RH_C5R6` |
-
-## 8 RightRingy
-
-| Keycap | Binding |
-| --- | --- |
-| F6 (R_C2R1) | `&right_ringy_tap KEY_RH_C2R1` |
-| F7 (R_C3R1) | `&right_ringy_tap KEY_RH_C3R1` |
-| F8 (R_C4R1) | `&right_ringy_tap KEY_RH_C4R1` |
-| F9 (R_C5R1) | `&right_ringy_tap KEY_RH_C5R1` |
-| F10 (R_C6R1) | `&right_ringy_tap KEY_RH_C6R1` |
-| 6 (R_C1R2) | `&right_ringy_tap KEY_RH_C1R2` |
-| 7 (R_C2R2) | `&right_ringy_tap KEY_RH_C2R2` |
-| 8 (R_C3R2) | `&right_ringy_tap KEY_RH_C3R2` |
-| 9 (R_C4R2) | `&right_ringy_tap KEY_RH_C4R2` |
-| 0 (R_C5R2) | `&right_ringy_tap KEY_RH_C5R2` |
-| - (R_C6R2) | `&right_ringy_tap KEY_RH_C6R2` |
-| Y (R_C1R3) | `&right_ringy_tap KEY_RH_C1R3` |
-| U (R_C2R3) | `&right_ringy_tap KEY_RH_C2R3` |
-| I (R_C3R3) | `&right_ringy_tap KEY_RH_C3R3` |
-| O (R_C4R3) | `&right_ringy_tap KEY_RH_C4R3` |
-| P (R_C5R3) | `&right_ringy_tap KEY_RH_C5R3` |
-| \ (R_C6R3) | `&right_ringy_tap KEY_RH_C6R3` |
-| A (L_C5R4) | `&kp LEFT_PINKY_KEY` |
-| S (L_C4R4) | `&kp LEFT_RINGY_KEY` |
-| D (L_C3R4) | `&kp LEFT_MIDDY_KEY` |
-| F (L_C2R4) | `&kp LEFT_INDEX_KEY` |
-| H (R_C1R4) | `&right_ringy_tap KEY_RH_C1R4` |
-| J (R_C2R4) | `&RightRingyIndex` |
-| K (R_C3R4) | `&RightRingyMiddy` |
-| ; (R_C5R4) | `&RightRingyPinky` |
-| ' (R_C6R4) | `&right_ringy_tap KEY_RH_C6R4` |
-| N (R_C1R5) | `&right_ringy_tap KEY_RH_C1R5` |
-| M (R_C2R5) | `&right_ringy_tap KEY_RH_C2R5` |
-| , (R_C3R5) | `&right_ringy_tap KEY_RH_C3R5` |
-| . (R_C4R5) | `&right_ringy_tap KEY_RH_C4R5` |
-| / (R_C5R5) | `&right_ringy_tap KEY_RH_C5R5` |
-| ↑ (R_C2R6) | `&right_ringy_tap KEY_RH_C2R6` |
-| ↓ (R_C3R6) | `&right_ringy_tap KEY_RH_C3R6` |
-| [ (R_C4R6) | `&right_ringy_tap KEY_RH_C4R6` |
-| ] (R_C5R6) | `&right_ringy_tap KEY_RH_C5R6` |
-
-## 9 RightMiddy
-
-| Keycap | Binding |
-| --- | --- |
-| F6 (R_C2R1) | `&right_middy_tap KEY_RH_C2R1` |
-| F7 (R_C3R1) | `&right_middy_tap KEY_RH_C3R1` |
-| F8 (R_C4R1) | `&right_middy_tap KEY_RH_C4R1` |
-| F9 (R_C5R1) | `&right_middy_tap KEY_RH_C5R1` |
-| F10 (R_C6R1) | `&right_middy_tap KEY_RH_C6R1` |
-| 6 (R_C1R2) | `&right_middy_tap KEY_RH_C1R2` |
-| 7 (R_C2R2) | `&right_middy_tap KEY_RH_C2R2` |
-| 8 (R_C3R2) | `&right_middy_tap KEY_RH_C3R2` |
-| 9 (R_C4R2) | `&right_middy_tap KEY_RH_C4R2` |
-| 0 (R_C5R2) | `&right_middy_tap KEY_RH_C5R2` |
-| - (R_C6R2) | `&right_middy_tap KEY_RH_C6R2` |
-| Y (R_C1R3) | `&right_middy_tap KEY_RH_C1R3` |
-| U (R_C2R3) | `&right_middy_tap KEY_RH_C2R3` |
-| I (R_C3R3) | `&right_middy_tap KEY_RH_C3R3` |
-| O (R_C4R3) | `&right_middy_tap KEY_RH_C4R3` |
-| P (R_C5R3) | `&right_middy_tap KEY_RH_C5R3` |
-| \ (R_C6R3) | `&right_middy_tap KEY_RH_C6R3` |
-| A (L_C5R4) | `&kp LEFT_PINKY_KEY` |
-| S (L_C4R4) | `&kp LEFT_RINGY_KEY` |
-| D (L_C3R4) | `&kp LEFT_MIDDY_KEY` |
-| F (L_C2R4) | `&kp LEFT_INDEX_KEY` |
-| H (R_C1R4) | `&right_middy_tap KEY_RH_C1R4` |
-| J (R_C2R4) | `&RightMiddyIndex` |
-| L (R_C4R4) | `&RightMiddyRingy` |
-| ; (R_C5R4) | `&RightMiddyPinky` |
-| ' (R_C6R4) | `&right_middy_tap KEY_RH_C6R4` |
-| N (R_C1R5) | `&right_middy_tap KEY_RH_C1R5` |
-| M (R_C2R5) | `&right_middy_tap KEY_RH_C2R5` |
-| , (R_C3R5) | `&right_middy_tap KEY_RH_C3R5` |
-| . (R_C4R5) | `&right_middy_tap KEY_RH_C4R5` |
-| / (R_C5R5) | `&right_middy_tap KEY_RH_C5R5` |
-| ↑ (R_C2R6) | `&right_middy_tap KEY_RH_C2R6` |
-| ↓ (R_C3R6) | `&right_middy_tap KEY_RH_C3R6` |
-| [ (R_C4R6) | `&right_middy_tap KEY_RH_C4R6` |
-| ] (R_C5R6) | `&right_middy_tap KEY_RH_C5R6` |
-
-## 10 RightIndex
+## 7 RightIndex
 
 | Keycap | Binding |
 | --- | --- |
@@ -484,532 +386,161 @@ From: Dvorak: Alt (L thumb), Dvorak: Alt (R thumb), QWERTY: Alt (L thumb), QWERT
 | L (R_C4R4) | `&RightIndexRingy` |
 | ; (R_C5R4) | `&RightIndexPinky` |
 | ' (R_C6R4) | `&right_index_tap KEY_RH_C6R4` |
+| System (R thumb) (R_T3) | `&right_index_tap KEY_RH_T3` |
+| Control (R thumb) (R_T2) | `&mo LAY_RH_T2` |
+| Shift (R thumb) (R_T1) | `&mo LAY_RH_T1` |
 | N (R_C1R5) | `&right_index_tap KEY_RH_C1R5` |
 | M (R_C2R5) | `&right_index_tap KEY_RH_C2R5` |
 | , (R_C3R5) | `&right_index_tap KEY_RH_C3R5` |
 | . (R_C4R5) | `&right_index_tap KEY_RH_C4R5` |
 | / (R_C5R5) | `&right_index_tap KEY_RH_C5R5` |
-| ↑ (R_C2R6) | `&right_index_tap KEY_RH_C2R6` |
+| Alt (R thumb) (R_T6) | `&right_index_tap KEY_RH_T6` |
+| Enter (R thumb) (R_T5) | `&mo LAY_RH_T5` |
+| Space (R thumb) (R_T4) | `&mo LAY_RH_T4` |
+| ↑ (R_C2R6) | `&mo LAY_RH_C2R6` |
 | ↓ (R_C3R6) | `&right_index_tap KEY_RH_C3R6` |
 | [ (R_C4R6) | `&right_index_tap KEY_RH_C4R6` |
 | ] (R_C5R6) | `&right_index_tap KEY_RH_C5R6` |
 
-## 11 Cursor
-
-From: Dvorak: Bksp (L thumb), Lower: Bksp (L thumb), QWERTY: Bksp (L thumb)
+## 8 RightMiddy
 
 | Keycap | Binding |
 | --- | --- |
-| 1 (L_C5R2) | `&kp ESC` |
-| 2 (L_C4R2) | `&kp INS` |
-| 3 (L_C3R2) | `&kp LS TAB` |
-| 4 (L_C2R2) | `&kp DEL` |
-| Q (L_C5R3) | `&kp RET` |
-| W (L_C4R3) | `&kp SPACE` |
-| E (L_C3R3) | `&kp TAB` |
-| R (L_C2R3) | `&kp BSPC` |
-| T (L_C1R3) | `&kp _CUT` |
-| Y (R_C1R3) | `&kp _CUT` |
-| U (R_C2R3) | `&kp LS TAB` |
-| I (R_C3R3) | `&kp _UNDO` |
-| O (R_C4R3) | `&kp _REDO` |
-| P (R_C5R3) | `&kp TAB` |
-| Esc (L_C6R4) | `&sk LSHFT` |
-| A (L_C5R4) | `&kp LEFT_PINKY_MOD` |
-| S (L_C4R4) | `&kp LEFT_RINGY_MOD` |
-| D (L_C3R4) | `&kp LEFT_MIDDY_MOD` |
-| F (L_C2R4) | `&kp LEFT_INDEX_MOD` |
-| G (L_C1R4) | `&kp _COPY` |
-| H (R_C1R4) | `&kp _COPY` |
-| J (R_C2R4) | `&kp LEFT` |
-| K (R_C3R4) | `&kp DOWN` |
-| L (R_C4R4) | `&kp UP` |
-| ; (R_C5R4) | `&kp RIGHT` |
-| ' (R_C6R4) | `&sk LSHFT` |
-| ` (L_C6R5) | `&kp _C(L)` |
-| Z (L_C5R5) | `&select_all` |
-| X (L_C4R5) | `&select_line` |
-| C (L_C3R5) | `&select_word` |
-| V (L_C2R5) | `&kp _FIND` |
-| B (L_C1R5) | `&kp _PASTE` |
-| Shift (L thumb) (L_T1) | `&kp LS TAB` |
-| Control (L thumb) (L_T2) | `&kp TAB` |
-| System (R thumb) (R_T3) | `&select_none` |
-| Control (R thumb) (R_T2) | `&extend_line` |
-| Shift (R thumb) (R_T1) | `&extend_word` |
-| N (R_C1R5) | `&kp _PASTE` |
-| M (R_C2R5) | `&kp _HOME` |
-| , (R_C3R5) | `&kp PG_DN` |
-| . (R_C4R5) | `&kp PG_UP` |
-| / (R_C5R5) | `&kp _END` |
-| PgUp (R_C6R5) | `&kp _C(L)` |
-| MoErgo logo (L) (L_C6R6) | `&kp _C(K)` |
-| Home (L_C5R6) | `&kp _UNDO` |
-| End (L_C4R6) | `&kp _REDO` |
-| ← (L_C3R6) | `&kp _FIND_PREV` |
-| → (L_C2R6) | `&kp _FIND_NEXT` |
-| Bksp (L thumb) (L_T4) | `&tog LAYER_Cursor` |
-| Alt (R thumb) (R_T6) | `&select_all` |
-| Enter (R thumb) (R_T5) | `&select_line` |
-| Space (R thumb) (R_T4) | `&select_word` |
-| ↑ (R_C2R6) | `&kp _FIND` |
-| ↓ (R_C3R6) | `&kp _FIND_PREV` |
-| [ (R_C4R6) | `&kp _FIND_NEXT` |
-| ] (R_C5R6) | `&kp _C(H)` |
-| PgDn (R_C6R6) | `&kp _C(K)` |
+| F6 (R_C2R1) | `&right_middy_tap KEY_RH_C2R1` |
+| F7 (R_C3R1) | `&right_middy_tap KEY_RH_C3R1` |
+| F8 (R_C4R1) | `&right_middy_tap KEY_RH_C4R1` |
+| F9 (R_C5R1) | `&right_middy_tap KEY_RH_C5R1` |
+| F10 (R_C6R1) | `&right_middy_tap KEY_RH_C6R1` |
+| 6 (R_C1R2) | `&right_middy_tap KEY_RH_C1R2` |
+| 7 (R_C2R2) | `&right_middy_tap KEY_RH_C2R2` |
+| 8 (R_C3R2) | `&right_middy_tap KEY_RH_C3R2` |
+| 9 (R_C4R2) | `&right_middy_tap KEY_RH_C4R2` |
+| 0 (R_C5R2) | `&right_middy_tap KEY_RH_C5R2` |
+| - (R_C6R2) | `&right_middy_tap KEY_RH_C6R2` |
+| Y (R_C1R3) | `&right_middy_tap KEY_RH_C1R3` |
+| U (R_C2R3) | `&right_middy_tap KEY_RH_C2R3` |
+| I (R_C3R3) | `&right_middy_tap KEY_RH_C3R3` |
+| O (R_C4R3) | `&right_middy_tap KEY_RH_C4R3` |
+| P (R_C5R3) | `&right_middy_tap KEY_RH_C5R3` |
+| \ (R_C6R3) | `&right_middy_tap KEY_RH_C6R3` |
+| A (L_C5R4) | `&kp LEFT_PINKY_KEY` |
+| S (L_C4R4) | `&kp LEFT_RINGY_KEY` |
+| D (L_C3R4) | `&kp LEFT_MIDDY_KEY` |
+| F (L_C2R4) | `&kp LEFT_INDEX_KEY` |
+| H (R_C1R4) | `&right_middy_tap KEY_RH_C1R4` |
+| J (R_C2R4) | `&RightMiddyIndex` |
+| L (R_C4R4) | `&RightMiddyRingy` |
+| ; (R_C5R4) | `&RightMiddyPinky` |
+| ' (R_C6R4) | `&right_middy_tap KEY_RH_C6R4` |
+| System (R thumb) (R_T3) | `&right_middy_tap KEY_RH_T3` |
+| Control (R thumb) (R_T2) | `&mo LAY_RH_T2` |
+| Shift (R thumb) (R_T1) | `&mo LAY_RH_T1` |
+| N (R_C1R5) | `&right_middy_tap KEY_RH_C1R5` |
+| M (R_C2R5) | `&right_middy_tap KEY_RH_C2R5` |
+| , (R_C3R5) | `&right_middy_tap KEY_RH_C3R5` |
+| . (R_C4R5) | `&right_middy_tap KEY_RH_C4R5` |
+| / (R_C5R5) | `&right_middy_tap KEY_RH_C5R5` |
+| Alt (R thumb) (R_T6) | `&right_middy_tap KEY_RH_T6` |
+| Enter (R thumb) (R_T5) | `&mo LAY_RH_T5` |
+| Space (R thumb) (R_T4) | `&mo LAY_RH_T4` |
+| ↑ (R_C2R6) | `&mo LAY_RH_C2R6` |
+| ↓ (R_C3R6) | `&right_middy_tap KEY_RH_C3R6` |
+| [ (R_C4R6) | `&right_middy_tap KEY_RH_C4R6` |
+| ] (R_C5R6) | `&right_middy_tap KEY_RH_C5R6` |
 
-## 12 Number
-
-From: Dvorak: Delete (L thumb), Lower: Delete (L thumb), QWERTY: Delete (L thumb)
+## 9 RightRingy
 
 | Keycap | Binding |
 | --- | --- |
-| F6 (R_C2R1) | `&kp A` |
-| F7 (R_C3R1) | `&kp B` |
-| F8 (R_C4R1) | `&kp C` |
-| F9 (R_C5R1) | `&kp D` |
-| F10 (R_C6R1) | `&kp E` |
-| 1 (L_C5R2) | `&kp ESC` |
-| 2 (L_C4R2) | `&kp INS` |
-| 3 (L_C3R2) | `&kp LS TAB` |
-| 4 (L_C2R2) | `&kp DEL` |
-| 6 (R_C1R2) | `&kp PIPE` |
-| 7 (R_C2R2) | `&kp HASH` |
-| 8 (R_C3R2) | `&kp DLLR` |
-| 9 (R_C4R2) | `&kp CARET` |
-| 0 (R_C5R2) | `&kp TILDE` |
-| - (R_C6R2) | `&kp EXCL` |
-| Q (L_C5R3) | `&kp RET` |
-| W (L_C4R3) | `&kp SPACE` |
-| E (L_C3R3) | `&kp TAB` |
-| R (L_C2R3) | `&kp BSPC` |
-| T (L_C1R3) | `&kp N0` |
-| Y (R_C1R3) | `&kp LS G` |
-| U (R_C2R3) | `&kp N7` |
-| I (R_C3R3) | `&kp N8` |
-| O (R_C4R3) | `&kp N9` |
-| P (R_C5R3) | `&kp COLON` |
-| \ (R_C6R3) | `&kp PRCNT` |
-| Esc (L_C6R4) | `&sk LSHFT` |
-| A (L_C5R4) | `&kp LEFT_PINKY_MOD` |
-| S (L_C4R4) | `&kp LEFT_RINGY_MOD` |
-| D (L_C3R4) | `&kp LEFT_MIDDY_MOD` |
-| F (L_C2R4) | `&kp LEFT_INDEX_MOD` |
-| G (L_C1R4) | `&kp X` |
-| H (R_C1R4) | `&kp K` |
-| J (R_C2R4) | `&kp N4` |
-| K (R_C3R4) | `&kp N5` |
-| L (R_C4R4) | `&kp N6` |
-| ; (R_C5R4) | `&kp MINUS` |
-| ' (R_C6R4) | `&kp PLUS` |
-| ` (L_C6R5) | `&kp E` |
-| Z (L_C5R5) | `&select_all` |
-| X (L_C4R5) | `&select_line` |
-| C (L_C3R5) | `&select_word` |
-| V (L_C2R5) | `&kp _FIND` |
-| B (L_C1R5) | `&kp F` |
-| System (R thumb) (R_T3) | `&kp LT` |
-| Control (R thumb) (R_T2) | `&kp GT` |
-| Shift (R thumb) (R_T1) | `&kp COMMA` |
-| N (R_C1R5) | `&kp J` |
-| M (R_C2R5) | `&kp N1` |
-| , (R_C3R5) | `&kp N2` |
-| . (R_C4R5) | `&kp N3` |
-| / (R_C5R5) | `&kp FSLH` |
-| PgUp (R_C6R5) | `&kp STAR` |
-| MoErgo logo (L) (L_C6R6) | `&kp UNDER` |
-| Home (L_C5R6) | `&kp _UNDO` |
-| End (L_C4R6) | `&kp _REDO` |
-| ← (L_C3R6) | `&kp _FIND_PREV` |
-| → (L_C2R6) | `&kp _FIND_NEXT` |
-| Delete (L thumb) (L_T5) | `&tog LAYER_Number` |
-| Alt (R thumb) (R_T6) | `&kp EQUAL` |
-| Enter (R thumb) (R_T5) | `&kp DOT` |
-| Space (R thumb) (R_T4) | `&kp N0` |
-| ↑ (R_C2R6) | `&kp LBKT` |
-| ↓ (R_C3R6) | `&parang_left` |
-| [ (R_C4R6) | `&parang_right` |
-| ] (R_C5R6) | `&kp RBKT` |
-| PgDn (R_C6R6) | `&kp AT` |
+| F6 (R_C2R1) | `&right_ringy_tap KEY_RH_C2R1` |
+| F7 (R_C3R1) | `&right_ringy_tap KEY_RH_C3R1` |
+| F8 (R_C4R1) | `&right_ringy_tap KEY_RH_C4R1` |
+| F9 (R_C5R1) | `&right_ringy_tap KEY_RH_C5R1` |
+| F10 (R_C6R1) | `&right_ringy_tap KEY_RH_C6R1` |
+| 6 (R_C1R2) | `&right_ringy_tap KEY_RH_C1R2` |
+| 7 (R_C2R2) | `&right_ringy_tap KEY_RH_C2R2` |
+| 8 (R_C3R2) | `&right_ringy_tap KEY_RH_C3R2` |
+| 9 (R_C4R2) | `&right_ringy_tap KEY_RH_C4R2` |
+| 0 (R_C5R2) | `&right_ringy_tap KEY_RH_C5R2` |
+| - (R_C6R2) | `&right_ringy_tap KEY_RH_C6R2` |
+| Y (R_C1R3) | `&right_ringy_tap KEY_RH_C1R3` |
+| U (R_C2R3) | `&right_ringy_tap KEY_RH_C2R3` |
+| I (R_C3R3) | `&right_ringy_tap KEY_RH_C3R3` |
+| O (R_C4R3) | `&right_ringy_tap KEY_RH_C4R3` |
+| P (R_C5R3) | `&right_ringy_tap KEY_RH_C5R3` |
+| \ (R_C6R3) | `&right_ringy_tap KEY_RH_C6R3` |
+| A (L_C5R4) | `&kp LEFT_PINKY_KEY` |
+| S (L_C4R4) | `&kp LEFT_RINGY_KEY` |
+| D (L_C3R4) | `&kp LEFT_MIDDY_KEY` |
+| F (L_C2R4) | `&kp LEFT_INDEX_KEY` |
+| H (R_C1R4) | `&right_ringy_tap KEY_RH_C1R4` |
+| J (R_C2R4) | `&RightRingyIndex` |
+| K (R_C3R4) | `&RightRingyMiddy` |
+| ; (R_C5R4) | `&RightRingyPinky` |
+| ' (R_C6R4) | `&right_ringy_tap KEY_RH_C6R4` |
+| System (R thumb) (R_T3) | `&right_ringy_tap KEY_RH_T3` |
+| Control (R thumb) (R_T2) | `&mo LAY_RH_T2` |
+| Shift (R thumb) (R_T1) | `&mo LAY_RH_T1` |
+| N (R_C1R5) | `&right_ringy_tap KEY_RH_C1R5` |
+| M (R_C2R5) | `&right_ringy_tap KEY_RH_C2R5` |
+| , (R_C3R5) | `&right_ringy_tap KEY_RH_C3R5` |
+| . (R_C4R5) | `&right_ringy_tap KEY_RH_C4R5` |
+| / (R_C5R5) | `&right_ringy_tap KEY_RH_C5R5` |
+| Alt (R thumb) (R_T6) | `&right_ringy_tap KEY_RH_T6` |
+| Enter (R thumb) (R_T5) | `&mo LAY_RH_T5` |
+| Space (R thumb) (R_T4) | `&mo LAY_RH_T4` |
+| ↑ (R_C2R6) | `&mo LAY_RH_C2R6` |
+| ↓ (R_C3R6) | `&right_ringy_tap KEY_RH_C3R6` |
+| [ (R_C4R6) | `&right_ringy_tap KEY_RH_C4R6` |
+| ] (R_C5R6) | `&right_ringy_tap KEY_RH_C5R6` |
 
-## 13 Function
-
-From: Dvorak: Shift (L thumb), Lower: Shift (L thumb), QWERTY: Shift (L thumb)
+## 10 RightPinky
 
 | Keycap | Binding |
 | --- | --- |
-| F1 (L_C6R1) | `&kp F1` |
-| F2 (L_C5R1) | `&kp F2` |
-| F3 (L_C4R1) | `&kp F3` |
-| F4 (L_C3R1) | `&kp F4` |
-| F5 (L_C2R1) | `&kp F5` |
-| F6 (R_C2R1) | `&kp F6` |
-| F7 (R_C3R1) | `&kp F7` |
-| F8 (R_C4R1) | `&kp F8` |
-| F9 (R_C5R1) | `&kp F9` |
-| F10 (R_C6R1) | `&kp F10` |
-| 1 (L_C5R2) | `&kp ESC` |
-| 2 (L_C4R2) | `&kp INS` |
-| 3 (L_C3R2) | `&kp LS TAB` |
-| 4 (L_C2R2) | `&kp DEL` |
-| 6 (R_C1R2) | `&kp C_MEDIA_HOME` |
-| 7 (R_C2R2) | `&kp C_PLAY` |
-| 8 (R_C3R2) | `&kp C_PREV` |
-| 9 (R_C4R2) | `&kp C_NEXT` |
-| 0 (R_C5R2) | `&kp K_VOL_DN` |
-| - (R_C6R2) | `&kp K_VOL_UP` |
-| Q (L_C5R3) | `&kp RET` |
-| W (L_C4R3) | `&kp SPACE` |
-| E (L_C3R3) | `&kp TAB` |
-| R (L_C2R3) | `&kp BSPC` |
-| T (L_C1R3) | `&kp K_CALC` |
-| Y (R_C1R3) | `&kp K_CALC` |
-| U (R_C2R3) | `&kp F7` |
-| I (R_C3R3) | `&kp F8` |
-| O (R_C4R3) | `&kp F9` |
-| P (R_C5R3) | `&kp F10` |
-| \ (R_C6R3) | `&kp F13` |
-| Esc (L_C6R4) | `&sk LSHFT` |
-| A (L_C5R4) | `&kp LEFT_PINKY_MOD` |
-| S (L_C4R4) | `&kp LEFT_RINGY_MOD` |
-| D (L_C3R4) | `&kp LEFT_MIDDY_MOD` |
-| F (L_C2R4) | `&kp LEFT_INDEX_MOD` |
-| G (L_C1R4) | `&kp K_WWW` |
-| H (R_C1R4) | `&kp K_WWW` |
-| J (R_C2R4) | `&kp F4` |
-| K (R_C3R4) | `&kp F5` |
-| L (R_C4R4) | `&kp F6` |
-| ; (R_C5R4) | `&kp F11` |
-| ' (R_C6R4) | `&kp F14` |
-| Z (L_C5R5) | `&select_all` |
-| X (L_C4R5) | `&select_line` |
-| C (L_C3R5) | `&select_word` |
-| V (L_C2R5) | `&kp _FIND` |
-| B (L_C1R5) | `&kp _FILES` |
-| Shift (L thumb) (L_T1) | `&tog LAYER_Function` |
-| System (R thumb) (R_T3) | `&kp C_PP` |
-| Control (R thumb) (R_T2) | `&kp C_PREV` |
-| Shift (R thumb) (R_T1) | `&kp C_NEXT` |
-| N (R_C1R5) | `&kp _FILES` |
-| M (R_C2R5) | `&kp F1` |
-| , (R_C3R5) | `&kp F2` |
-| . (R_C4R5) | `&kp F3` |
-| / (R_C5R5) | `&kp F12` |
-| PgUp (R_C6R5) | `&kp F15` |
-| Home (L_C5R6) | `&kp _UNDO` |
-| End (L_C4R6) | `&kp _REDO` |
-| ← (L_C3R6) | `&kp _FIND_PREV` |
-| → (L_C2R6) | `&kp _FIND_NEXT` |
-| Alt (R thumb) (R_T6) | `&kp C_MUTE` |
-| Enter (R thumb) (R_T5) | `&kp C_VOL_DN` |
-| Space (R thumb) (R_T4) | `&kp C_VOL_UP` |
-| ↑ (R_C2R6) | `&kp C_BRI_MAX` |
-| ↓ (R_C3R6) | `&kp C_BRI_UP` |
-| [ (R_C4R6) | `&kp C_BRI_DN` |
-| ] (R_C5R6) | `&kp C_BRI_MIN` |
-| PgDn (R_C6R6) | `&kp C_BRI_AUTO` |
+| F6 (R_C2R1) | `&right_pinky_tap KEY_RH_C2R1` |
+| F7 (R_C3R1) | `&right_pinky_tap KEY_RH_C3R1` |
+| F8 (R_C4R1) | `&right_pinky_tap KEY_RH_C4R1` |
+| F9 (R_C5R1) | `&right_pinky_tap KEY_RH_C5R1` |
+| F10 (R_C6R1) | `&right_pinky_tap KEY_RH_C6R1` |
+| 6 (R_C1R2) | `&right_pinky_tap KEY_RH_C1R2` |
+| 7 (R_C2R2) | `&right_pinky_tap KEY_RH_C2R2` |
+| 8 (R_C3R2) | `&right_pinky_tap KEY_RH_C3R2` |
+| 9 (R_C4R2) | `&right_pinky_tap KEY_RH_C4R2` |
+| 0 (R_C5R2) | `&right_pinky_tap KEY_RH_C5R2` |
+| - (R_C6R2) | `&right_pinky_tap KEY_RH_C6R2` |
+| Y (R_C1R3) | `&right_pinky_tap KEY_RH_C1R3` |
+| U (R_C2R3) | `&right_pinky_tap KEY_RH_C2R3` |
+| I (R_C3R3) | `&right_pinky_tap KEY_RH_C3R3` |
+| O (R_C4R3) | `&right_pinky_tap KEY_RH_C4R3` |
+| P (R_C5R3) | `&right_pinky_tap KEY_RH_C5R3` |
+| \ (R_C6R3) | `&right_pinky_tap KEY_RH_C6R3` |
+| A (L_C5R4) | `&kp LEFT_PINKY_KEY` |
+| S (L_C4R4) | `&kp LEFT_RINGY_KEY` |
+| D (L_C3R4) | `&kp LEFT_MIDDY_KEY` |
+| F (L_C2R4) | `&kp LEFT_INDEX_KEY` |
+| H (R_C1R4) | `&right_pinky_tap KEY_RH_C1R4` |
+| J (R_C2R4) | `&RightPinkyIndex` |
+| K (R_C3R4) | `&RightPinkyMiddy` |
+| L (R_C4R4) | `&RightPinkyRingy` |
+| ' (R_C6R4) | `&right_pinky_tap KEY_RH_C6R4` |
+| System (R thumb) (R_T3) | `&right_pinky_tap KEY_RH_T3` |
+| Control (R thumb) (R_T2) | `&mo LAY_RH_T2` |
+| Shift (R thumb) (R_T1) | `&mo LAY_RH_T1` |
+| N (R_C1R5) | `&right_pinky_tap KEY_RH_C1R5` |
+| M (R_C2R5) | `&right_pinky_tap KEY_RH_C2R5` |
+| , (R_C3R5) | `&right_pinky_tap KEY_RH_C3R5` |
+| . (R_C4R5) | `&right_pinky_tap KEY_RH_C4R5` |
+| / (R_C5R5) | `&right_pinky_tap KEY_RH_C5R5` |
+| Alt (R thumb) (R_T6) | `&right_pinky_tap KEY_RH_T6` |
+| Enter (R thumb) (R_T5) | `&mo LAY_RH_T5` |
+| Space (R thumb) (R_T4) | `&mo LAY_RH_T4` |
+| ↑ (R_C2R6) | `&mo LAY_RH_C2R6` |
+| ↓ (R_C3R6) | `&right_pinky_tap KEY_RH_C3R6` |
+| [ (R_C4R6) | `&right_pinky_tap KEY_RH_C4R6` |
+| ] (R_C5R6) | `&right_pinky_tap KEY_RH_C5R6` |
 
-## 14 Emoji
-
-From: Dvorak: →, Lower: →, QWERTY: →
-
-| Keycap | Binding |
-| --- | --- |
-| F1 (L_C6R1) | `&emoji_cloudy` |
-| F2 (L_C5R1) | `&emoji_mostly_cloudy` |
-| F3 (L_C4R1) | `&emoji_partly_cloudy` |
-| F4 (L_C3R1) | `&emoji_mostly_sunny` |
-| F5 (L_C2R1) | `&emoji_sunny` |
-| F6 (R_C2R1) | `&emoji_new_moon` |
-| F7 (R_C3R1) | `&emoji_moon_crescent` |
-| F8 (R_C4R1) | `&emoji_moon_quarter` |
-| F9 (R_C5R1) | `&emoji_moon_gibbous` |
-| F10 (R_C6R1) | `&emoji_full_moon` |
-| = (L_C6R2) | `&emoji_rainbow ` |
-| 1 (L_C5R2) | `&emoji_light_skin_tone` |
-| 2 (L_C4R2) | `&emoji_medium_light_skin_tone` |
-| 3 (L_C3R2) | `&emoji_medium_skin_tone` |
-| 4 (L_C2R2) | `&emoji_medium_dark_skin_tone` |
-| 5 (L_C1R2) | `&emoji_dark_skin_tone` |
-| 6 (R_C1R2) | `&emoji_theme_party` |
-| 7 (R_C2R2) | `&emoji_theme_love` |
-| 8 (R_C3R2) | `&emoji_theme_nature` |
-| 9 (R_C4R2) | `&emoji_theme_strength` |
-| 0 (R_C5R2) | `&emoji_theme_effort` |
-| - (R_C6R2) | `&emoji_theme_science` |
-| Tab (L_C6R3) | `&emoji_left_arrow` |
-| Q (L_C5R3) | `&emoji_bald` |
-| W (L_C4R3) | `&emoji_red_hair` |
-| E (L_C3R3) | `&emoji_curly_hair` |
-| R (L_C2R3) | `&emoji_white_hair` |
-| T (L_C1R3) | `&emoji_right_arrow` |
-| Y (R_C1R3) | `&emoji_face_laugh` |
-| U (R_C2R3) | `&emoji_face_smile` |
-| I (R_C3R3) | `&emoji_face_eyes` |
-| O (R_C4R3) | `&emoji_face_joke` |
-| P (R_C5R3) | `&emoji_face_fear` |
-| \ (R_C6R3) | `&emoji_face_surprise` |
-| Esc (L_C6R4) | `&emoji_female_sign` |
-| A (L_C5R4) | `&emoji_zwj` |
-| S (L_C4R4) | `&emoji_skin_tone_preset` |
-| D (L_C3R4) | `&emoji_gender_sign_preset` |
-| F (L_C2R4) | `&emoji_hair_style_preset` |
-| G (L_C1R4) | `&emoji_male_sign` |
-| H (R_C1R4) | `&emoji_gesture_attention` |
-| J (R_C2R4) | `&emoji_gesture_approval` |
-| K (R_C3R4) | `&emoji_gesture_gratitude` |
-| L (R_C4R4) | `&emoji_gesture_anxiety` |
-| ; (R_C5R4) | `&emoji_gesture_despair` |
-| ' (R_C6R4) | `&emoji_gesture_curious` |
-| ` (L_C6R5) | `&emoji_old_woman` |
-| Z (L_C5R5) | `&emoji_woman` |
-| X (L_C4R5) | `&emoji_girl` |
-| C (L_C3R5) | `&emoji_boy` |
-| V (L_C2R5) | `&emoji_man` |
-| B (L_C1R5) | `&emoji_old_man` |
-| Shift (L thumb) (L_T1) | `&emoji_cityscape` |
-| Control (L thumb) (L_T2) | `&emoji_cityscape_dusk` |
-| Layer (L thumb) (L_T3) | `&emoji_cityscape_night` |
-| System (R thumb) (R_T3) | `&emoji_theme_magic` |
-| Control (R thumb) (R_T2) | `&emoji_theme_space` |
-| Shift (R thumb) (R_T1) | `&emoji_theme_awesome` |
-| N (R_C1R5) | `&emoji_person_tipping_hand` |
-| M (R_C2R5) | `&emoji_person_gesturing_ok` |
-| , (R_C3R5) | `&emoji_person_bowing` |
-| . (R_C4R5) | `&emoji_person_raising_hand` |
-| / (R_C5R5) | `&emoji_person_gesturing_no` |
-| PgUp (R_C6R5) | `&emoji_person_shrugging` |
-| MoErgo logo (L) (L_C6R6) | `&emoji_theme_game` |
-| Home (L_C5R6) | `&emoji_theme_trend` |
-| End (L_C4R6) | `&emoji_baby` |
-| ← (L_C3R6) | `&emoji_baby_bottle` |
-| → (L_C2R6) | `&tog LAYER_Emoji` |
-| Bksp (L thumb) (L_T4) | `&sk LSHFT` |
-| Delete (L thumb) (L_T5) | `&emoji_sunrise` |
-| Alt (L thumb) (L_T6) | `&emoji_sunrise_mountains` |
-| Alt (R thumb) (R_T6) | `&emoji_gesture_hands` |
-| Enter (R thumb) (R_T5) | `&emoji_gesture_point` |
-| Space (R thumb) (R_T4) | `&emoji_gesture_thumbs` |
-| ↑ (R_C2R6) | `&emoji_check` |
-| ↓ (R_C3R6) | `&emoji_100` |
-| [ (R_C4R6) | `&emoji_warning` |
-| ] (R_C5R6) | `&emoji_cross` |
-| PgDn (R_C6R6) | `&emoji_question` |
-
-## 15 World
-
-From: Dvorak: ↑, Lower: ↑, QWERTY: ↑
-
-| Keycap | Binding |
-| --- | --- |
-| Q (L_C5R3) | `&world_degree_sign` |
-| W (L_C4R3) | `&world_y_base` |
-| E (L_C3R3) | `&world_u_base` |
-| R (L_C2R3) | `&world_o_base` |
-| I (R_C3R3) | `&sk LALT` |
-| O (R_C4R3) | `&sk RALT` |
-| Esc (L_C6R4) | `&world_sign_base` |
-| A (L_C5R4) | `&world_consonants_base` |
-| S (L_C4R4) | `&world_i_base` |
-| D (L_C3R4) | `&world_e_base` |
-| F (L_C2R4) | `&world_a_base` |
-| J (R_C2R4) | `&sk LSHFT` |
-| K (R_C3R4) | `&sk LCTRL` |
-| L (R_C4R4) | `&sk RCTRL` |
-| ; (R_C5R4) | `&sk RSHFT` |
-| ` (L_C6R5) | `&world_currency_base` |
-| Z (L_C5R5) | `&world_quotes_left_base` |
-| X (L_C4R5) | `&world_exclaim_left` |
-| C (L_C3R5) | `&world_question_left` |
-| V (L_C2R5) | `&world_quotes_right_base` |
-| MoErgo logo (L) (L_C6R6) | `&world_micro_sign` |
-| Home (L_C5R6) | `&world_section_sign` |
-| End (L_C4R6) | `&world_paragraph_sign` |
-| ← (L_C3R6) | `&world_o_ordinal` |
-| → (L_C2R6) | `&world_a_ordinal` |
-| ↑ (R_C2R6) | `&tog LAYER_World` |
-
-## 16 Symbol
-
-From: Dvorak: Space (R thumb), Lower: Space (R thumb), Symbol_Dvorak: Space (R thumb)
-
-| Keycap | Binding |
-| --- | --- |
-| R (L_C2R3) | `&kp QMARK` |
-| T (L_C1R3) | `&kp TILDE` |
-| U (R_C2R3) | `&sk RIGHT_INDEX_MOD` |
-| I (R_C3R3) | `&sk RIGHT_MIDDY_MOD` |
-| O (R_C4R3) | `&sk RIGHT_RINGY_MOD` |
-| P (R_C5R3) | `&sk RIGHT_PINKY_MOD` |
-| A (L_C5R4) | `&kp EQUAL` |
-| S (L_C4R4) | `&kp PLUS` |
-| D (L_C3R4) | `&kp LBKT` |
-| F (L_C2R4) | `&kp RBKT` |
-| G (L_C1R4) | `&kp GRAVE` |
-| J (R_C2R4) | `&kp LSHFT` |
-| K (R_C3R4) | `&kp TAB` |
-| L (R_C4R4) | `&kp SPACE` |
-| ; (R_C5R4) | `&kp RET` |
-| Shift (L thumb) (L_T1) | `&kp BSLH` |
-| M (R_C2R5) | `&kp DEL` |
-| , (R_C3R5) | `&kp LS TAB` |
-| . (R_C4R5) | `&kp INS` |
-| / (R_C5R5) | `&kp ESC` |
-| MoErgo logo (L) (L_C6R6) | `&dot_dot` |
-| Bksp (L thumb) (L_T4) | `&kp FSLH` |
-| Space (R thumb) (R_T4) | `&tog LAYER_Symbol` |
-
-## 17 Symbol_Dvorak
-
-From: QWERTY: Space (R thumb)
-
-| Keycap | Binding |
-| --- | --- |
-| T (L_C1R3) | `&kp TILDE` |
-| U (R_C2R3) | `&sk RIGHT_INDEX_MOD` |
-| I (R_C3R3) | `&sk RIGHT_MIDDY_MOD` |
-| O (R_C4R3) | `&sk RIGHT_RINGY_MOD` |
-| P (R_C5R3) | `&sk RIGHT_PINKY_MOD` |
-| A (L_C5R4) | `&kp RBKT` |
-| S (L_C4R4) | `&kp RBRC` |
-| D (L_C3R4) | `&kp MINUS` |
-| F (L_C2R4) | `&kp EQUAL` |
-| G (L_C1R4) | `&kp GRAVE` |
-| J (R_C2R4) | `&kp LSHFT` |
-| K (R_C3R4) | `&kp TAB` |
-| L (R_C4R4) | `&kp SPACE` |
-| ; (R_C5R4) | `&kp RET` |
-| Shift (L thumb) (L_T1) | `&kp BSLH` |
-| M (R_C2R5) | `&kp DEL` |
-| , (R_C3R5) | `&kp LS TAB` |
-| . (R_C4R5) | `&kp INS` |
-| / (R_C5R5) | `&kp ESC` |
-| MoErgo logo (L) (L_C6R6) | `&dot_dot` |
-| Bksp (L thumb) (L_T4) | `&kp LBKT` |
-| Space (R thumb) (R_T4) | `&tog LAYER_Symbol` |
-
-## 18 System
-
-From: Dvorak: Shift (R thumb), Lower: Shift (R thumb), QWERTY: Shift (R thumb)
-
-| Keycap | Binding |
-| --- | --- |
-| E (L_C3R3) | `&kp PAUSE_BREAK` |
-| R (L_C2R3) | `&kp PSCRN` |
-| T (L_C1R3) | `&rgb_ug RGB_TOG` |
-| Y (R_C1R3) | `&rgb_ug RGB_TOG` |
-| U (R_C2R3) | `&sk RIGHT_INDEX_MOD` |
-| I (R_C3R3) | `&sk RIGHT_MIDDY_MOD` |
-| O (R_C4R3) | `&sk RIGHT_RINGY_MOD` |
-| P (R_C5R3) | `&sk RIGHT_PINKY_MOD` |
-| A (L_C5R4) | `&rgb_ug RGB_SPI` |
-| S (L_C4R4) | `&rgb_ug RGB_SAI` |
-| D (L_C3R4) | `&rgb_ug RGB_HUI` |
-| F (L_C2R4) | `&rgb_ug RGB_BRI` |
-| G (L_C1R4) | `&rgb_ug RGB_EFF` |
-| H (R_C1R4) | `&rgb_ug RGB_EFF` |
-| J (R_C2R4) | `&rgb_ug RGB_BRI` |
-| K (R_C3R4) | `&rgb_ug RGB_HUI` |
-| L (R_C4R4) | `&rgb_ug RGB_SAI` |
-| ; (R_C5R4) | `&rgb_ug RGB_SPI` |
-| ' (R_C6R4) | `&kp _LOCK` |
-| Z (L_C5R5) | `&rgb_ug RGB_SPD` |
-| X (L_C4R5) | `&rgb_ug RGB_SAD` |
-| C (L_C3R5) | `&rgb_ug RGB_HUD` |
-| V (L_C2R5) | `&rgb_ug RGB_BRD` |
-| B (L_C1R5) | `&rgb_ug RGB_EFR` |
-| Shift (L thumb) (L_T1) | `&kp _LOCK` |
-| Control (L thumb) (L_T2) | `&kp _SLEEP` |
-| Layer (L thumb) (L_T3) | `&kp _POWER` |
-| Control (R thumb) (R_T2) | `&kp PAUSE_BREAK` |
-| Shift (R thumb) (R_T1) | `&tog LAYER_System` |
-| N (R_C1R5) | `&rgb_ug RGB_EFR` |
-| M (R_C2R5) | `&rgb_ug RGB_BRD` |
-| , (R_C3R5) | `&rgb_ug RGB_HUD` |
-| . (R_C4R5) | `&rgb_ug RGB_SAD` |
-| / (R_C5R5) | `&rgb_ug RGB_SPD` |
-| PgUp (R_C6R5) | `&kp _SLEEP` |
-| → (L_C2R6) | `&linux_magic_sysrq` |
-| Bksp (L thumb) (L_T4) | `&kp SLCK` |
-| Delete (L thumb) (L_T5) | `&kp KP_NUM` |
-| Alt (L thumb) (L_T6) | `&kp CAPS` |
-| Enter (R thumb) (R_T5) | `&kp PSCRN` |
-| ↑ (R_C2R6) | `&linux_magic_sysrq` |
-| ↓ (R_C3R6) | `&kp SLCK` |
-| [ (R_C4R6) | `&kp KP_NUM` |
-| ] (R_C5R6) | `&kp CAPS` |
-| PgDn (R_C6R6) | `&kp _POWER` |
-
-## 19 Mouse
-
-From: Dvorak: Enter (R thumb), Lower: Enter (R thumb), QWERTY: Enter (R thumb)
-
-| Keycap | Binding |
-| --- | --- |
-| W (L_C4R3) | `&msc SCRL_LEFT` |
-| E (L_C3R3) | `&mmv MOVE_UP` |
-| R (L_C2R3) | `&msc SCRL_RIGHT` |
-| U (R_C2R3) | `&sk RIGHT_INDEX_MOD` |
-| I (R_C3R3) | `&sk RIGHT_MIDDY_MOD` |
-| O (R_C4R3) | `&sk RIGHT_RINGY_MOD` |
-| P (R_C5R3) | `&sk RIGHT_PINKY_MOD` |
-| A (L_C5R4) | `&msc SCRL_UP` |
-| S (L_C4R4) | `&mmv MOVE_LEFT` |
-| D (L_C3R4) | `&mmv MOVE_DOWN` |
-| F (L_C2R4) | `&mmv MOVE_RIGHT` |
-| G (L_C1R4) | `&msc SCRL_UP` |
-| H (R_C1R4) | `&msc SCRL_UP` |
-| J (R_C2R4) | `&mo LAYER_MouseFast` |
-| K (R_C3R4) | `&mo LAYER_MouseWarp` |
-| L (R_C4R4) | `&mo LAYER_MouseSlow` |
-| ; (R_C5R4) | `&mkp LCLK` |
-| ' (R_C6R4) | `&mkp MB4` |
-| Z (L_C5R5) | `&msc SCRL_DOWN` |
-| X (L_C4R5) | `&mo LAYER_MouseSlow` |
-| C (L_C3R5) | `&mo LAYER_MouseWarp` |
-| V (L_C2R5) | `&mo LAYER_MouseFast` |
-| B (L_C1R5) | `&msc SCRL_DOWN` |
-| Shift (L thumb) (L_T1) | `&mkp MCLK` |
-| Control (L thumb) (L_T2) | `&kp K_APP` |
-| Layer (L thumb) (L_T3) | `&mkp MB5` |
-| Shift (R thumb) (R_T1) | `&kp _CUT` |
-| N (R_C1R5) | `&msc SCRL_DOWN` |
-| M (R_C2R5) | `&msc SCRL_LEFT` |
-| , (R_C3R5) | `&mmv MOVE_UP` |
-| . (R_C4R5) | `&msc SCRL_RIGHT` |
-| / (R_C5R5) | `&mkp RCLK` |
-| PgUp (R_C6R5) | `&mkp MB5` |
-| Bksp (L thumb) (L_T4) | `&mkp LCLK` |
-| Delete (L thumb) (L_T5) | `&mkp RCLK` |
-| Alt (L thumb) (L_T6) | `&mkp MB4` |
-| Alt (R thumb) (R_T6) | `&kp _PASTE` |
-| Enter (R thumb) (R_T5) | `&tog LAYER_Mouse` |
-| Space (R thumb) (R_T4) | `&kp _COPY` |
-| ↑ (R_C2R6) | `&mmv MOVE_LEFT` |
-| ↓ (R_C3R6) | `&mmv MOVE_DOWN` |
-| [ (R_C4R6) | `&mmv MOVE_RIGHT` |
-| ] (R_C5R6) | `&mkp MCLK` |
-| PgDn (R_C6R6) | `&kp K_APP` |
-
-## 20 MouseSlow
-
-From: Mouse: L, Mouse: X
-
-Every key passes through to the layer below.
-
-## 21 MouseFast
-
-From: Mouse: J, Mouse: V
-
-Every key passes through to the layer below.
-
-## 22 MouseWarp
-
-From: Mouse: C, Mouse: K
-
-Every key passes through to the layer below.
-
-## 23 Gaming
+## 11 Gaming
 
 | Keycap | Binding |
 | --- | --- |
@@ -1094,7 +625,505 @@ Every key passes through to the layer below.
 | ] (R_C5R6) | `&kp EQUAL` |
 | PgDn (R_C6R6) | `&kp GRAVE` |
 
-## 24 Factory
+## 12 Cursor
+
+From: Dvorak: Bksp (L thumb), Lower: Bksp (L thumb), QWERTY: Bksp (L thumb)
+
+| Keycap | Binding |
+| --- | --- |
+| 1 (L_C5R2) | `&kp ESC` |
+| 2 (L_C4R2) | `&kp INS` |
+| 3 (L_C3R2) | `&kp LS TAB` |
+| 4 (L_C2R2) | `&kp DEL` |
+| Q (L_C5R3) | `&kp RET` |
+| W (L_C4R3) | `&kp SPACE` |
+| E (L_C3R3) | `&kp TAB` |
+| R (L_C2R3) | `&kp BSPC` |
+| T (L_C1R3) | `&kp _CUT` |
+| Y (R_C1R3) | `&kp _CUT` |
+| U (R_C2R3) | `&kp LS TAB` |
+| I (R_C3R3) | `&kp _UNDO` |
+| O (R_C4R3) | `&kp _REDO` |
+| P (R_C5R3) | `&kp TAB` |
+| Esc (L_C6R4) | `&sk LSHFT` |
+| A (L_C5R4) | `&kp LEFT_PINKY_MOD` |
+| S (L_C4R4) | `&kp LEFT_RINGY_MOD` |
+| D (L_C3R4) | `&kp LEFT_MIDDY_MOD` |
+| F (L_C2R4) | `&kp LEFT_INDEX_MOD` |
+| G (L_C1R4) | `&kp _COPY` |
+| H (R_C1R4) | `&kp _COPY` |
+| J (R_C2R4) | `&kp LEFT` |
+| K (R_C3R4) | `&kp DOWN` |
+| L (R_C4R4) | `&kp UP` |
+| ; (R_C5R4) | `&kp RIGHT` |
+| ' (R_C6R4) | `&sk LSHFT` |
+| ` (L_C6R5) | `&kp _C(L)` |
+| Z (L_C5R5) | `&select_all` |
+| X (L_C4R5) | `&select_line` |
+| C (L_C3R5) | `&select_word` |
+| V (L_C2R5) | `&kp _FIND` |
+| B (L_C1R5) | `&kp _PASTE` |
+| System (R thumb) (R_T3) | `&select_none` |
+| Control (R thumb) (R_T2) | `&extend_line` |
+| Shift (R thumb) (R_T1) | `&extend_word` |
+| N (R_C1R5) | `&kp _PASTE` |
+| M (R_C2R5) | `&kp _HOME` |
+| , (R_C3R5) | `&kp PG_DN` |
+| . (R_C4R5) | `&kp PG_UP` |
+| / (R_C5R5) | `&kp _END` |
+| PgUp (R_C6R5) | `&kp _C(L)` |
+| MoErgo logo (L) (L_C6R6) | `&kp _C(K)` |
+| Home (L_C5R6) | `&kp _UNDO` |
+| End (L_C4R6) | `&kp _REDO` |
+| ← (L_C3R6) | `&kp _FIND_PREV` |
+| → (L_C2R6) | `&kp _FIND_NEXT` |
+| Bksp (L thumb) (L_T4) | `&tog LAYER_Cursor` |
+| Alt (R thumb) (R_T6) | `&select_all` |
+| Enter (R thumb) (R_T5) | `&select_line` |
+| Space (R thumb) (R_T4) | `&select_word` |
+| ↑ (R_C2R6) | `&kp _FIND` |
+| ↓ (R_C3R6) | `&kp _FIND_PREV` |
+| [ (R_C4R6) | `&kp _FIND_NEXT` |
+| ] (R_C5R6) | `&kp _C(H)` |
+| PgDn (R_C6R6) | `&kp _C(K)` |
+
+## 13 Number
+
+From: Dvorak: Delete (L thumb), Lower: Delete (L thumb), QWERTY: Delete (L thumb)
+
+| Keycap | Binding |
+| --- | --- |
+| F6 (R_C2R1) | `&kp A` |
+| F7 (R_C3R1) | `&kp B` |
+| F8 (R_C4R1) | `&kp C` |
+| F9 (R_C5R1) | `&kp D` |
+| F10 (R_C6R1) | `&kp E` |
+| 1 (L_C5R2) | `&kp ESC` |
+| 2 (L_C4R2) | `&kp INS` |
+| 3 (L_C3R2) | `&kp LS TAB` |
+| 4 (L_C2R2) | `&kp DEL` |
+| 6 (R_C1R2) | `&kp LS BSLH` |
+| 7 (R_C2R2) | `&kp LS N3` |
+| 8 (R_C3R2) | `&kp LS N4` |
+| 9 (R_C4R2) | `&kp LS N6` |
+| 0 (R_C5R2) | `&kp LS GRAVE` |
+| - (R_C6R2) | `&kp LS N1` |
+| Q (L_C5R3) | `&kp RET` |
+| W (L_C4R3) | `&kp SPACE` |
+| E (L_C3R3) | `&kp TAB` |
+| R (L_C2R3) | `&kp BSPC` |
+| T (L_C1R3) | `&kp N0` |
+| Y (R_C1R3) | `&kp LS G` |
+| U (R_C2R3) | `&kp N7` |
+| I (R_C3R3) | `&kp N8` |
+| O (R_C4R3) | `&kp N9` |
+| P (R_C5R3) | `&kp LS SEMI` |
+| \ (R_C6R3) | `&kp LS N5` |
+| Esc (L_C6R4) | `&sk LSHFT` |
+| A (L_C5R4) | `&kp LEFT_PINKY_MOD` |
+| S (L_C4R4) | `&kp LEFT_RINGY_MOD` |
+| D (L_C3R4) | `&kp LEFT_MIDDY_MOD` |
+| F (L_C2R4) | `&kp LEFT_INDEX_MOD` |
+| G (L_C1R4) | `&kp X` |
+| H (R_C1R4) | `&kp K` |
+| J (R_C2R4) | `&kp N4` |
+| K (R_C3R4) | `&kp N5` |
+| L (R_C4R4) | `&kp N6` |
+| ; (R_C5R4) | `&kp MINUS` |
+| ' (R_C6R4) | `&kp LS EQUAL` |
+| ` (L_C6R5) | `&kp E` |
+| Z (L_C5R5) | `&select_all` |
+| X (L_C4R5) | `&select_line` |
+| C (L_C3R5) | `&select_word` |
+| V (L_C2R5) | `&kp _FIND` |
+| B (L_C1R5) | `&kp F` |
+| System (R thumb) (R_T3) | `&kp LS COMMA` |
+| Control (R thumb) (R_T2) | `&kp EQUAL` |
+| Shift (R thumb) (R_T1) | `&kp COMMA` |
+| N (R_C1R5) | `&kp J` |
+| M (R_C2R5) | `&kp N1` |
+| , (R_C3R5) | `&kp N2` |
+| . (R_C4R5) | `&kp N3` |
+| / (R_C5R5) | `&kp FSLH` |
+| PgUp (R_C6R5) | `&kp LS N8` |
+| MoErgo logo (L) (L_C6R6) | `&kp LS MINUS` |
+| Home (L_C5R6) | `&kp _UNDO` |
+| End (L_C4R6) | `&kp _REDO` |
+| ← (L_C3R6) | `&kp _FIND_PREV` |
+| → (L_C2R6) | `&kp _FIND_NEXT` |
+| Delete (L thumb) (L_T5) | `&tog LAYER_Number` |
+| Alt (R thumb) (R_T6) | `&kp LS DOT` |
+| Enter (R thumb) (R_T5) | `&kp DOT` |
+| Space (R thumb) (R_T4) | `&kp N0` |
+| ↑ (R_C2R6) | `&kp LS N9` |
+| ↓ (R_C3R6) | `&kp LBKT` |
+| [ (R_C4R6) | `&kp RBKT` |
+| ] (R_C5R6) | `&kp LS N0` |
+| PgDn (R_C6R6) | `&kp LS N2` |
+
+## 14 Function
+
+From: Dvorak: Shift (L thumb), Lower: Shift (L thumb), QWERTY: Shift (L thumb)
+
+| Keycap | Binding |
+| --- | --- |
+| F1 (L_C6R1) | `&kp F1` |
+| F2 (L_C5R1) | `&kp F2` |
+| F3 (L_C4R1) | `&kp F3` |
+| F4 (L_C3R1) | `&kp F4` |
+| F5 (L_C2R1) | `&kp F5` |
+| F6 (R_C2R1) | `&kp F6` |
+| F7 (R_C3R1) | `&kp F7` |
+| F8 (R_C4R1) | `&kp F8` |
+| F9 (R_C5R1) | `&kp F9` |
+| F10 (R_C6R1) | `&kp F10` |
+| 1 (L_C5R2) | `&kp ESC` |
+| 2 (L_C4R2) | `&kp INS` |
+| 3 (L_C3R2) | `&kp LS TAB` |
+| 4 (L_C2R2) | `&kp DEL` |
+| 6 (R_C1R2) | `&kp C_MEDIA_HOME` |
+| 7 (R_C2R2) | `&kp C_PLAY` |
+| 8 (R_C3R2) | `&kp C_PREV` |
+| 9 (R_C4R2) | `&kp C_NEXT` |
+| 0 (R_C5R2) | `&kp K_VOL_DN` |
+| - (R_C6R2) | `&kp K_VOL_UP` |
+| Q (L_C5R3) | `&kp RET` |
+| W (L_C4R3) | `&kp SPACE` |
+| E (L_C3R3) | `&kp TAB` |
+| R (L_C2R3) | `&kp BSPC` |
+| T (L_C1R3) | `&kp K_CALC` |
+| Y (R_C1R3) | `&kp K_CALC` |
+| U (R_C2R3) | `&kp F7` |
+| I (R_C3R3) | `&kp F8` |
+| O (R_C4R3) | `&kp F9` |
+| P (R_C5R3) | `&kp F10` |
+| \ (R_C6R3) | `&kp F13` |
+| Esc (L_C6R4) | `&sk LSHFT` |
+| A (L_C5R4) | `&kp LEFT_PINKY_MOD` |
+| S (L_C4R4) | `&kp LEFT_RINGY_MOD` |
+| D (L_C3R4) | `&kp LEFT_MIDDY_MOD` |
+| F (L_C2R4) | `&kp LEFT_INDEX_MOD` |
+| G (L_C1R4) | `&kp K_WWW` |
+| H (R_C1R4) | `&kp K_WWW` |
+| J (R_C2R4) | `&kp F4` |
+| K (R_C3R4) | `&kp F5` |
+| L (R_C4R4) | `&kp F6` |
+| ; (R_C5R4) | `&kp F11` |
+| ' (R_C6R4) | `&kp F14` |
+| Z (L_C5R5) | `&select_all` |
+| X (L_C4R5) | `&select_line` |
+| C (L_C3R5) | `&select_word` |
+| V (L_C2R5) | `&kp _FIND` |
+| B (L_C1R5) | `&kp _FILES` |
+| Shift (L thumb) (L_T1) | `&tog LAYER_Function` |
+| System (R thumb) (R_T3) | `&kp C_PREV` |
+| Control (R thumb) (R_T2) | `&kp C_PP` |
+| Shift (R thumb) (R_T1) | `&kp C_MUTE` |
+| N (R_C1R5) | `&kp _FILES` |
+| M (R_C2R5) | `&kp F1` |
+| , (R_C3R5) | `&kp F2` |
+| . (R_C4R5) | `&kp F3` |
+| / (R_C5R5) | `&kp F12` |
+| PgUp (R_C6R5) | `&kp F15` |
+| Home (L_C5R6) | `&kp _UNDO` |
+| End (L_C4R6) | `&kp _REDO` |
+| ← (L_C3R6) | `&kp _FIND_PREV` |
+| → (L_C2R6) | `&kp _FIND_NEXT` |
+| Alt (R thumb) (R_T6) | `&kp C_NEXT` |
+| Enter (R thumb) (R_T5) | `&kp C_VOL_DN` |
+| Space (R thumb) (R_T4) | `&kp C_VOL_UP` |
+| ↑ (R_C2R6) | `&kp C_BRI_MAX` |
+| ↓ (R_C3R6) | `&kp C_BRI_UP` |
+| [ (R_C4R6) | `&kp C_BRI_DN` |
+| ] (R_C5R6) | `&kp C_BRI_MIN` |
+| PgDn (R_C6R6) | `&kp C_BRI_AUTO` |
+
+## 15 Symbol
+
+From: Dvorak: Space (R thumb), Lower: Space (R thumb), Symbol_Dvorak: Space (R thumb)
+
+| Keycap | Binding |
+| --- | --- |
+| R (L_C2R3) | `&kp QMARK` |
+| T (L_C1R3) | `&kp TILDE` |
+| U (R_C2R3) | `&sk RIGHT_INDEX_MOD` |
+| I (R_C3R3) | `&sk RIGHT_MIDDY_MOD` |
+| O (R_C4R3) | `&sk RIGHT_RINGY_MOD` |
+| P (R_C5R3) | `&sk RIGHT_PINKY_MOD` |
+| A (L_C5R4) | `&kp EQUAL` |
+| S (L_C4R4) | `&kp PLUS` |
+| D (L_C3R4) | `&kp LBKT` |
+| F (L_C2R4) | `&kp RBKT` |
+| G (L_C1R4) | `&kp GRAVE` |
+| J (R_C2R4) | `&kp LSHFT` |
+| K (R_C3R4) | `&kp TAB` |
+| L (R_C4R4) | `&kp SPACE` |
+| ; (R_C5R4) | `&kp RET` |
+| Shift (L thumb) (L_T1) | `&kp BSLH` |
+| M (R_C2R5) | `&kp DEL` |
+| , (R_C3R5) | `&kp LS TAB` |
+| . (R_C4R5) | `&kp INS` |
+| / (R_C5R5) | `&kp ESC` |
+| MoErgo logo (L) (L_C6R6) | `&dot_dot` |
+| Bksp (L thumb) (L_T4) | `&kp FSLH` |
+| Space (R thumb) (R_T4) | `&tog LAYER_Symbol` |
+
+## 16 Symbol_Dvorak
+
+From: QWERTY: Space (R thumb)
+
+| Keycap | Binding |
+| --- | --- |
+| T (L_C1R3) | `&kp TILDE` |
+| U (R_C2R3) | `&sk RIGHT_INDEX_MOD` |
+| I (R_C3R3) | `&sk RIGHT_MIDDY_MOD` |
+| O (R_C4R3) | `&sk RIGHT_RINGY_MOD` |
+| P (R_C5R3) | `&sk RIGHT_PINKY_MOD` |
+| A (L_C5R4) | `&kp RBKT` |
+| S (L_C4R4) | `&kp RBRC` |
+| D (L_C3R4) | `&kp MINUS` |
+| F (L_C2R4) | `&kp EQUAL` |
+| G (L_C1R4) | `&kp GRAVE` |
+| J (R_C2R4) | `&kp LSHFT` |
+| K (R_C3R4) | `&kp TAB` |
+| L (R_C4R4) | `&kp SPACE` |
+| ; (R_C5R4) | `&kp RET` |
+| Shift (L thumb) (L_T1) | `&kp BSLH` |
+| M (R_C2R5) | `&kp DEL` |
+| , (R_C3R5) | `&kp LS TAB` |
+| . (R_C4R5) | `&kp INS` |
+| / (R_C5R5) | `&kp ESC` |
+| MoErgo logo (L) (L_C6R6) | `&dot_dot` |
+| Bksp (L thumb) (L_T4) | `&kp LBKT` |
+| Space (R thumb) (R_T4) | `&tog LAYER_Symbol` |
+
+## 17 Mouse
+
+From: Dvorak: Enter (R thumb), Lower: Enter (R thumb), QWERTY: Enter (R thumb)
+
+| Keycap | Binding |
+| --- | --- |
+| W (L_C4R3) | `&msc MOUSE_SCROLL_LEFT` |
+| E (L_C3R3) | `&mmv MOVE_UP` |
+| R (L_C2R3) | `&msc MOUSE_SCROLL_RIGHT` |
+| Y (R_C1R3) | `&msc MOUSE_SCROLL_LEFT` |
+| U (R_C2R3) | `&mkp LCLK` |
+| I (R_C3R3) | `&mkp MCLK` |
+| O (R_C4R3) | `&mkp RCLK` |
+| P (R_C5R3) | `&msc MOUSE_SCROLL_RIGHT` |
+| A (L_C5R4) | `&msc MOUSE_SCROLL_UP` |
+| S (L_C4R4) | `&mmv MOVE_LEFT` |
+| D (L_C3R4) | `&mmv MOVE_DOWN` |
+| F (L_C2R4) | `&mmv MOVE_RIGHT` |
+| G (L_C1R4) | `&msc MOUSE_SCROLL_UP` |
+| H (R_C1R4) | `&msc MOUSE_SCROLL_UP` |
+| J (R_C2R4) | `&mo LAYER_Mouse_fast` |
+| K (R_C3R4) | `&mo LAYER_Mouse_warp` |
+| L (R_C4R4) | `&mo LAYER_Mouse_slow` |
+| ; (R_C5R4) | `&kp K_APP` |
+| ' (R_C6R4) | `&mkp MB4` |
+| Z (L_C5R5) | `&msc MOUSE_SCROLL_DOWN` |
+| X (L_C4R5) | `&mo LAYER_Mouse_slow` |
+| C (L_C3R5) | `&mo LAYER_Mouse_warp` |
+| V (L_C2R5) | `&mo LAYER_Mouse_fast` |
+| B (L_C1R5) | `&msc MOUSE_SCROLL_DOWN` |
+| Shift (L thumb) (L_T1) | `&mkp MCLK` |
+| Control (L thumb) (L_T2) | `&kp K_APP` |
+| Layer (L thumb) (L_T3) | `&mkp MB5` |
+| System (R thumb) (R_T3) | `&kp _CUT` |
+| Control (R thumb) (R_T2) | `&kp _COPY` |
+| Shift (R thumb) (R_T1) | `&kp _PASTE` |
+| N (R_C1R5) | `&msc MOUSE_SCROLL_DOWN` |
+| M (R_C2R5) | `&mmv MOVE_LEFT` |
+| , (R_C3R5) | `&mmv MOVE_UP` |
+| . (R_C4R5) | `&mmv MOVE_DOWN` |
+| / (R_C5R5) | `&mmv MOVE_RIGHT` |
+| PgUp (R_C6R5) | `&mkp MB5` |
+| End (L_C4R6) | `&kp _CUT` |
+| ← (L_C3R6) | `&kp _COPY` |
+| → (L_C2R6) | `&kp _PASTE` |
+| Bksp (L thumb) (L_T4) | `&mkp LCLK` |
+| Delete (L thumb) (L_T5) | `&mkp RCLK` |
+| Alt (L thumb) (L_T6) | `&mkp MB4` |
+| Enter (R thumb) (R_T5) | `&tog LAYER_Mouse` |
+| ↑ (R_C2R6) | `&kp RIGHT_INDEX_MOD` |
+| ↓ (R_C3R6) | `&kp RIGHT_MIDDY_MOD` |
+| [ (R_C4R6) | `&kp RIGHT_RINGY_MOD` |
+| ] (R_C5R6) | `&kp RIGHT_PINKY_MOD` |
+
+## 18 System
+
+From: Dvorak: Shift (R thumb), Lower: Shift (R thumb), QWERTY: Shift (R thumb)
+
+| Keycap | Binding |
+| --- | --- |
+| Q (L_C5R3) | `&rgb_ug RGB_SPI` |
+| W (L_C4R3) | `&rgb_ug RGB_SAI` |
+| E (L_C3R3) | `&rgb_ug RGB_HUI` |
+| R (L_C2R3) | `&rgb_ug RGB_BRI` |
+| T (L_C1R3) | `&rgb_ug RGB_EFF` |
+| Y (R_C1R3) | `&rgb_ug RGB_EFF` |
+| U (R_C2R3) | `&rgb_ug RGB_BRI` |
+| I (R_C3R3) | `&rgb_ug RGB_HUI` |
+| O (R_C4R3) | `&rgb_ug RGB_SAI` |
+| P (R_C5R3) | `&rgb_ug RGB_SPI` |
+| A (L_C5R4) | `&rgb_ug RGB_SPD` |
+| S (L_C4R4) | `&rgb_ug RGB_SAD` |
+| D (L_C3R4) | `&rgb_ug RGB_HUD` |
+| F (L_C2R4) | `&rgb_ug RGB_BRD` |
+| G (L_C1R4) | `&rgb_ug RGB_EFR` |
+| H (R_C1R4) | `&rgb_ug RGB_EFR` |
+| J (R_C2R4) | `&rgb_ug RGB_BRD` |
+| K (R_C3R4) | `&rgb_ug RGB_HUD` |
+| L (R_C4R4) | `&rgb_ug RGB_SAD` |
+| ; (R_C5R4) | `&rgb_ug RGB_SPD` |
+| X (L_C4R5) | `&kp K_APP` |
+| C (L_C3R5) | `&kp PSCRN` |
+| V (L_C2R5) | `&kp PAUSE_BREAK` |
+| B (L_C1R5) | `&rgb_ug RGB_TOG` |
+| Shift (L thumb) (L_T1) | `&kp _LOCK` |
+| Control (L thumb) (L_T2) | `&kp _SLEEP` |
+| Layer (L thumb) (L_T3) | `&kp _POWER` |
+| Control (R thumb) (R_T2) | `&linux_magic_sysrq` |
+| Shift (R thumb) (R_T1) | `&tog LAYER_System` |
+| N (R_C1R5) | `&rgb_ug RGB_TOG` |
+| M (R_C2R5) | `&kp SLCK` |
+| , (R_C3R5) | `&kp KP_NUM` |
+| . (R_C4R5) | `&kp CAPS` |
+| / (R_C5R5) | `&kp _LOCK` |
+| PgUp (R_C6R5) | `&kp _SLEEP` |
+| → (L_C2R6) | `&linux_magic_sysrq` |
+| Bksp (L thumb) (L_T4) | `&kp SLCK` |
+| Delete (L thumb) (L_T5) | `&kp KP_NUM` |
+| Alt (L thumb) (L_T6) | `&kp CAPS` |
+| Alt (R thumb) (R_T6) | `&kp K_APP` |
+| Enter (R thumb) (R_T5) | `&kp PSCRN` |
+| Space (R thumb) (R_T4) | `&kp PAUSE_BREAK` |
+| ↑ (R_C2R6) | `&kp RIGHT_INDEX_MOD` |
+| ↓ (R_C3R6) | `&kp RIGHT_MIDDY_MOD` |
+| [ (R_C4R6) | `&kp RIGHT_RINGY_MOD` |
+| ] (R_C5R6) | `&kp RIGHT_PINKY_MOD` |
+| PgDn (R_C6R6) | `&kp _POWER` |
+
+## 19 Emoji
+
+From: Dvorak: →, Lower: →, QWERTY: →
+
+| Keycap | Binding |
+| --- | --- |
+| F1 (L_C6R1) | `&emoji_cloudy` |
+| F2 (L_C5R1) | `&emoji_mostly_cloudy` |
+| F3 (L_C4R1) | `&emoji_partly_cloudy` |
+| F4 (L_C3R1) | `&emoji_mostly_sunny` |
+| F5 (L_C2R1) | `&emoji_sunny` |
+| F6 (R_C2R1) | `&emoji_new_moon` |
+| F7 (R_C3R1) | `&emoji_moon_crescent` |
+| F8 (R_C4R1) | `&emoji_moon_quarter` |
+| F9 (R_C5R1) | `&emoji_moon_gibbous` |
+| F10 (R_C6R1) | `&emoji_full_moon` |
+| = (L_C6R2) | `&emoji_rainbow ` |
+| 1 (L_C5R2) | `&emoji_light_skin_tone` |
+| 2 (L_C4R2) | `&emoji_medium_light_skin_tone` |
+| 3 (L_C3R2) | `&emoji_medium_skin_tone` |
+| 4 (L_C2R2) | `&emoji_medium_dark_skin_tone` |
+| 5 (L_C1R2) | `&emoji_dark_skin_tone` |
+| 6 (R_C1R2) | `&emoji_theme_party` |
+| 7 (R_C2R2) | `&emoji_theme_love` |
+| 8 (R_C3R2) | `&emoji_theme_nature` |
+| 9 (R_C4R2) | `&emoji_theme_strength` |
+| 0 (R_C5R2) | `&emoji_theme_effort` |
+| - (R_C6R2) | `&emoji_theme_science` |
+| Tab (L_C6R3) | `&emoji_left_arrow` |
+| Q (L_C5R3) | `&emoji_bald` |
+| W (L_C4R3) | `&emoji_red_hair` |
+| E (L_C3R3) | `&emoji_curly_hair` |
+| R (L_C2R3) | `&emoji_white_hair` |
+| T (L_C1R3) | `&emoji_right_arrow` |
+| Y (R_C1R3) | `&emoji_face_laugh` |
+| U (R_C2R3) | `&emoji_face_smile` |
+| I (R_C3R3) | `&emoji_face_eyes` |
+| O (R_C4R3) | `&emoji_face_joke` |
+| P (R_C5R3) | `&emoji_face_fear` |
+| \ (R_C6R3) | `&emoji_face_surprise` |
+| Esc (L_C6R4) | `&emoji_male_sign` |
+| A (L_C5R4) | `&emoji_hair_style_preset` |
+| S (L_C4R4) | `&emoji_skin_tone_preset` |
+| D (L_C3R4) | `&emoji_gender_sign_preset` |
+| F (L_C2R4) | `&sk LSHFT` |
+| G (L_C1R4) | `&emoji_female_sign` |
+| H (R_C1R4) | `&emoji_gesture_attention` |
+| J (R_C2R4) | `&emoji_gesture_approval` |
+| K (R_C3R4) | `&emoji_gesture_gratitude` |
+| L (R_C4R4) | `&emoji_gesture_anxiety` |
+| ; (R_C5R4) | `&emoji_gesture_despair` |
+| ' (R_C6R4) | `&emoji_gesture_curious` |
+| ` (L_C6R5) | `&emoji_old_man` |
+| Z (L_C5R5) | `&emoji_man` |
+| X (L_C4R5) | `&emoji_boy` |
+| C (L_C3R5) | `&emoji_girl` |
+| V (L_C2R5) | `&emoji_woman` |
+| B (L_C1R5) | `&emoji_old_woman` |
+| Shift (L thumb) (L_T1) | `&emoji_cityscape` |
+| Control (L thumb) (L_T2) | `&emoji_cityscape_dusk` |
+| Layer (L thumb) (L_T3) | `&emoji_cityscape_night` |
+| System (R thumb) (R_T3) | `&emoji_theme_magic` |
+| Control (R thumb) (R_T2) | `&emoji_theme_space` |
+| Shift (R thumb) (R_T1) | `&emoji_theme_awesome` |
+| N (R_C1R5) | `&emoji_person_tipping_hand` |
+| M (R_C2R5) | `&emoji_person_gesturing_ok` |
+| , (R_C3R5) | `&emoji_person_bowing` |
+| . (R_C4R5) | `&emoji_person_raising_hand` |
+| / (R_C5R5) | `&emoji_person_gesturing_no` |
+| PgUp (R_C6R5) | `&emoji_theme_sigh` |
+| MoErgo logo (L) (L_C6R6) | `&emoji_theme_game` |
+| Home (L_C5R6) | `&emoji_theme_trend` |
+| End (L_C4R6) | `&emoji_baby` |
+| ← (L_C3R6) | `&emoji_baby_bottle` |
+| → (L_C2R6) | `&tog LAYER_Emoji` |
+| Bksp (L thumb) (L_T4) | `&emoji_zwj` |
+| Delete (L thumb) (L_T5) | `&emoji_sunrise` |
+| Alt (L thumb) (L_T6) | `&emoji_sunrise_mountains` |
+| Alt (R thumb) (R_T6) | `&emoji_gesture_hands` |
+| Enter (R thumb) (R_T5) | `&emoji_gesture_point` |
+| Space (R thumb) (R_T4) | `&emoji_gesture_thumbs` |
+| ↑ (R_C2R6) | `&emoji_check` |
+| ↓ (R_C3R6) | `&emoji_100` |
+| [ (R_C4R6) | `&emoji_warning` |
+| ] (R_C5R6) | `&emoji_cross` |
+| PgDn (R_C6R6) | `&emoji_question` |
+
+## 20 World
+
+From: Dvorak: ↑, Lower: ↑, QWERTY: ↑
+
+| Keycap | Binding |
+| --- | --- |
+| W (L_C4R3) | `&world_y_base` |
+| E (L_C3R3) | `&world_o_base` |
+| R (L_C2R3) | `&world_u_base` |
+| T (L_C1R3) | `&world_sign_angle` |
+| I (R_C3R3) | `&sk LALT` |
+| O (R_C4R3) | `&sk RALT` |
+| A (L_C5R4) | `&world_consonants_base` |
+| S (L_C4R4) | `&world_i_base` |
+| D (L_C3R4) | `&world_a_base` |
+| F (L_C2R4) | `&world_e_base` |
+| G (L_C1R4) | `&world_sign_dash` |
+| J (R_C2R4) | `&sk LSHFT` |
+| K (R_C3R4) | `&sk LCTRL` |
+| L (R_C4R4) | `&sk RCTRL` |
+| ; (R_C5R4) | `&sk RSHFT` |
+| ` (L_C6R5) | `&world_currency_base` |
+| Z (L_C5R5) | `&world_quotes_left_base` |
+| X (L_C4R5) | `&world_sign_landmark` |
+| C (L_C3R5) | `&world_sign_ordinal` |
+| V (L_C2R5) | `&world_sign_exclaim` |
+| B (L_C1R5) | `&world_sign_question` |
+| MoErgo logo (L) (L_C6R6) | `&world_sign_base` |
+| Home (L_C5R6) | `&world_quotes_right_base` |
+| ↑ (R_C2R6) | `&tog LAYER_World` |
+
+## 21 Factory
 
 | Keycap | Binding |
 | --- | --- |
@@ -1179,48 +1208,70 @@ Every key passes through to the layer below.
 | ] (R_C5R6) | `&kp RBKT` |
 | PgDn (R_C6R6) | `&kp PG_DN` |
 
-## 25 Lower
+## 22 Lower
 
-From: Dvorak: PgUp, Dvorak: `, QWERTY: PgUp, QWERTY: `
+From: Dvorak: Control (L thumb), Dvorak: Control (R thumb), QWERTY: Control (L thumb), QWERTY: Control (R thumb)
 
 | Keycap | Binding |
 | --- | --- |
-| F6 (R_C2R1) | `&kp KP_NUM` |
-| F7 (R_C3R1) | `&kp KP_SLASH` |
-| F8 (R_C4R1) | `&kp KP_MULTIPLY` |
-| F9 (R_C5R1) | `&kp KP_MINUS` |
-| 6 (R_C1R2) | `&kp KP_CLEAR` |
-| 7 (R_C2R2) | `&kp KP_N7` |
-| 8 (R_C3R2) | `&kp KP_N8` |
-| 9 (R_C4R2) | `&kp KP_N9` |
-| 0 (R_C5R2) | `&kp KP_MINUS` |
-| - (R_C6R2) | `&kp FSLH` |
-| Y (R_C1R3) | `&kp KP_LPAR` |
-| U (R_C2R3) | `&kp KP_N4` |
-| I (R_C3R3) | `&kp KP_N5` |
-| O (R_C4R3) | `&kp KP_N6` |
-| P (R_C5R3) | `&kp KP_PLUS` |
-| \ (R_C6R3) | `&kp KP_MULTIPLY` |
-| H (R_C1R4) | `&kp KP_RPAR` |
-| J (R_C2R4) | `&kp KP_N1` |
-| K (R_C3R4) | `&kp KP_N2` |
-| L (R_C4R4) | `&kp KP_N3` |
-| ; (R_C5R4) | `&kp KP_ENTER` |
-| ' (R_C6R4) | `&kp KP_EQUAL` |
+| Q (L_C5R3) | `&kp KP_N1` |
+| W (L_C4R3) | `&kp KP_N2` |
+| E (L_C3R3) | `&kp KP_N3` |
+| R (L_C2R3) | `&kp KP_N4` |
+| T (L_C1R3) | `&kp KP_N5` |
+| Y (R_C1R3) | `&kp KP_N6` |
+| U (R_C2R3) | `&kp KP_N7` |
+| I (R_C3R3) | `&kp KP_N8` |
+| O (R_C4R3) | `&kp KP_N9` |
+| P (R_C5R3) | `&kp KP_N0` |
+| A (L_C5R4) | `&sk LEFT_PINKY_MOD` |
+| S (L_C4R4) | `&sk LEFT_RINGY_MOD` |
+| D (L_C3R4) | `&sk LEFT_MIDDY_MOD` |
+| F (L_C2R4) | `&sk LEFT_INDEX_MOD` |
+| G (L_C1R4) | `&kp KP_MINUS` |
+| H (R_C1R4) | `&kp KP_SLASH` |
+| J (R_C2R4) | `&sk RIGHT_INDEX_MOD` |
+| K (R_C3R4) | `&sk RIGHT_MIDDY_MOD` |
+| L (R_C4R4) | `&sk RIGHT_RINGY_MOD` |
+| ; (R_C5R4) | `&sk RIGHT_PINKY_MOD` |
+| Z (L_C5R5) | `&kp KP_LPAR` |
+| X (L_C4R5) | `&kp KP_COMMA` |
+| C (L_C3R5) | `&kp KP_DOT` |
+| V (L_C2R5) | `&kp KP_RPAR` |
+| B (L_C1R5) | `&kp KP_PLUS` |
 | Shift (L thumb) (L_T1) | `&tog LAYER_Function` |
+| Layer (L thumb) (L_T3) | `&kp RALT` |
+| System (R thumb) (R_T3) | `&kp RALT` |
 | Shift (R thumb) (R_T1) | `&tog LAYER_System` |
-| N (R_C1R5) | `&kp KP_N0` |
-| M (R_C2R5) | `&kp KP_N0` |
-| , (R_C3R5) | `&kp KP_COMMA` |
-| . (R_C4R5) | `&kp KP_DOT` |
+| N (R_C1R5) | `&kp KP_MULTIPLY` |
+| M (R_C2R5) | `&kp KP_NUM` |
+| , (R_C3R5) | `&kp KP_CLEAR` |
+| . (R_C4R5) | `&kp KP_EQUAL` |
 | / (R_C5R5) | `&kp KP_ENTER` |
-| MoErgo logo (L) (L_C6R6) | `&kp RALT` |
 | → (L_C2R6) | `&tog LAYER_Emoji` |
 | Bksp (L thumb) (L_T4) | `&tog LAYER_Cursor` |
 | Delete (L thumb) (L_T5) | `&tog LAYER_Number` |
 | Enter (R thumb) (R_T5) | `&tog LAYER_Mouse` |
 | Space (R thumb) (R_T4) | `&tog LAYER_Symbol` |
 | ↑ (R_C2R6) | `&tog LAYER_World` |
+
+## 23 Mouse_slow
+
+From: Mouse: L, Mouse: X
+
+Every key passes through to the layer below.
+
+## 24 Mouse_fast
+
+From: Mouse: J, Mouse: V
+
+Every key passes through to the layer below.
+
+## 25 Mouse_warp
+
+From: Mouse: C, Mouse: K
+
+Every key passes through to the layer below.
 
 ## 26 Magic
 
@@ -1245,7 +1296,7 @@ From: Dvorak: PgUp, Dvorak: `, QWERTY: PgUp, QWERTY: `
 | ` (L_C6R5) | `&reset` |
 | Shift (L thumb) (L_T1) | `&bt_2` |
 | Control (L thumb) (L_T2) | `&bt_3` |
-| Layer (L thumb) (L_T3) | `&tog 24` |
+| Layer (L thumb) (L_T3) | `&tog 21` |
 | PgUp (R_C6R5) | `&reset` |
 | Bksp (L thumb) (L_T4) | `&bt_0` |
 | Delete (L thumb) (L_T5) | `&bt_1` |

@@ -102,7 +102,8 @@ layers:
     tl: ;
   - t: SQT
     tl: ''''
-  - t: Lower
+  - t: '&sticky_key_oneshot LSFT'
+    h: LSFT
     tl: '`'
   - t: Z
     tl: Z
@@ -117,13 +118,14 @@ layers:
   - t: ESC
     h: Function
     tl: Shift
-  - t: LBKT
+  - t: Lower
     tl: Control
-  - t: RBKT
+  - t: PG UP
     tl: Layer
-  - t: Gui+LEFT
+  - t: '&msc MOVE_Y(33 * -1)'
     tl: System
-  - t: Gui+RIGHT
+  - t: INSERT
+    h: Lower
     tl: Control
   - t: ENTER
     h: System
@@ -138,7 +140,8 @@ layers:
     tl: .
   - t: FSLH
     tl: /
-  - t: Lower
+  - t: '&sticky_key_oneshot RSFT'
+    h: RSFT
     tl: PgUp
   - t: Magic
     h: hold
@@ -151,7 +154,7 @@ layers:
   - t: RPAR
     s: GT
     tl: ←
-  - t: GRAVE
+  - t: '&sticky_key_oneshot LSFT'
     h: Emoji
     tl: →
   - t: BACKSPACE
@@ -160,10 +163,9 @@ layers:
   - t: DELETE
     h: Number
     tl: Delete
-  - t: INSERT
-    h: Typing
+  - t: PG DN
     tl: Alt
-  - t: Typing
+  - t: '&msc MOVE_Y(33 * -1 * -1)'
     tl: Alt
   - t: TAB
     h: Mouse
@@ -171,14 +173,14 @@ layers:
   - t: SPACE
     h: Symbol_Dvorak
     tl: Space
-  - t: PAGE UP
+  - t: '&sticky_key_oneshot RSFT'
     h: World
     tl: ↑
-  - t: '&msc SCRL_UP'
+  - t: LBKT
     tl: ↓
-  - t: '&msc SCRL_DOWN'
+  - t: RBKT
     tl: '['
-  - t: PG DN
+  - t: GRAVE
     tl: ']'
   - t: Magic
     h: hold
@@ -284,7 +286,8 @@ layers:
     tl: ;
   - t: MINUS
     tl: ''''
-  - t: Lower
+  - t: '&sticky_key_oneshot LSFT'
+    h: LSFT
     tl: '`'
   - t: SEMI
     tl: Z
@@ -299,13 +302,14 @@ layers:
   - t: ESC
     h: Function
     tl: Shift
-  - t: LBKT
+  - t: Lower
     tl: Control
-  - t: RBKT
+  - t: PG UP
     tl: Layer
-  - t: Gui+LEFT
+  - t: '&msc MOVE_Y(33 * -1)'
     tl: System
-  - t: Gui+RIGHT
+  - t: INSERT
+    h: Lower
     tl: Control
   - t: ENTER
     h: System
@@ -320,7 +324,8 @@ layers:
     tl: .
   - t: Z
     tl: /
-  - t: Lower
+  - t: '&sticky_key_oneshot RSFT'
+    h: RSFT
     tl: PgUp
   - t: Magic
     h: hold
@@ -333,7 +338,7 @@ layers:
   - t: RPAR
     s: GT
     tl: ←
-  - t: GRAVE
+  - t: '&sticky_key_oneshot LSFT'
     h: Emoji
     tl: →
   - t: BACKSPACE
@@ -342,10 +347,9 @@ layers:
   - t: DELETE
     h: Number
     tl: Delete
-  - t: INSERT
-    h: Typing
+  - t: PG DN
     tl: Alt
-  - t: Typing
+  - t: '&msc MOVE_Y(33 * -1 * -1)'
     tl: Alt
   - t: TAB
     h: Mouse
@@ -353,14 +357,14 @@ layers:
   - t: SPACE
     h: Symbol
     tl: Space
-  - t: PAGE UP
+  - t: '&sticky_key_oneshot RSFT'
     h: World
     tl: ↑
-  - t: '&msc SCRL_UP'
+  - t: LBKT
     tl: ↓
-  - t: '&msc SCRL_DOWN'
+  - t: RBKT
     tl: '['
-  - t: PG DN
+  - t: GRAVE
     tl: ']'
   - t: Magic
     h: hold
@@ -516,8 +520,7 @@ layers:
     tl: B
   - t: ESC
     tl: Shift
-  - t: ▽
-    type: trans
+  - t: '0'
     tl: Control
   - t: ▽
     type: trans
@@ -525,8 +528,7 @@ layers:
   - t: ▽
     type: trans
     tl: System
-  - t: ▽
-    type: trans
+  - t: INSERT
     tl: Control
   - t: ENTER
     tl: Shift
@@ -560,22 +562,23 @@ layers:
   - t: ▽
     type: trans
     tl: ←
-  - t: GRAVE
+  - t: LSFT
     tl: →
   - t: BACKSPACE
     tl: Bksp
   - t: DELETE
-    tl: Delete
-  - t: INSERT
     type: held
+    tl: Delete
+  - type: held
     tl: Alt
-  - t: '0'
+  - t: ▽
+    type: trans
     tl: Alt
   - t: TAB
     tl: Enter
   - t: SPACE
     tl: Space
-  - t: PAGE UP
+  - t: RSFT
     tl: ↑
   - t: ▽
     type: trans
@@ -717,14 +720,11 @@ layers:
     tl: V
   - t: '&left_pinky_tap B'
     tl: B
-  - t: ▽
-    type: trans
+  - t: Function
     tl: Shift
-  - t: ▽
-    type: trans
+  - t: Lower
     tl: Control
-  - t: ▽
-    type: trans
+  - t: '&left_pinky_tap PG_UP'
     tl: Layer
   - t: ▽
     type: trans
@@ -762,16 +762,13 @@ layers:
     tl: End
   - t: '&left_pinky_tap RPAR'
     tl: ←
-  - t: '&left_pinky_tap GRAVE'
+  - t: Emoji
     tl: →
-  - t: ▽
-    type: trans
+  - t: Cursor
     tl: Bksp
-  - t: ▽
-    type: trans
+  - t: Number
     tl: Delete
-  - t: ▽
-    type: trans
+  - t: '&left_pinky_tap PG_DN'
     tl: Alt
   - t: ▽
     type: trans
@@ -925,14 +922,11 @@ layers:
     tl: V
   - t: '&left_ringy_tap B'
     tl: B
-  - t: ▽
-    type: trans
+  - t: Function
     tl: Shift
-  - t: ▽
-    type: trans
+  - t: Lower
     tl: Control
-  - t: ▽
-    type: trans
+  - t: '&left_ringy_tap PG_UP'
     tl: Layer
   - t: ▽
     type: trans
@@ -970,16 +964,13 @@ layers:
     tl: End
   - t: '&left_ringy_tap RPAR'
     tl: ←
-  - t: '&left_ringy_tap GRAVE'
+  - t: Emoji
     tl: →
-  - t: ▽
-    type: trans
+  - t: Cursor
     tl: Bksp
-  - t: ▽
-    type: trans
+  - t: Number
     tl: Delete
-  - t: ▽
-    type: trans
+  - t: '&left_ringy_tap PG_DN'
     tl: Alt
   - t: ▽
     type: trans
@@ -1133,14 +1124,11 @@ layers:
     tl: V
   - t: '&left_middy_tap B'
     tl: B
-  - t: ▽
-    type: trans
+  - t: Function
     tl: Shift
-  - t: ▽
-    type: trans
+  - t: Lower
     tl: Control
-  - t: ▽
-    type: trans
+  - t: '&left_middy_tap PG_UP'
     tl: Layer
   - t: ▽
     type: trans
@@ -1178,16 +1166,13 @@ layers:
     tl: End
   - t: '&left_middy_tap RPAR'
     tl: ←
-  - t: '&left_middy_tap GRAVE'
+  - t: Emoji
     tl: →
-  - t: ▽
-    type: trans
+  - t: Cursor
     tl: Bksp
-  - t: ▽
-    type: trans
+  - t: Number
     tl: Delete
-  - t: ▽
-    type: trans
+  - t: '&left_middy_tap PG_DN'
     tl: Alt
   - t: ▽
     type: trans
@@ -1341,14 +1326,11 @@ layers:
     tl: V
   - t: '&left_index_tap B'
     tl: B
-  - t: ▽
-    type: trans
+  - t: Function
     tl: Shift
-  - t: ▽
-    type: trans
+  - t: Lower
     tl: Control
-  - t: ▽
-    type: trans
+  - t: '&left_index_tap PG_UP'
     tl: Layer
   - t: ▽
     type: trans
@@ -1386,16 +1368,13 @@ layers:
     tl: End
   - t: '&left_index_tap RPAR'
     tl: ←
-  - t: '&left_index_tap GRAVE'
+  - t: Emoji
     tl: →
-  - t: ▽
-    type: trans
+  - t: Cursor
     tl: Bksp
-  - t: ▽
-    type: trans
+  - t: Number
     tl: Delete
-  - t: ▽
-    type: trans
+  - t: '&left_index_tap PG_DN'
     tl: Alt
   - t: ▽
     type: trans
@@ -1417,630 +1396,6 @@ layers:
     tl: '['
   - t: ▽
     type: trans
-    tl: ']'
-  - t: ▽
-    type: trans
-    tl: PgDn
-  RightPinky:
-  - t: ▽
-    type: trans
-    tl: F1
-  - t: ▽
-    type: trans
-    tl: F2
-  - t: ▽
-    type: trans
-    tl: F3
-  - t: ▽
-    type: trans
-    tl: F4
-  - t: ▽
-    type: trans
-    tl: F5
-  - t: '&right_pinky_tap'
-    tl: F6
-  - t: '&right_pinky_tap'
-    tl: F7
-  - t: '&right_pinky_tap'
-    tl: F8
-  - t: '&right_pinky_tap'
-    tl: F9
-  - t: '&right_pinky_tap'
-    tl: F10
-  - t: ▽
-    type: trans
-    tl: '='
-  - t: ▽
-    type: trans
-    tl: '1'
-  - t: ▽
-    type: trans
-    tl: '2'
-  - t: ▽
-    type: trans
-    tl: '3'
-  - t: ▽
-    type: trans
-    tl: '4'
-  - t: ▽
-    type: trans
-    tl: '5'
-  - t: '&right_pinky_tap N6'
-    tl: '6'
-  - t: '&right_pinky_tap N7'
-    tl: '7'
-  - t: '&right_pinky_tap N8'
-    tl: '8'
-  - t: '&right_pinky_tap N9'
-    tl: '9'
-  - t: '&right_pinky_tap N0'
-    tl: '0'
-  - t: '&right_pinky_tap'
-    tl: '-'
-  - t: ▽
-    type: trans
-    tl: Tab
-  - t: ▽
-    type: trans
-    tl: Q
-  - t: ▽
-    type: trans
-    tl: W
-  - t: ▽
-    type: trans
-    tl: E
-  - t: ▽
-    type: trans
-    tl: R
-  - t: ▽
-    type: trans
-    tl: T
-  - t: '&right_pinky_tap Y'
-    tl: Y
-  - t: '&right_pinky_tap U'
-    tl: U
-  - t: '&right_pinky_tap I'
-    tl: I
-  - t: '&right_pinky_tap O'
-    tl: O
-  - t: '&right_pinky_tap P'
-    tl: P
-  - t: '&right_pinky_tap MINUS'
-    tl: \
-  - t: ▽
-    type: trans
-    tl: Esc
-  - t: A
-    tl: A
-  - t: S
-    tl: S
-  - t: D
-    tl: D
-  - t: F
-    tl: F
-  - t: ▽
-    type: trans
-    tl: G
-  - t: '&right_pinky_tap H'
-    tl: H
-  - t: '&right_pinky_tap J'
-    h: LSFT
-    tl: J
-  - t: '&right_pinky_tap K'
-    h: LGUI
-    tl: K
-  - t: '&right_pinky_tap L'
-    h: LALT
-    tl: L
-  - t: ''
-    tl: ;
-  - t: '&right_pinky_tap SQT'
-    tl: ''''
-  - t: ▽
-    type: trans
-    tl: '`'
-  - t: ▽
-    type: trans
-    tl: Z
-  - t: ▽
-    type: trans
-    tl: X
-  - t: ▽
-    type: trans
-    tl: C
-  - t: ▽
-    type: trans
-    tl: V
-  - t: ▽
-    type: trans
-    tl: B
-  - t: ▽
-    type: trans
-    tl: Shift
-  - t: ▽
-    type: trans
-    tl: Control
-  - t: ▽
-    type: trans
-    tl: Layer
-  - t: ▽
-    type: trans
-    tl: System
-  - t: ▽
-    type: trans
-    tl: Control
-  - t: ▽
-    type: trans
-    tl: Shift
-  - t: '&right_pinky_tap N'
-    tl: N
-  - t: '&right_pinky_tap M'
-    tl: M
-  - t: '&right_pinky_tap COMMA'
-    tl: ','
-  - t: '&right_pinky_tap DOT'
-    tl: .
-  - t: '&right_pinky_tap FSLH'
-    tl: /
-  - t: ▽
-    type: trans
-    tl: PgUp
-  - t: ▽
-    type: trans
-    tl: MoErgo logo
-  - t: ▽
-    type: trans
-    tl: Home
-  - t: ▽
-    type: trans
-    tl: End
-  - t: ▽
-    type: trans
-    tl: ←
-  - t: ▽
-    type: trans
-    tl: →
-  - t: ▽
-    type: trans
-    tl: Bksp
-  - t: ▽
-    type: trans
-    tl: Delete
-  - t: ▽
-    type: trans
-    tl: Alt
-  - t: ▽
-    type: trans
-    tl: Alt
-  - t: ▽
-    type: trans
-    tl: Enter
-  - t: ▽
-    type: trans
-    tl: Space
-  - t: '&right_pinky_tap PAGE_UP'
-    tl: ↑
-  - t: '&right_pinky_tap'
-    tl: ↓
-  - t: '&right_pinky_tap'
-    tl: '['
-  - t: '&right_pinky_tap PG_DN'
-    tl: ']'
-  - t: ▽
-    type: trans
-    tl: PgDn
-  RightRingy:
-  - t: ▽
-    type: trans
-    tl: F1
-  - t: ▽
-    type: trans
-    tl: F2
-  - t: ▽
-    type: trans
-    tl: F3
-  - t: ▽
-    type: trans
-    tl: F4
-  - t: ▽
-    type: trans
-    tl: F5
-  - t: '&right_ringy_tap'
-    tl: F6
-  - t: '&right_ringy_tap'
-    tl: F7
-  - t: '&right_ringy_tap'
-    tl: F8
-  - t: '&right_ringy_tap'
-    tl: F9
-  - t: '&right_ringy_tap'
-    tl: F10
-  - t: ▽
-    type: trans
-    tl: '='
-  - t: ▽
-    type: trans
-    tl: '1'
-  - t: ▽
-    type: trans
-    tl: '2'
-  - t: ▽
-    type: trans
-    tl: '3'
-  - t: ▽
-    type: trans
-    tl: '4'
-  - t: ▽
-    type: trans
-    tl: '5'
-  - t: '&right_ringy_tap N6'
-    tl: '6'
-  - t: '&right_ringy_tap N7'
-    tl: '7'
-  - t: '&right_ringy_tap N8'
-    tl: '8'
-  - t: '&right_ringy_tap N9'
-    tl: '9'
-  - t: '&right_ringy_tap N0'
-    tl: '0'
-  - t: '&right_ringy_tap'
-    tl: '-'
-  - t: ▽
-    type: trans
-    tl: Tab
-  - t: ▽
-    type: trans
-    tl: Q
-  - t: ▽
-    type: trans
-    tl: W
-  - t: ▽
-    type: trans
-    tl: E
-  - t: ▽
-    type: trans
-    tl: R
-  - t: ▽
-    type: trans
-    tl: T
-  - t: '&right_ringy_tap Y'
-    tl: Y
-  - t: '&right_ringy_tap U'
-    tl: U
-  - t: '&right_ringy_tap I'
-    tl: I
-  - t: '&right_ringy_tap O'
-    tl: O
-  - t: '&right_ringy_tap P'
-    tl: P
-  - t: '&right_ringy_tap MINUS'
-    tl: \
-  - t: ▽
-    type: trans
-    tl: Esc
-  - t: A
-    tl: A
-  - t: S
-    tl: S
-  - t: D
-    tl: D
-  - t: F
-    tl: F
-  - t: ▽
-    type: trans
-    tl: G
-  - t: '&right_ringy_tap H'
-    tl: H
-  - t: '&right_ringy_tap J'
-    h: LSFT
-    tl: J
-  - t: '&right_ringy_tap K'
-    h: LGUI
-    tl: K
-  - t: ''
-    tl: L
-  - t: '&right_ringy_tap SEMI'
-    h: LCTL
-    tl: ;
-  - t: '&right_ringy_tap SQT'
-    tl: ''''
-  - t: ▽
-    type: trans
-    tl: '`'
-  - t: ▽
-    type: trans
-    tl: Z
-  - t: ▽
-    type: trans
-    tl: X
-  - t: ▽
-    type: trans
-    tl: C
-  - t: ▽
-    type: trans
-    tl: V
-  - t: ▽
-    type: trans
-    tl: B
-  - t: ▽
-    type: trans
-    tl: Shift
-  - t: ▽
-    type: trans
-    tl: Control
-  - t: ▽
-    type: trans
-    tl: Layer
-  - t: ▽
-    type: trans
-    tl: System
-  - t: ▽
-    type: trans
-    tl: Control
-  - t: ▽
-    type: trans
-    tl: Shift
-  - t: '&right_ringy_tap N'
-    tl: N
-  - t: '&right_ringy_tap M'
-    tl: M
-  - t: '&right_ringy_tap COMMA'
-    tl: ','
-  - t: '&right_ringy_tap DOT'
-    tl: .
-  - t: '&right_ringy_tap FSLH'
-    tl: /
-  - t: ▽
-    type: trans
-    tl: PgUp
-  - t: ▽
-    type: trans
-    tl: MoErgo logo
-  - t: ▽
-    type: trans
-    tl: Home
-  - t: ▽
-    type: trans
-    tl: End
-  - t: ▽
-    type: trans
-    tl: ←
-  - t: ▽
-    type: trans
-    tl: →
-  - t: ▽
-    type: trans
-    tl: Bksp
-  - t: ▽
-    type: trans
-    tl: Delete
-  - t: ▽
-    type: trans
-    tl: Alt
-  - t: ▽
-    type: trans
-    tl: Alt
-  - t: ▽
-    type: trans
-    tl: Enter
-  - t: ▽
-    type: trans
-    tl: Space
-  - t: '&right_ringy_tap PAGE_UP'
-    tl: ↑
-  - t: '&right_ringy_tap'
-    tl: ↓
-  - t: '&right_ringy_tap'
-    tl: '['
-  - t: '&right_ringy_tap PG_DN'
-    tl: ']'
-  - t: ▽
-    type: trans
-    tl: PgDn
-  RightMiddy:
-  - t: ▽
-    type: trans
-    tl: F1
-  - t: ▽
-    type: trans
-    tl: F2
-  - t: ▽
-    type: trans
-    tl: F3
-  - t: ▽
-    type: trans
-    tl: F4
-  - t: ▽
-    type: trans
-    tl: F5
-  - t: '&right_middy_tap'
-    tl: F6
-  - t: '&right_middy_tap'
-    tl: F7
-  - t: '&right_middy_tap'
-    tl: F8
-  - t: '&right_middy_tap'
-    tl: F9
-  - t: '&right_middy_tap'
-    tl: F10
-  - t: ▽
-    type: trans
-    tl: '='
-  - t: ▽
-    type: trans
-    tl: '1'
-  - t: ▽
-    type: trans
-    tl: '2'
-  - t: ▽
-    type: trans
-    tl: '3'
-  - t: ▽
-    type: trans
-    tl: '4'
-  - t: ▽
-    type: trans
-    tl: '5'
-  - t: '&right_middy_tap N6'
-    tl: '6'
-  - t: '&right_middy_tap N7'
-    tl: '7'
-  - t: '&right_middy_tap N8'
-    tl: '8'
-  - t: '&right_middy_tap N9'
-    tl: '9'
-  - t: '&right_middy_tap N0'
-    tl: '0'
-  - t: '&right_middy_tap'
-    tl: '-'
-  - t: ▽
-    type: trans
-    tl: Tab
-  - t: ▽
-    type: trans
-    tl: Q
-  - t: ▽
-    type: trans
-    tl: W
-  - t: ▽
-    type: trans
-    tl: E
-  - t: ▽
-    type: trans
-    tl: R
-  - t: ▽
-    type: trans
-    tl: T
-  - t: '&right_middy_tap Y'
-    tl: Y
-  - t: '&right_middy_tap U'
-    tl: U
-  - t: '&right_middy_tap I'
-    tl: I
-  - t: '&right_middy_tap O'
-    tl: O
-  - t: '&right_middy_tap P'
-    tl: P
-  - t: '&right_middy_tap MINUS'
-    tl: \
-  - t: ▽
-    type: trans
-    tl: Esc
-  - t: A
-    tl: A
-  - t: S
-    tl: S
-  - t: D
-    tl: D
-  - t: F
-    tl: F
-  - t: ▽
-    type: trans
-    tl: G
-  - t: '&right_middy_tap H'
-    tl: H
-  - t: '&right_middy_tap J'
-    h: LSFT
-    tl: J
-  - t: ''
-    tl: K
-  - t: '&right_middy_tap L'
-    h: LALT
-    tl: L
-  - t: '&right_middy_tap SEMI'
-    h: LCTL
-    tl: ;
-  - t: '&right_middy_tap SQT'
-    tl: ''''
-  - t: ▽
-    type: trans
-    tl: '`'
-  - t: ▽
-    type: trans
-    tl: Z
-  - t: ▽
-    type: trans
-    tl: X
-  - t: ▽
-    type: trans
-    tl: C
-  - t: ▽
-    type: trans
-    tl: V
-  - t: ▽
-    type: trans
-    tl: B
-  - t: ▽
-    type: trans
-    tl: Shift
-  - t: ▽
-    type: trans
-    tl: Control
-  - t: ▽
-    type: trans
-    tl: Layer
-  - t: ▽
-    type: trans
-    tl: System
-  - t: ▽
-    type: trans
-    tl: Control
-  - t: ▽
-    type: trans
-    tl: Shift
-  - t: '&right_middy_tap N'
-    tl: N
-  - t: '&right_middy_tap M'
-    tl: M
-  - t: '&right_middy_tap COMMA'
-    tl: ','
-  - t: '&right_middy_tap DOT'
-    tl: .
-  - t: '&right_middy_tap FSLH'
-    tl: /
-  - t: ▽
-    type: trans
-    tl: PgUp
-  - t: ▽
-    type: trans
-    tl: MoErgo logo
-  - t: ▽
-    type: trans
-    tl: Home
-  - t: ▽
-    type: trans
-    tl: End
-  - t: ▽
-    type: trans
-    tl: ←
-  - t: ▽
-    type: trans
-    tl: →
-  - t: ▽
-    type: trans
-    tl: Bksp
-  - t: ▽
-    type: trans
-    tl: Delete
-  - t: ▽
-    type: trans
-    tl: Alt
-  - t: ▽
-    type: trans
-    tl: Alt
-  - t: ▽
-    type: trans
-    tl: Enter
-  - t: ▽
-    type: trans
-    tl: Space
-  - t: '&right_middy_tap PAGE_UP'
-    tl: ↑
-  - t: '&right_middy_tap'
-    tl: ↓
-  - t: '&right_middy_tap'
-    tl: '['
-  - t: '&right_middy_tap PG_DN'
     tl: ']'
   - t: ▽
     type: trans
@@ -2187,14 +1542,11 @@ layers:
   - t: ▽
     type: trans
     tl: Layer
-  - t: ▽
-    type: trans
+  - t: '&right_index_tap'
     tl: System
-  - t: ▽
-    type: trans
+  - t: Lower
     tl: Control
-  - t: ▽
-    type: trans
+  - t: System
     tl: Shift
   - t: '&right_index_tap N'
     tl: N
@@ -2233,25 +1585,789 @@ layers:
   - t: ▽
     type: trans
     tl: Alt
-  - t: ▽
-    type: trans
+  - t: '&right_index_tap'
     tl: Alt
-  - t: ▽
-    type: trans
+  - t: Mouse
     tl: Enter
-  - t: ▽
-    type: trans
+  - t: Symbol_Dvorak
     tl: Space
-  - t: '&right_index_tap PAGE_UP'
+  - t: World
     tl: ↑
-  - t: '&right_index_tap'
+  - t: '&right_index_tap LBKT'
     tl: ↓
-  - t: '&right_index_tap'
+  - t: '&right_index_tap RBKT'
     tl: '['
-  - t: '&right_index_tap PG_DN'
+  - t: '&right_index_tap GRAVE'
     tl: ']'
   - t: ▽
     type: trans
+    tl: PgDn
+  RightMiddy:
+  - t: ▽
+    type: trans
+    tl: F1
+  - t: ▽
+    type: trans
+    tl: F2
+  - t: ▽
+    type: trans
+    tl: F3
+  - t: ▽
+    type: trans
+    tl: F4
+  - t: ▽
+    type: trans
+    tl: F5
+  - t: '&right_middy_tap'
+    tl: F6
+  - t: '&right_middy_tap'
+    tl: F7
+  - t: '&right_middy_tap'
+    tl: F8
+  - t: '&right_middy_tap'
+    tl: F9
+  - t: '&right_middy_tap'
+    tl: F10
+  - t: ▽
+    type: trans
+    tl: '='
+  - t: ▽
+    type: trans
+    tl: '1'
+  - t: ▽
+    type: trans
+    tl: '2'
+  - t: ▽
+    type: trans
+    tl: '3'
+  - t: ▽
+    type: trans
+    tl: '4'
+  - t: ▽
+    type: trans
+    tl: '5'
+  - t: '&right_middy_tap N6'
+    tl: '6'
+  - t: '&right_middy_tap N7'
+    tl: '7'
+  - t: '&right_middy_tap N8'
+    tl: '8'
+  - t: '&right_middy_tap N9'
+    tl: '9'
+  - t: '&right_middy_tap N0'
+    tl: '0'
+  - t: '&right_middy_tap'
+    tl: '-'
+  - t: ▽
+    type: trans
+    tl: Tab
+  - t: ▽
+    type: trans
+    tl: Q
+  - t: ▽
+    type: trans
+    tl: W
+  - t: ▽
+    type: trans
+    tl: E
+  - t: ▽
+    type: trans
+    tl: R
+  - t: ▽
+    type: trans
+    tl: T
+  - t: '&right_middy_tap Y'
+    tl: Y
+  - t: '&right_middy_tap U'
+    tl: U
+  - t: '&right_middy_tap I'
+    tl: I
+  - t: '&right_middy_tap O'
+    tl: O
+  - t: '&right_middy_tap P'
+    tl: P
+  - t: '&right_middy_tap MINUS'
+    tl: \
+  - t: ▽
+    type: trans
+    tl: Esc
+  - t: A
+    tl: A
+  - t: S
+    tl: S
+  - t: D
+    tl: D
+  - t: F
+    tl: F
+  - t: ▽
+    type: trans
+    tl: G
+  - t: '&right_middy_tap H'
+    tl: H
+  - t: '&right_middy_tap J'
+    h: LSFT
+    tl: J
+  - t: ''
+    tl: K
+  - t: '&right_middy_tap L'
+    h: LALT
+    tl: L
+  - t: '&right_middy_tap SEMI'
+    h: LCTL
+    tl: ;
+  - t: '&right_middy_tap SQT'
+    tl: ''''
+  - t: ▽
+    type: trans
+    tl: '`'
+  - t: ▽
+    type: trans
+    tl: Z
+  - t: ▽
+    type: trans
+    tl: X
+  - t: ▽
+    type: trans
+    tl: C
+  - t: ▽
+    type: trans
+    tl: V
+  - t: ▽
+    type: trans
+    tl: B
+  - t: ▽
+    type: trans
+    tl: Shift
+  - t: ▽
+    type: trans
+    tl: Control
+  - t: ▽
+    type: trans
+    tl: Layer
+  - t: '&right_middy_tap'
+    tl: System
+  - t: Lower
+    tl: Control
+  - t: System
+    tl: Shift
+  - t: '&right_middy_tap N'
+    tl: N
+  - t: '&right_middy_tap M'
+    tl: M
+  - t: '&right_middy_tap COMMA'
+    tl: ','
+  - t: '&right_middy_tap DOT'
+    tl: .
+  - t: '&right_middy_tap FSLH'
+    tl: /
+  - t: ▽
+    type: trans
+    tl: PgUp
+  - t: ▽
+    type: trans
+    tl: MoErgo logo
+  - t: ▽
+    type: trans
+    tl: Home
+  - t: ▽
+    type: trans
+    tl: End
+  - t: ▽
+    type: trans
+    tl: ←
+  - t: ▽
+    type: trans
+    tl: →
+  - t: ▽
+    type: trans
+    tl: Bksp
+  - t: ▽
+    type: trans
+    tl: Delete
+  - t: ▽
+    type: trans
+    tl: Alt
+  - t: '&right_middy_tap'
+    tl: Alt
+  - t: Mouse
+    tl: Enter
+  - t: Symbol_Dvorak
+    tl: Space
+  - t: World
+    tl: ↑
+  - t: '&right_middy_tap LBKT'
+    tl: ↓
+  - t: '&right_middy_tap RBKT'
+    tl: '['
+  - t: '&right_middy_tap GRAVE'
+    tl: ']'
+  - t: ▽
+    type: trans
+    tl: PgDn
+  RightRingy:
+  - t: ▽
+    type: trans
+    tl: F1
+  - t: ▽
+    type: trans
+    tl: F2
+  - t: ▽
+    type: trans
+    tl: F3
+  - t: ▽
+    type: trans
+    tl: F4
+  - t: ▽
+    type: trans
+    tl: F5
+  - t: '&right_ringy_tap'
+    tl: F6
+  - t: '&right_ringy_tap'
+    tl: F7
+  - t: '&right_ringy_tap'
+    tl: F8
+  - t: '&right_ringy_tap'
+    tl: F9
+  - t: '&right_ringy_tap'
+    tl: F10
+  - t: ▽
+    type: trans
+    tl: '='
+  - t: ▽
+    type: trans
+    tl: '1'
+  - t: ▽
+    type: trans
+    tl: '2'
+  - t: ▽
+    type: trans
+    tl: '3'
+  - t: ▽
+    type: trans
+    tl: '4'
+  - t: ▽
+    type: trans
+    tl: '5'
+  - t: '&right_ringy_tap N6'
+    tl: '6'
+  - t: '&right_ringy_tap N7'
+    tl: '7'
+  - t: '&right_ringy_tap N8'
+    tl: '8'
+  - t: '&right_ringy_tap N9'
+    tl: '9'
+  - t: '&right_ringy_tap N0'
+    tl: '0'
+  - t: '&right_ringy_tap'
+    tl: '-'
+  - t: ▽
+    type: trans
+    tl: Tab
+  - t: ▽
+    type: trans
+    tl: Q
+  - t: ▽
+    type: trans
+    tl: W
+  - t: ▽
+    type: trans
+    tl: E
+  - t: ▽
+    type: trans
+    tl: R
+  - t: ▽
+    type: trans
+    tl: T
+  - t: '&right_ringy_tap Y'
+    tl: Y
+  - t: '&right_ringy_tap U'
+    tl: U
+  - t: '&right_ringy_tap I'
+    tl: I
+  - t: '&right_ringy_tap O'
+    tl: O
+  - t: '&right_ringy_tap P'
+    tl: P
+  - t: '&right_ringy_tap MINUS'
+    tl: \
+  - t: ▽
+    type: trans
+    tl: Esc
+  - t: A
+    tl: A
+  - t: S
+    tl: S
+  - t: D
+    tl: D
+  - t: F
+    tl: F
+  - t: ▽
+    type: trans
+    tl: G
+  - t: '&right_ringy_tap H'
+    tl: H
+  - t: '&right_ringy_tap J'
+    h: LSFT
+    tl: J
+  - t: '&right_ringy_tap K'
+    h: LGUI
+    tl: K
+  - t: ''
+    tl: L
+  - t: '&right_ringy_tap SEMI'
+    h: LCTL
+    tl: ;
+  - t: '&right_ringy_tap SQT'
+    tl: ''''
+  - t: ▽
+    type: trans
+    tl: '`'
+  - t: ▽
+    type: trans
+    tl: Z
+  - t: ▽
+    type: trans
+    tl: X
+  - t: ▽
+    type: trans
+    tl: C
+  - t: ▽
+    type: trans
+    tl: V
+  - t: ▽
+    type: trans
+    tl: B
+  - t: ▽
+    type: trans
+    tl: Shift
+  - t: ▽
+    type: trans
+    tl: Control
+  - t: ▽
+    type: trans
+    tl: Layer
+  - t: '&right_ringy_tap'
+    tl: System
+  - t: Lower
+    tl: Control
+  - t: System
+    tl: Shift
+  - t: '&right_ringy_tap N'
+    tl: N
+  - t: '&right_ringy_tap M'
+    tl: M
+  - t: '&right_ringy_tap COMMA'
+    tl: ','
+  - t: '&right_ringy_tap DOT'
+    tl: .
+  - t: '&right_ringy_tap FSLH'
+    tl: /
+  - t: ▽
+    type: trans
+    tl: PgUp
+  - t: ▽
+    type: trans
+    tl: MoErgo logo
+  - t: ▽
+    type: trans
+    tl: Home
+  - t: ▽
+    type: trans
+    tl: End
+  - t: ▽
+    type: trans
+    tl: ←
+  - t: ▽
+    type: trans
+    tl: →
+  - t: ▽
+    type: trans
+    tl: Bksp
+  - t: ▽
+    type: trans
+    tl: Delete
+  - t: ▽
+    type: trans
+    tl: Alt
+  - t: '&right_ringy_tap'
+    tl: Alt
+  - t: Mouse
+    tl: Enter
+  - t: Symbol_Dvorak
+    tl: Space
+  - t: World
+    tl: ↑
+  - t: '&right_ringy_tap LBKT'
+    tl: ↓
+  - t: '&right_ringy_tap RBKT'
+    tl: '['
+  - t: '&right_ringy_tap GRAVE'
+    tl: ']'
+  - t: ▽
+    type: trans
+    tl: PgDn
+  RightPinky:
+  - t: ▽
+    type: trans
+    tl: F1
+  - t: ▽
+    type: trans
+    tl: F2
+  - t: ▽
+    type: trans
+    tl: F3
+  - t: ▽
+    type: trans
+    tl: F4
+  - t: ▽
+    type: trans
+    tl: F5
+  - t: '&right_pinky_tap'
+    tl: F6
+  - t: '&right_pinky_tap'
+    tl: F7
+  - t: '&right_pinky_tap'
+    tl: F8
+  - t: '&right_pinky_tap'
+    tl: F9
+  - t: '&right_pinky_tap'
+    tl: F10
+  - t: ▽
+    type: trans
+    tl: '='
+  - t: ▽
+    type: trans
+    tl: '1'
+  - t: ▽
+    type: trans
+    tl: '2'
+  - t: ▽
+    type: trans
+    tl: '3'
+  - t: ▽
+    type: trans
+    tl: '4'
+  - t: ▽
+    type: trans
+    tl: '5'
+  - t: '&right_pinky_tap N6'
+    tl: '6'
+  - t: '&right_pinky_tap N7'
+    tl: '7'
+  - t: '&right_pinky_tap N8'
+    tl: '8'
+  - t: '&right_pinky_tap N9'
+    tl: '9'
+  - t: '&right_pinky_tap N0'
+    tl: '0'
+  - t: '&right_pinky_tap'
+    tl: '-'
+  - t: ▽
+    type: trans
+    tl: Tab
+  - t: ▽
+    type: trans
+    tl: Q
+  - t: ▽
+    type: trans
+    tl: W
+  - t: ▽
+    type: trans
+    tl: E
+  - t: ▽
+    type: trans
+    tl: R
+  - t: ▽
+    type: trans
+    tl: T
+  - t: '&right_pinky_tap Y'
+    tl: Y
+  - t: '&right_pinky_tap U'
+    tl: U
+  - t: '&right_pinky_tap I'
+    tl: I
+  - t: '&right_pinky_tap O'
+    tl: O
+  - t: '&right_pinky_tap P'
+    tl: P
+  - t: '&right_pinky_tap MINUS'
+    tl: \
+  - t: ▽
+    type: trans
+    tl: Esc
+  - t: A
+    tl: A
+  - t: S
+    tl: S
+  - t: D
+    tl: D
+  - t: F
+    tl: F
+  - t: ▽
+    type: trans
+    tl: G
+  - t: '&right_pinky_tap H'
+    tl: H
+  - t: '&right_pinky_tap J'
+    h: LSFT
+    tl: J
+  - t: '&right_pinky_tap K'
+    h: LGUI
+    tl: K
+  - t: '&right_pinky_tap L'
+    h: LALT
+    tl: L
+  - t: ''
+    tl: ;
+  - t: '&right_pinky_tap SQT'
+    tl: ''''
+  - t: ▽
+    type: trans
+    tl: '`'
+  - t: ▽
+    type: trans
+    tl: Z
+  - t: ▽
+    type: trans
+    tl: X
+  - t: ▽
+    type: trans
+    tl: C
+  - t: ▽
+    type: trans
+    tl: V
+  - t: ▽
+    type: trans
+    tl: B
+  - t: ▽
+    type: trans
+    tl: Shift
+  - t: ▽
+    type: trans
+    tl: Control
+  - t: ▽
+    type: trans
+    tl: Layer
+  - t: '&right_pinky_tap'
+    tl: System
+  - t: Lower
+    tl: Control
+  - t: System
+    tl: Shift
+  - t: '&right_pinky_tap N'
+    tl: N
+  - t: '&right_pinky_tap M'
+    tl: M
+  - t: '&right_pinky_tap COMMA'
+    tl: ','
+  - t: '&right_pinky_tap DOT'
+    tl: .
+  - t: '&right_pinky_tap FSLH'
+    tl: /
+  - t: ▽
+    type: trans
+    tl: PgUp
+  - t: ▽
+    type: trans
+    tl: MoErgo logo
+  - t: ▽
+    type: trans
+    tl: Home
+  - t: ▽
+    type: trans
+    tl: End
+  - t: ▽
+    type: trans
+    tl: ←
+  - t: ▽
+    type: trans
+    tl: →
+  - t: ▽
+    type: trans
+    tl: Bksp
+  - t: ▽
+    type: trans
+    tl: Delete
+  - t: ▽
+    type: trans
+    tl: Alt
+  - t: '&right_pinky_tap'
+    tl: Alt
+  - t: Mouse
+    tl: Enter
+  - t: Symbol_Dvorak
+    tl: Space
+  - t: World
+    tl: ↑
+  - t: '&right_pinky_tap LBKT'
+    tl: ↓
+  - t: '&right_pinky_tap RBKT'
+    tl: '['
+  - t: '&right_pinky_tap GRAVE'
+    tl: ']'
+  - t: ▽
+    type: trans
+    tl: PgDn
+  Gaming:
+  - t: ESC
+    tl: F1
+  - t: P
+    tl: F2
+  - t: O
+    tl: F3
+  - t: N
+    tl: F4
+  - t: BSPC
+    tl: F5
+  - t: F1
+    tl: F6
+  - t: F2
+    tl: F7
+  - t: F3
+    tl: F8
+  - t: F4
+    tl: F9
+  - t: F5
+    tl: F10
+  - t: M
+    tl: '='
+  - t: '6'
+    tl: '1'
+  - t: '7'
+    tl: '2'
+  - t: '8'
+    tl: '3'
+  - t: '9'
+    tl: '4'
+  - t: '0'
+    tl: '5'
+  - t: F6
+    tl: '6'
+  - t: F7
+    tl: '7'
+  - t: F8
+    tl: '8'
+  - t: F9
+    tl: '9'
+  - t: F10
+    tl: '0'
+  - t: F11
+    tl: '-'
+  - t: I
+    tl: Tab
+  - t: '1'
+    tl: Q
+  - t: '2'
+    tl: W
+  - t: '3'
+    tl: E
+  - t: '4'
+    tl: R
+  - t: '5'
+    tl: T
+  - t: Y
+    tl: Y
+  - t: U
+    tl: U
+  - t: I
+    tl: I
+  - t: O
+    tl: O
+  - t: P
+    tl: P
+  - t: F12
+    tl: \
+  - t: T
+    tl: Esc
+  - t: TAB
+    tl: A
+  - t: Q
+    tl: S
+  - t: W
+    tl: D
+  - t: E
+    tl: F
+  - t: R
+    tl: G
+  - t: H
+    tl: H
+  - t: J
+    tl: J
+  - t: K
+    tl: K
+  - t: L
+    tl: L
+  - t: SEMI
+    tl: ;
+  - t: SQT
+    tl: ''''
+  - t: G
+    tl: '`'
+  - t: LSHFT
+    tl: Z
+  - t: A
+    tl: X
+  - t: S
+    tl: C
+  - t: D
+    tl: V
+  - t: F
+    tl: B
+  - t: LSHFT
+    tl: Shift
+  - t: LALT
+    tl: Control
+  - t: V
+    tl: Layer
+  - t: ESC
+    tl: System
+  - t: UP
+    tl: Control
+  - t: RET
+    tl: Shift
+  - t: N
+    tl: N
+  - t: M
+    tl: M
+  - t: COMMA
+    tl: ','
+  - t: DOT
+    tl: .
+  - t: FSLH
+    tl: /
+  - t: BSLH
+    tl: PgUp
+  - t: B
+    tl: MoErgo logo
+  - t: LCTRL
+    tl: Home
+  - t: Z
+    tl: End
+  - t: X
+    tl: ←
+  - t: C
+    tl: →
+  - t: SPACE
+    tl: Bksp
+  - t: LCTRL
+    tl: Delete
+  - t: RET
+    tl: Alt
+  - t: LEFT
+    tl: Alt
+  - t: DOWN
+    tl: Enter
+  - t: RIGHT
+    tl: Space
+  - t: MINUS
+    tl: ↑
+  - t: LBKT
+    tl: ↓
+  - t: RBKT
+    tl: '['
+  - t: EQUAL
+    tl: ']'
+  - t: GRAVE
     tl: PgDn
   Cursor:
   - t: ''
@@ -2362,9 +2478,9 @@ layers:
     tl: V
   - t: Gui+V
     tl: B
-  - t: Sft+TAB
+  - t: ''
     tl: Shift
-  - t: TAB
+  - t: ''
     tl: Control
   - t: ''
     tl: Layer
@@ -2540,7 +2656,7 @@ layers:
     tl: Layer
   - t: Sft+COMMA
     tl: System
-  - t: Sft+DOT
+  - t: EQUAL
     tl: Control
   - t: COMMA
     tl: Shift
@@ -2574,21 +2690,19 @@ layers:
     tl: Delete
   - t: ''
     tl: Alt
-  - t: EQUAL
+  - t: Sft+DOT
     tl: Alt
   - t: DOT
     tl: Enter
   - t: '0'
     tl: Space
-  - t: LBKT
+  - t: Sft+9
     tl: ↑
-  - t: LPAR
-    s: LT
+  - t: LBKT
     tl: ↓
-  - t: RPAR
-    s: GT
-    tl: '['
   - t: RBKT
+    tl: '['
+  - t: Sft+0
     tl: ']'
   - t: Sft+2
     tl: PgDn
@@ -2708,11 +2822,11 @@ layers:
     tl: Control
   - t: ''
     tl: Layer
-  - t: PP
-    tl: System
   - t: PREV
+    tl: System
+  - t: PP
     tl: Control
-  - t: NEXT
+  - t: MUTE
     tl: Shift
   - t: Sft+Alt+M
     tl: N
@@ -2742,7 +2856,7 @@ layers:
     tl: Delete
   - t: ''
     tl: Alt
-  - t: MUTE
+  - t: NEXT
     tl: Alt
   - t: VOL DN
     tl: Enter
@@ -2757,433 +2871,6 @@ layers:
   - t: BRI MIN
     tl: ']'
   - t: BRI AUTO
-    tl: PgDn
-  Emoji:
-  - t: '&emoji_cloudy_macro'
-    s: '&emoji_cloudy_macro'
-    tl: F1
-  - t: '&emoji_mostly_cloudy_macro'
-    s: '&emoji_mostly_cloudy_macro'
-    tl: F2
-  - t: '&emoji_partly_cloudy_macro'
-    s: '&emoji_partly_cloudy_macro'
-    tl: F3
-  - t: '&emoji_mostly_sunny_macro'
-    s: '&emoji_mostly_sunny_macro'
-    tl: F4
-  - t: '&emoji_sunny_macro'
-    s: '&emoji_sunny_macro'
-    tl: F5
-  - t: '&emoji_new_moon_macro'
-    s: '&emoji_new_moon_macro'
-    tl: F6
-  - t: '&emoji_waning_crescent_moon_macro'
-    s: '&emoji_waxing_crescent_moon_macro'
-    tl: F7
-  - t: '&emoji_last_quarter_moon_macro'
-    s: '&emoji_first_quarter_moon_macro'
-    tl: F8
-  - t: '&emoji_waning_gibbous_moon_macro'
-    s: '&emoji_waxing_gibbous_moon_macro'
-    tl: F9
-  - t: '&emoji_full_moon_macro'
-    s: '&emoji_full_moon_macro'
-    tl: F10
-  - t: '&emoji_rainbow_macro'
-    s: '&emoji_rainbow_macro'
-    tl: '='
-  - t: '&emoji_light_skin_tone_macro'
-    s: '&emoji_light_skin_tone_macro'
-    tl: '1'
-  - t: '&emoji_medium_light_skin_tone_macro'
-    s: '&emoji_medium_light_skin_tone_macro'
-    tl: '2'
-  - t: '&emoji_medium_skin_tone_macro'
-    s: '&emoji_medium_skin_tone_macro'
-    tl: '3'
-  - t: '&emoji_medium_dark_skin_tone_macro'
-    s: '&emoji_medium_dark_skin_tone_macro'
-    tl: '4'
-  - t: '&emoji_dark_skin_tone_macro'
-    s: '&emoji_dark_skin_tone_macro'
-    tl: '5'
-  - t: '&emoji_tada_macro'
-    s: '&emoji_theme_party_face_macro'
-    tl: '6'
-  - t: '&emoji_theme_love_heart_macro'
-    s: '&emoji_theme_love_face_macro'
-    tl: '7'
-  - t: '&emoji_fire_macro'
-    s: '&emoji_theme_nature_water_macro'
-    tl: '8'
-  - t: '&emoji_muscle_macro'
-    s: '&emoji_theme_strength_lifting_macro'
-    tl: '9'
-  - t: '&emoji_person_climbing_macro'
-    s: '&emoji_theme_effort_juggle_macro'
-    tl: '0'
-  - t: '&emoji_nerd_macro'
-    s: '&emoji_lab_coat_macro'
-    tl: '-'
-  - t: '&emoji_left_arrow_macro'
-    s: '&emoji_left_arrow_macro'
-    tl: Tab
-  - t: '&emoji_bald_macro'
-    s: '&emoji_bald_macro'
-    tl: Q
-  - t: '&emoji_red_hair_macro'
-    s: '&emoji_red_hair_macro'
-    tl: W
-  - t: '&emoji_curly_hair_macro'
-    s: '&emoji_curly_hair_macro'
-    tl: E
-  - t: '&emoji_white_hair_macro'
-    s: '&emoji_white_hair_macro'
-    tl: R
-  - t: '&emoji_right_arrow_macro'
-    s: '&emoji_right_arrow_macro'
-    tl: T
-  - t: '&emoji_joy_macro'
-    s: '&emoji_rofl_macro'
-    tl: Y
-  - t: '&emoji_face_smile_up_macro'
-    s: '&emoji_face_smile_down_macro'
-    tl: U
-  - t: '&emoji_star_struck_macro'
-    s: '&emoji_love_struck_macro'
-    tl: I
-  - t: '&emoji_face_joke_wink_macro'
-    s: '&emoji_face_joke_tongue_macro'
-    tl: O
-  - t: '&emoji_face_fear_scared_macro'
-    s: '&emoji_face_fear_scream_macro'
-    tl: P
-  - t: '&emoji_shocked_face_macro'
-    s: '&emoji_face_surprise_dizzy_macro'
-    tl: \
-  - t: '&emoji_female_sign_macro'
-    s: '&emoji_female_sign_macro'
-    tl: Esc
-  - t: '&emoji_zwj_macro'
-    s: '&emoji_zwj_macro'
-    tl: A
-  - t: '&emoji_skin_tone_preset'
-    tl: S
-  - t: '&emoji_gender_sign_preset'
-    tl: D
-  - t: '&emoji_hair_style_preset'
-    tl: F
-  - t: '&emoji_male_sign_macro'
-    s: '&emoji_male_sign_macro'
-    tl: G
-  - t: '&emoji_snap_fingers_macro'
-    s: '&emoji_gesture_attention_wave_macro'
-    tl: H
-  - t: '&emoji_ok_hand_macro'
-    s: '&emoji_gesture_approval_cool_macro'
-    tl: J
-  - t: '&emoji_pray_macro'
-    s: '&emoji_saluting_face_macro'
-    tl: K
-  - t: '&emoji_sweat_smile_macro'
-    s: '&emoji_cold_sweat_macro'
-    tl: L
-  - t: '&emoji_disappointed_macro'
-    s: '&emoji_gesture_despair_cry_macro'
-    tl: ;
-  - t: '&emoji_thinking_macro'
-    s: '&emoji_monocle_face_macro'
-    tl: ''''
-  - t: '&emoji_old_woman_macro'
-    s: '&emoji_old_woman_macro'
-    tl: '`'
-  - t: '&emoji_woman_macro'
-    s: '&emoji_woman_macro'
-    tl: Z
-  - t: '&emoji_girl_macro'
-    s: '&emoji_girl_macro'
-    tl: X
-  - t: '&emoji_boy_macro'
-    s: '&emoji_boy_macro'
-    tl: C
-  - t: '&emoji_man_macro'
-    s: '&emoji_man_macro'
-    tl: V
-  - t: '&emoji_old_man_macro'
-    s: '&emoji_old_man_macro'
-    tl: B
-  - t: '&emoji_cityscape_macro'
-    s: '&emoji_cityscape_macro'
-    tl: Shift
-  - t: '&emoji_cityscape_dusk_macro'
-    s: '&emoji_cityscape_dusk_macro'
-    tl: Control
-  - t: '&emoji_cityscape_night_macro'
-    s: '&emoji_cityscape_night_macro'
-    tl: Layer
-  - t: '&emoji_theme_magic_wand_macro'
-    s: '&emoji_theme_magic_wizard_macro'
-    tl: System
-  - t: '&emoji_rocket_macro'
-    s: '&emoji_astronaut_macro'
-    tl: Control
-  - t: '&emoji_sparkles_macro'
-    s: '&emoji_theme_awesome_shine_macro'
-    tl: Shift
-  - t: '&emoji_person_tipping_hand_macro'
-    s: '&emoji_person_tipping_hand_macro'
-    tl: N
-  - t: '&emoji_person_gesturing_ok_macro'
-    s: '&emoji_person_gesturing_ok_macro'
-    tl: M
-  - t: '&emoji_person_bowing_macro'
-    s: '&emoji_person_bowing_macro'
-    tl: ','
-  - t: '&emoji_person_raising_hand_macro'
-    s: '&emoji_person_raising_hand_macro'
-    tl: .
-  - t: '&emoji_person_gesturing_no_macro'
-    s: '&emoji_person_gesturing_no_macro'
-    tl: /
-  - t: '&emoji_person_shrugging_macro'
-    s: '&emoji_person_shrugging_macro'
-    tl: PgUp
-  - t: '&emoji_theme_game_dart_macro'
-    s: '&emoji_theme_game_dice_macro'
-    tl: MoErgo logo
-  - t: '&emoji_theme_trend_up_macro'
-    s: '&emoji_theme_trend_down_macro'
-    tl: Home
-  - t: '&emoji_baby_macro'
-    s: '&emoji_baby_macro'
-    tl: End
-  - t: '&emoji_baby_bottle_macro'
-    s: '&emoji_baby_bottle_macro'
-    tl: ←
-  - t: Emoji
-    h: toggle
-    type: held
-    tl: →
-  - t: LSHFT
-    h: sticky
-    tl: Bksp
-  - t: '&emoji_sunrise_macro'
-    s: '&emoji_sunrise_macro'
-    tl: Delete
-  - t: '&emoji_sunrise_mountains_macro'
-    s: '&emoji_sunrise_mountains_macro'
-    tl: Alt
-  - t: '&emoji_raised_hands_macro'
-    s: '&emoji_gesture_hands_clap_macro'
-    tl: Alt
-  - t: '&emoji_point_up_macro'
-    s: '&emoji_gesture_point_you_macro'
-    tl: Enter
-  - t: '&emoji_thumbs_up_macro'
-    s: '&emoji_gesture_thumbs_down_macro'
-    tl: Space
-  - t: '&emoji_check_macro'
-    s: '&emoji_check_macro'
-    tl: ↑
-  - t: '&emoji_100_macro'
-    s: '&emoji_100_macro'
-    tl: ↓
-  - t: '&emoji_warning_macro'
-    s: '&emoji_warning_macro'
-    tl: '['
-  - t: '&emoji_cross_macro'
-    s: '&emoji_cross_macro'
-    tl: ']'
-  - t: '&emoji_question_macro'
-    s: '&emoji_question_macro'
-    tl: PgDn
-  World:
-  - t: ''
-    tl: F1
-  - t: ''
-    tl: F2
-  - t: ''
-    tl: F3
-  - t: ''
-    tl: F4
-  - t: ''
-    tl: F5
-  - t: ''
-    tl: F6
-  - t: ''
-    tl: F7
-  - t: ''
-    tl: F8
-  - t: ''
-    tl: F9
-  - t: ''
-    tl: F10
-  - t: ''
-    tl: '='
-  - t: ''
-    tl: '1'
-  - t: ''
-    tl: '2'
-  - t: ''
-    tl: '3'
-  - t: ''
-    tl: '4'
-  - t: ''
-    tl: '5'
-  - t: ''
-    tl: '6'
-  - t: ''
-    tl: '7'
-  - t: ''
-    tl: '8'
-  - t: ''
-    tl: '9'
-  - t: ''
-    tl: '0'
-  - t: ''
-    tl: '-'
-  - t: ''
-    tl: Tab
-  - t: '&world_degree_sign_macro'
-    s: '&world_degree_sign_macro'
-    tl: Q
-  - t: '&world_y_acute_lower_macro'
-    s: '&world_y_diaeresis_lower_macro'
-    tl: W
-  - t: '&world_u_acute_lower_macro'
-    s: '&world_u_diaeresis_lower_macro'
-    tl: E
-  - t: '&world_o_acute_lower_macro'
-    s: '&world_o_tilde_lower_macro'
-    tl: R
-  - t: ''
-    tl: T
-  - t: ''
-    tl: Y
-  - t: ''
-    tl: U
-  - t: LALT
-    h: sticky
-    tl: I
-  - t: RALT
-    h: sticky
-    tl: O
-  - t: ''
-    tl: P
-  - t: ''
-    tl: \
-  - t: '&world_sign_copyright_regular_macro'
-    s: '&world_sign_trademark_regular_macro'
-    tl: Esc
-  - t: '&world_consonants_cedilla_lower_macro'
-    s: '&world_consonants_ntilde_lower_macro'
-    tl: A
-  - t: '&world_i_acute_lower_macro'
-    s: '&world_i_diaeresis_lower_macro'
-    tl: S
-  - t: '&world_e_acute_lower_macro'
-    s: '&world_e_oe_lower_macro'
-    tl: D
-  - t: '&world_a_acute_lower_macro'
-    s: '&world_a_tilde_lower_macro'
-    tl: F
-  - t: ''
-    tl: G
-  - t: ''
-    tl: H
-  - t: LSHFT
-    h: sticky
-    tl: J
-  - t: LCTRL
-    h: sticky
-    tl: K
-  - t: RCTRL
-    h: sticky
-    tl: L
-  - t: RSHFT
-    h: sticky
-    tl: ;
-  - t: ''
-    tl: ''''
-  - t: '&world_currency_dollar_lower_macro'
-    s: '&world_currency_yen_macro'
-    tl: '`'
-  - t: '&world_quotes_left_angle_lower_macro'
-    s: '&world_quotes_left_corner1_lower_macro'
-    tl: Z
-  - t: '&world_exclaim_left_macro'
-    s: '&world_exclaim_left_macro'
-    tl: X
-  - t: '&world_question_left_macro'
-    s: '&world_question_left_macro'
-    tl: C
-  - t: '&world_quotes_right_angle_lower_macro'
-    s: '&world_quotes_right_corner1_lower_macro'
-    tl: V
-  - t: ''
-    tl: B
-  - t: ''
-    tl: Shift
-  - t: ''
-    tl: Control
-  - t: ''
-    tl: Layer
-  - t: ''
-    tl: System
-  - t: ''
-    tl: Control
-  - t: ''
-    tl: Shift
-  - t: ''
-    tl: N
-  - t: ''
-    tl: M
-  - t: ''
-    tl: ','
-  - t: ''
-    tl: .
-  - t: ''
-    tl: /
-  - t: ''
-    tl: PgUp
-  - t: '&world_micro_sign_macro'
-    s: '&world_micro_sign_macro'
-    tl: MoErgo logo
-  - t: '&world_section_sign_macro'
-    s: '&world_section_sign_macro'
-    tl: Home
-  - t: '&world_paragraph_sign_macro'
-    s: '&world_paragraph_sign_macro'
-    tl: End
-  - t: '&world_o_ordinal_macro'
-    s: '&world_o_ordinal_macro'
-    tl: ←
-  - t: '&world_a_ordinal_macro'
-    s: '&world_a_ordinal_macro'
-    tl: →
-  - t: ''
-    tl: Bksp
-  - t: ''
-    tl: Delete
-  - t: ''
-    tl: Alt
-  - t: ''
-    tl: Alt
-  - t: ''
-    tl: Enter
-  - t: ''
-    tl: Space
-  - t: World
-    h: toggle
-    type: held
-    tl: ↑
-  - t: ''
-    tl: ↓
-  - t: ''
-    tl: '['
-  - t: ''
-    tl: ']'
-  - t: ''
     tl: PgDn
   Symbol:
   - t: ''
@@ -3238,9 +2925,9 @@ layers:
     tl: W
   - t: ''
     tl: E
-  - t: Sft+FSLH
+  - t: QMARK
     tl: R
-  - t: Sft+GRAVE
+  - t: TILDE
     tl: T
   - t: ''
     tl: Y
@@ -3262,7 +2949,7 @@ layers:
     tl: Esc
   - t: EQUAL
     tl: A
-  - t: Sft+EQUAL
+  - t: PLUS
     tl: S
   - t: LBKT
     tl: D
@@ -3407,7 +3094,7 @@ layers:
     tl: E
   - t: ''
     tl: R
-  - t: Sft+GRAVE
+  - t: TILDE
     tl: T
   - t: ''
     tl: Y
@@ -3429,7 +3116,7 @@ layers:
     tl: Esc
   - t: RBKT
     tl: A
-  - t: Sft+RBKT
+  - t: RBRC
     tl: S
   - t: MINUS
     tl: D
@@ -3519,173 +3206,6 @@ layers:
     tl: ']'
   - t: ''
     tl: PgDn
-  System:
-  - t: ''
-    tl: F1
-  - t: ''
-    tl: F2
-  - t: ''
-    tl: F3
-  - t: ''
-    tl: F4
-  - t: ''
-    tl: F5
-  - t: ''
-    tl: F6
-  - t: ''
-    tl: F7
-  - t: ''
-    tl: F8
-  - t: ''
-    tl: F9
-  - t: ''
-    tl: F10
-  - t: ''
-    tl: '='
-  - t: ''
-    tl: '1'
-  - t: ''
-    tl: '2'
-  - t: ''
-    tl: '3'
-  - t: ''
-    tl: '4'
-  - t: ''
-    tl: '5'
-  - t: ''
-    tl: '6'
-  - t: ''
-    tl: '7'
-  - t: ''
-    tl: '8'
-  - t: ''
-    tl: '9'
-  - t: ''
-    tl: '0'
-  - t: ''
-    tl: '-'
-  - t: ''
-    tl: Tab
-  - t: ''
-    tl: Q
-  - t: ''
-    tl: W
-  - t: PAUSE BREAK
-    tl: E
-  - t: PSCRN
-    tl: R
-  - t: Light on/off
-    tl: T
-  - t: Light on/off
-    tl: Y
-  - t: LSFT
-    h: sticky
-    tl: U
-  - t: LGUI
-    h: sticky
-    tl: I
-  - t: LALT
-    h: sticky
-    tl: O
-  - t: LCTL
-    h: sticky
-    tl: P
-  - t: ''
-    tl: \
-  - t: ''
-    tl: Esc
-  - t: Speed +
-    tl: A
-  - t: Sat +
-    tl: S
-  - t: Hue +
-    tl: D
-  - t: Bright +
-    tl: F
-  - t: Effect +
-    tl: G
-  - t: Effect +
-    tl: H
-  - t: Bright +
-    tl: J
-  - t: Hue +
-    tl: K
-  - t: Sat +
-    tl: L
-  - t: Speed +
-    tl: ;
-  - t: Gui+Ctl+Q
-    tl: ''''
-  - t: ''
-    tl: '`'
-  - t: Speed -
-    tl: Z
-  - t: Sat -
-    tl: X
-  - t: Hue -
-    tl: C
-  - t: Bright -
-    tl: V
-  - t: Effect -
-    tl: B
-  - t: Gui+Ctl+Q
-    tl: Shift
-  - t: SLEEP
-    tl: Control
-  - t: POWER
-    tl: Layer
-  - t: ''
-    tl: System
-  - t: PAUSE BREAK
-    tl: Control
-  - t: System
-    h: toggle
-    type: held
-    tl: Shift
-  - t: Effect -
-    tl: N
-  - t: Bright -
-    tl: M
-  - t: Hue -
-    tl: ','
-  - t: Sat -
-    tl: .
-  - t: Speed -
-    tl: /
-  - t: SLEEP
-    tl: PgUp
-  - t: ''
-    tl: MoErgo logo
-  - t: ''
-    tl: Home
-  - t: ''
-    tl: End
-  - t: ''
-    tl: ←
-  - t: '&linux_magic_sysrq'
-    tl: →
-  - t: SLCK
-    tl: Bksp
-  - t: KP NUM
-    tl: Delete
-  - t: CAPS
-    tl: Alt
-  - t: ''
-    tl: Alt
-  - t: PSCRN
-    tl: Enter
-  - t: ''
-    tl: Space
-  - t: '&linux_magic_sysrq'
-    tl: ↑
-  - t: SLCK
-    tl: ↓
-  - t: KP NUM
-    tl: '['
-  - t: CAPS
-    tl: ']'
-  - t: POWER
-    tl: PgDn
   Mouse:
   - t: ''
     tl: F1
@@ -3735,33 +3255,29 @@ layers:
     tl: Tab
   - t: ''
     tl: Q
-  - t: '&msc SCRL_LEFT'
+  - t: '&msc SCRL_RIGHT'
     tl: W
   - t: '&mmv MOVE_UP'
     tl: E
-  - t: '&msc SCRL_RIGHT'
+  - t: '&msc SCRL_LEFT'
     tl: R
   - t: ''
     tl: T
-  - t: ''
+  - t: '&msc SCRL_RIGHT'
     tl: Y
-  - t: LSFT
-    h: sticky
+  - t: '&mkp LCLK'
     tl: U
-  - t: LGUI
-    h: sticky
+  - t: '&mkp MCLK'
     tl: I
-  - t: LALT
-    h: sticky
+  - t: '&mkp RCLK'
     tl: O
-  - t: LCTL
-    h: sticky
+  - t: '&msc SCRL_LEFT'
     tl: P
   - t: ''
     tl: \
   - t: ''
     tl: Esc
-  - t: '&msc SCRL_UP'
+  - t: '&msc SCRL_DOWN'
     tl: A
   - t: '&mmv MOVE_LEFT'
     tl: S
@@ -3769,31 +3285,31 @@ layers:
     tl: D
   - t: '&mmv MOVE_RIGHT'
     tl: F
-  - t: '&msc SCRL_UP'
+  - t: '&msc SCRL_DOWN'
     tl: G
-  - t: '&msc SCRL_UP'
+  - t: '&msc SCRL_DOWN'
     tl: H
-  - t: MouseFast
+  - t: Mouse_fast
     tl: J
-  - t: MouseWarp
+  - t: Mouse_warp
     tl: K
-  - t: MouseSlow
+  - t: Mouse_slow
     tl: L
-  - t: '&mkp LCLK'
+  - t: APP
     tl: ;
   - t: '&mkp MB4'
     tl: ''''
   - t: ''
     tl: '`'
-  - t: '&msc SCRL_DOWN'
+  - t: '&msc SCRL_UP'
     tl: Z
-  - t: MouseSlow
+  - t: Mouse_slow
     tl: X
-  - t: MouseWarp
+  - t: Mouse_warp
     tl: C
-  - t: MouseFast
+  - t: Mouse_fast
     tl: V
-  - t: '&msc SCRL_DOWN'
+  - t: '&msc SCRL_UP'
     tl: B
   - t: '&mkp MCLK'
     tl: Shift
@@ -3801,21 +3317,21 @@ layers:
     tl: Control
   - t: '&mkp MB5'
     tl: Layer
-  - t: ''
-    tl: System
-  - t: ''
-    tl: Control
   - t: Gui+X
+    tl: System
+  - t: Gui+C
+    tl: Control
+  - t: Gui+V
     tl: Shift
-  - t: '&msc SCRL_DOWN'
+  - t: '&msc SCRL_UP'
     tl: N
-  - t: '&msc SCRL_LEFT'
+  - t: '&mmv MOVE_LEFT'
     tl: M
   - t: '&mmv MOVE_UP'
     tl: ','
-  - t: '&msc SCRL_RIGHT'
+  - t: '&mmv MOVE_DOWN'
     tl: .
-  - t: '&mkp RCLK'
+  - t: '&mmv MOVE_RIGHT'
     tl: /
   - t: '&mkp MB5'
     tl: PgUp
@@ -3823,11 +3339,11 @@ layers:
     tl: MoErgo logo
   - t: ''
     tl: Home
-  - t: ''
+  - t: Gui+X
     tl: End
-  - t: ''
+  - t: Gui+C
     tl: ←
-  - t: ''
+  - t: Gui+V
     tl: →
   - t: '&mkp LCLK'
     tl: Bksp
@@ -3835,901 +3351,611 @@ layers:
     tl: Delete
   - t: '&mkp MB4'
     tl: Alt
-  - t: Gui+V
+  - t: ''
     tl: Alt
   - t: Mouse
     h: toggle
     type: held
     tl: Enter
-  - t: Gui+C
+  - t: ''
     tl: Space
-  - t: '&mmv MOVE_LEFT'
+  - t: LSFT
     tl: ↑
-  - t: '&mmv MOVE_DOWN'
+  - t: LGUI
     tl: ↓
-  - t: '&mmv MOVE_RIGHT'
-    tl: '['
-  - t: '&mkp MCLK'
-    tl: ']'
-  - t: APP
-    tl: PgDn
-  MouseSlow:
-  - t: ▽
-    type: trans
-    tl: F1
-  - t: ▽
-    type: trans
-    tl: F2
-  - t: ▽
-    type: trans
-    tl: F3
-  - t: ▽
-    type: trans
-    tl: F4
-  - t: ▽
-    type: trans
-    tl: F5
-  - t: ▽
-    type: trans
-    tl: F6
-  - t: ▽
-    type: trans
-    tl: F7
-  - t: ▽
-    type: trans
-    tl: F8
-  - t: ▽
-    type: trans
-    tl: F9
-  - t: ▽
-    type: trans
-    tl: F10
-  - t: ▽
-    type: trans
-    tl: '='
-  - t: ▽
-    type: trans
-    tl: '1'
-  - t: ▽
-    type: trans
-    tl: '2'
-  - t: ▽
-    type: trans
-    tl: '3'
-  - t: ▽
-    type: trans
-    tl: '4'
-  - t: ▽
-    type: trans
-    tl: '5'
-  - t: ▽
-    type: trans
-    tl: '6'
-  - t: ▽
-    type: trans
-    tl: '7'
-  - t: ▽
-    type: trans
-    tl: '8'
-  - t: ▽
-    type: trans
-    tl: '9'
-  - t: ▽
-    type: trans
-    tl: '0'
-  - t: ▽
-    type: trans
-    tl: '-'
-  - t: ▽
-    type: trans
-    tl: Tab
-  - t: ▽
-    type: trans
-    tl: Q
-  - t: ▽
-    type: trans
-    tl: W
-  - t: ▽
-    type: trans
-    tl: E
-  - t: ▽
-    type: trans
-    tl: R
-  - t: ▽
-    type: trans
-    tl: T
-  - t: ▽
-    type: trans
-    tl: Y
-  - t: ▽
-    type: trans
-    tl: U
-  - t: ▽
-    type: trans
-    tl: I
-  - t: ▽
-    type: trans
-    tl: O
-  - t: ▽
-    type: trans
-    tl: P
-  - t: ▽
-    type: trans
-    tl: \
-  - t: ▽
-    type: trans
-    tl: Esc
-  - t: ▽
-    type: trans
-    tl: A
-  - t: ▽
-    type: trans
-    tl: S
-  - t: ▽
-    type: trans
-    tl: D
-  - t: ▽
-    type: trans
-    tl: F
-  - t: ▽
-    type: trans
-    tl: G
-  - t: ▽
-    type: trans
-    tl: H
-  - t: ▽
-    type: trans
-    tl: J
-  - t: ▽
-    type: trans
-    tl: K
-  - type: held
-    tl: L
-  - t: ▽
-    type: trans
-    tl: ;
-  - t: ▽
-    type: trans
-    tl: ''''
-  - t: ▽
-    type: trans
-    tl: '`'
-  - t: ▽
-    type: trans
-    tl: Z
-  - t: ▽
-    type: trans
-    tl: X
-  - t: ▽
-    type: trans
-    tl: C
-  - t: ▽
-    type: trans
-    tl: V
-  - t: ▽
-    type: trans
-    tl: B
-  - t: ▽
-    type: trans
-    tl: Shift
-  - t: ▽
-    type: trans
-    tl: Control
-  - t: ▽
-    type: trans
-    tl: Layer
-  - t: ▽
-    type: trans
-    tl: System
-  - t: ▽
-    type: trans
-    tl: Control
-  - t: ▽
-    type: trans
-    tl: Shift
-  - t: ▽
-    type: trans
-    tl: N
-  - t: ▽
-    type: trans
-    tl: M
-  - t: ▽
-    type: trans
-    tl: ','
-  - t: ▽
-    type: trans
-    tl: .
-  - t: ▽
-    type: trans
-    tl: /
-  - t: ▽
-    type: trans
-    tl: PgUp
-  - t: ▽
-    type: trans
-    tl: MoErgo logo
-  - t: ▽
-    type: trans
-    tl: Home
-  - t: ▽
-    type: trans
-    tl: End
-  - t: ▽
-    type: trans
-    tl: ←
-  - t: ▽
-    type: trans
-    tl: →
-  - t: ▽
-    type: trans
-    tl: Bksp
-  - t: ▽
-    type: trans
-    tl: Delete
-  - t: ▽
-    type: trans
-    tl: Alt
-  - t: ▽
-    type: trans
-    tl: Alt
-  - type: held
-    tl: Enter
-  - t: ▽
-    type: trans
-    tl: Space
-  - t: ▽
-    type: trans
-    tl: ↑
-  - t: ▽
-    type: trans
-    tl: ↓
-  - t: ▽
-    type: trans
-    tl: '['
-  - t: ▽
-    type: trans
-    tl: ']'
-  - t: ▽
-    type: trans
-    tl: PgDn
-  MouseFast:
-  - t: ▽
-    type: trans
-    tl: F1
-  - t: ▽
-    type: trans
-    tl: F2
-  - t: ▽
-    type: trans
-    tl: F3
-  - t: ▽
-    type: trans
-    tl: F4
-  - t: ▽
-    type: trans
-    tl: F5
-  - t: ▽
-    type: trans
-    tl: F6
-  - t: ▽
-    type: trans
-    tl: F7
-  - t: ▽
-    type: trans
-    tl: F8
-  - t: ▽
-    type: trans
-    tl: F9
-  - t: ▽
-    type: trans
-    tl: F10
-  - t: ▽
-    type: trans
-    tl: '='
-  - t: ▽
-    type: trans
-    tl: '1'
-  - t: ▽
-    type: trans
-    tl: '2'
-  - t: ▽
-    type: trans
-    tl: '3'
-  - t: ▽
-    type: trans
-    tl: '4'
-  - t: ▽
-    type: trans
-    tl: '5'
-  - t: ▽
-    type: trans
-    tl: '6'
-  - t: ▽
-    type: trans
-    tl: '7'
-  - t: ▽
-    type: trans
-    tl: '8'
-  - t: ▽
-    type: trans
-    tl: '9'
-  - t: ▽
-    type: trans
-    tl: '0'
-  - t: ▽
-    type: trans
-    tl: '-'
-  - t: ▽
-    type: trans
-    tl: Tab
-  - t: ▽
-    type: trans
-    tl: Q
-  - t: ▽
-    type: trans
-    tl: W
-  - t: ▽
-    type: trans
-    tl: E
-  - t: ▽
-    type: trans
-    tl: R
-  - t: ▽
-    type: trans
-    tl: T
-  - t: ▽
-    type: trans
-    tl: Y
-  - t: ▽
-    type: trans
-    tl: U
-  - t: ▽
-    type: trans
-    tl: I
-  - t: ▽
-    type: trans
-    tl: O
-  - t: ▽
-    type: trans
-    tl: P
-  - t: ▽
-    type: trans
-    tl: \
-  - t: ▽
-    type: trans
-    tl: Esc
-  - t: ▽
-    type: trans
-    tl: A
-  - t: ▽
-    type: trans
-    tl: S
-  - t: ▽
-    type: trans
-    tl: D
-  - t: ▽
-    type: trans
-    tl: F
-  - t: ▽
-    type: trans
-    tl: G
-  - t: ▽
-    type: trans
-    tl: H
-  - type: held
-    tl: J
-  - t: ▽
-    type: trans
-    tl: K
-  - t: ▽
-    type: trans
-    tl: L
-  - t: ▽
-    type: trans
-    tl: ;
-  - t: ▽
-    type: trans
-    tl: ''''
-  - t: ▽
-    type: trans
-    tl: '`'
-  - t: ▽
-    type: trans
-    tl: Z
-  - t: ▽
-    type: trans
-    tl: X
-  - t: ▽
-    type: trans
-    tl: C
-  - t: ▽
-    type: trans
-    tl: V
-  - t: ▽
-    type: trans
-    tl: B
-  - t: ▽
-    type: trans
-    tl: Shift
-  - t: ▽
-    type: trans
-    tl: Control
-  - t: ▽
-    type: trans
-    tl: Layer
-  - t: ▽
-    type: trans
-    tl: System
-  - t: ▽
-    type: trans
-    tl: Control
-  - t: ▽
-    type: trans
-    tl: Shift
-  - t: ▽
-    type: trans
-    tl: N
-  - t: ▽
-    type: trans
-    tl: M
-  - t: ▽
-    type: trans
-    tl: ','
-  - t: ▽
-    type: trans
-    tl: .
-  - t: ▽
-    type: trans
-    tl: /
-  - t: ▽
-    type: trans
-    tl: PgUp
-  - t: ▽
-    type: trans
-    tl: MoErgo logo
-  - t: ▽
-    type: trans
-    tl: Home
-  - t: ▽
-    type: trans
-    tl: End
-  - t: ▽
-    type: trans
-    tl: ←
-  - t: ▽
-    type: trans
-    tl: →
-  - t: ▽
-    type: trans
-    tl: Bksp
-  - t: ▽
-    type: trans
-    tl: Delete
-  - t: ▽
-    type: trans
-    tl: Alt
-  - t: ▽
-    type: trans
-    tl: Alt
-  - type: held
-    tl: Enter
-  - t: ▽
-    type: trans
-    tl: Space
-  - t: ▽
-    type: trans
-    tl: ↑
-  - t: ▽
-    type: trans
-    tl: ↓
-  - t: ▽
-    type: trans
-    tl: '['
-  - t: ▽
-    type: trans
-    tl: ']'
-  - t: ▽
-    type: trans
-    tl: PgDn
-  MouseWarp:
-  - t: ▽
-    type: trans
-    tl: F1
-  - t: ▽
-    type: trans
-    tl: F2
-  - t: ▽
-    type: trans
-    tl: F3
-  - t: ▽
-    type: trans
-    tl: F4
-  - t: ▽
-    type: trans
-    tl: F5
-  - t: ▽
-    type: trans
-    tl: F6
-  - t: ▽
-    type: trans
-    tl: F7
-  - t: ▽
-    type: trans
-    tl: F8
-  - t: ▽
-    type: trans
-    tl: F9
-  - t: ▽
-    type: trans
-    tl: F10
-  - t: ▽
-    type: trans
-    tl: '='
-  - t: ▽
-    type: trans
-    tl: '1'
-  - t: ▽
-    type: trans
-    tl: '2'
-  - t: ▽
-    type: trans
-    tl: '3'
-  - t: ▽
-    type: trans
-    tl: '4'
-  - t: ▽
-    type: trans
-    tl: '5'
-  - t: ▽
-    type: trans
-    tl: '6'
-  - t: ▽
-    type: trans
-    tl: '7'
-  - t: ▽
-    type: trans
-    tl: '8'
-  - t: ▽
-    type: trans
-    tl: '9'
-  - t: ▽
-    type: trans
-    tl: '0'
-  - t: ▽
-    type: trans
-    tl: '-'
-  - t: ▽
-    type: trans
-    tl: Tab
-  - t: ▽
-    type: trans
-    tl: Q
-  - t: ▽
-    type: trans
-    tl: W
-  - t: ▽
-    type: trans
-    tl: E
-  - t: ▽
-    type: trans
-    tl: R
-  - t: ▽
-    type: trans
-    tl: T
-  - t: ▽
-    type: trans
-    tl: Y
-  - t: ▽
-    type: trans
-    tl: U
-  - t: ▽
-    type: trans
-    tl: I
-  - t: ▽
-    type: trans
-    tl: O
-  - t: ▽
-    type: trans
-    tl: P
-  - t: ▽
-    type: trans
-    tl: \
-  - t: ▽
-    type: trans
-    tl: Esc
-  - t: ▽
-    type: trans
-    tl: A
-  - t: ▽
-    type: trans
-    tl: S
-  - t: ▽
-    type: trans
-    tl: D
-  - t: ▽
-    type: trans
-    tl: F
-  - t: ▽
-    type: trans
-    tl: G
-  - t: ▽
-    type: trans
-    tl: H
-  - t: ▽
-    type: trans
-    tl: J
-  - type: held
-    tl: K
-  - t: ▽
-    type: trans
-    tl: L
-  - t: ▽
-    type: trans
-    tl: ;
-  - t: ▽
-    type: trans
-    tl: ''''
-  - t: ▽
-    type: trans
-    tl: '`'
-  - t: ▽
-    type: trans
-    tl: Z
-  - t: ▽
-    type: trans
-    tl: X
-  - t: ▽
-    type: trans
-    tl: C
-  - t: ▽
-    type: trans
-    tl: V
-  - t: ▽
-    type: trans
-    tl: B
-  - t: ▽
-    type: trans
-    tl: Shift
-  - t: ▽
-    type: trans
-    tl: Control
-  - t: ▽
-    type: trans
-    tl: Layer
-  - t: ▽
-    type: trans
-    tl: System
-  - t: ▽
-    type: trans
-    tl: Control
-  - t: ▽
-    type: trans
-    tl: Shift
-  - t: ▽
-    type: trans
-    tl: N
-  - t: ▽
-    type: trans
-    tl: M
-  - t: ▽
-    type: trans
-    tl: ','
-  - t: ▽
-    type: trans
-    tl: .
-  - t: ▽
-    type: trans
-    tl: /
-  - t: ▽
-    type: trans
-    tl: PgUp
-  - t: ▽
-    type: trans
-    tl: MoErgo logo
-  - t: ▽
-    type: trans
-    tl: Home
-  - t: ▽
-    type: trans
-    tl: End
-  - t: ▽
-    type: trans
-    tl: ←
-  - t: ▽
-    type: trans
-    tl: →
-  - t: ▽
-    type: trans
-    tl: Bksp
-  - t: ▽
-    type: trans
-    tl: Delete
-  - t: ▽
-    type: trans
-    tl: Alt
-  - t: ▽
-    type: trans
-    tl: Alt
-  - type: held
-    tl: Enter
-  - t: ▽
-    type: trans
-    tl: Space
-  - t: ▽
-    type: trans
-    tl: ↑
-  - t: ▽
-    type: trans
-    tl: ↓
-  - t: ▽
-    type: trans
-    tl: '['
-  - t: ▽
-    type: trans
-    tl: ']'
-  - t: ▽
-    type: trans
-    tl: PgDn
-  Gaming:
-  - t: ESC
-    tl: F1
-  - t: P
-    tl: F2
-  - t: O
-    tl: F3
-  - t: N
-    tl: F4
-  - t: BSPC
-    tl: F5
-  - t: F1
-    tl: F6
-  - t: F2
-    tl: F7
-  - t: F3
-    tl: F8
-  - t: F4
-    tl: F9
-  - t: F5
-    tl: F10
-  - t: M
-    tl: '='
-  - t: '6'
-    tl: '1'
-  - t: '7'
-    tl: '2'
-  - t: '8'
-    tl: '3'
-  - t: '9'
-    tl: '4'
-  - t: '0'
-    tl: '5'
-  - t: F6
-    tl: '6'
-  - t: F7
-    tl: '7'
-  - t: F8
-    tl: '8'
-  - t: F9
-    tl: '9'
-  - t: F10
-    tl: '0'
-  - t: F11
-    tl: '-'
-  - t: I
-    tl: Tab
-  - t: '1'
-    tl: Q
-  - t: '2'
-    tl: W
-  - t: '3'
-    tl: E
-  - t: '4'
-    tl: R
-  - t: '5'
-    tl: T
-  - t: Y
-    tl: Y
-  - t: U
-    tl: U
-  - t: I
-    tl: I
-  - t: O
-    tl: O
-  - t: P
-    tl: P
-  - t: F12
-    tl: \
-  - t: T
-    tl: Esc
-  - t: TAB
-    tl: A
-  - t: Q
-    tl: S
-  - t: W
-    tl: D
-  - t: E
-    tl: F
-  - t: R
-    tl: G
-  - t: H
-    tl: H
-  - t: J
-    tl: J
-  - t: K
-    tl: K
-  - t: L
-    tl: L
-  - t: SEMI
-    tl: ;
-  - t: SQT
-    tl: ''''
-  - t: G
-    tl: '`'
-  - t: LSHFT
-    tl: Z
-  - t: A
-    tl: X
-  - t: S
-    tl: C
-  - t: D
-    tl: V
-  - t: F
-    tl: B
-  - t: LSHFT
-    tl: Shift
   - t: LALT
-    tl: Control
-  - t: V
-    tl: Layer
-  - t: ESC
-    tl: System
-  - t: UP
-    tl: Control
-  - t: RET
-    tl: Shift
-  - t: N
-    tl: N
-  - t: M
-    tl: M
-  - t: COMMA
-    tl: ','
-  - t: DOT
-    tl: .
-  - t: FSLH
-    tl: /
-  - t: BSLH
-    tl: PgUp
-  - t: B
-    tl: MoErgo logo
-  - t: LCTRL
-    tl: Home
-  - t: Z
-    tl: End
-  - t: X
-    tl: ←
-  - t: C
-    tl: →
-  - t: SPACE
-    tl: Bksp
-  - t: LCTRL
-    tl: Delete
-  - t: RET
-    tl: Alt
-  - t: LEFT
-    tl: Alt
-  - t: DOWN
-    tl: Enter
-  - t: RIGHT
-    tl: Space
-  - t: MINUS
-    tl: ↑
-  - t: LBKT
-    tl: ↓
-  - t: RBKT
     tl: '['
-  - t: EQUAL
+  - t: LCTL
     tl: ']'
-  - t: GRAVE
+  - t: ''
+    tl: PgDn
+  System:
+  - t: ''
+    tl: F1
+  - t: ''
+    tl: F2
+  - t: ''
+    tl: F3
+  - t: ''
+    tl: F4
+  - t: ''
+    tl: F5
+  - t: ''
+    tl: F6
+  - t: ''
+    tl: F7
+  - t: ''
+    tl: F8
+  - t: ''
+    tl: F9
+  - t: ''
+    tl: F10
+  - t: ''
+    tl: '='
+  - t: ''
+    tl: '1'
+  - t: ''
+    tl: '2'
+  - t: ''
+    tl: '3'
+  - t: ''
+    tl: '4'
+  - t: ''
+    tl: '5'
+  - t: ''
+    tl: '6'
+  - t: ''
+    tl: '7'
+  - t: ''
+    tl: '8'
+  - t: ''
+    tl: '9'
+  - t: ''
+    tl: '0'
+  - t: ''
+    tl: '-'
+  - t: ''
+    tl: Tab
+  - t: Speed +
+    tl: Q
+  - t: Sat +
+    tl: W
+  - t: Hue +
+    tl: E
+  - t: Bright +
+    tl: R
+  - t: Effect +
+    tl: T
+  - t: Effect +
+    tl: Y
+  - t: Bright +
+    tl: U
+  - t: Hue +
+    tl: I
+  - t: Sat +
+    tl: O
+  - t: Speed +
+    tl: P
+  - t: ''
+    tl: \
+  - t: ''
+    tl: Esc
+  - t: Speed -
+    tl: A
+  - t: Sat -
+    tl: S
+  - t: Hue -
+    tl: D
+  - t: Bright -
+    tl: F
+  - t: Effect -
+    tl: G
+  - t: Effect -
+    tl: H
+  - t: Bright -
+    tl: J
+  - t: Hue -
+    tl: K
+  - t: Sat -
+    tl: L
+  - t: Speed -
+    tl: ;
+  - t: ''
+    tl: ''''
+  - t: ''
+    tl: '`'
+  - t: ''
+    tl: Z
+  - t: APP
+    tl: X
+  - t: PSCRN
+    tl: C
+  - t: PAUSE BREAK
+    tl: V
+  - t: Light on/off
+    tl: B
+  - t: Gui+Ctl+Q
+    tl: Shift
+  - t: SLEEP
+    tl: Control
+  - t: POWER
+    tl: Layer
+  - t: ''
+    tl: System
+  - t: '&linux_magic_sysrq'
+    tl: Control
+  - t: System
+    h: toggle
+    type: held
+    tl: Shift
+  - t: Light on/off
+    tl: N
+  - t: SLCK
+    tl: M
+  - t: KP NUM
+    tl: ','
+  - t: CAPS
+    tl: .
+  - t: Gui+Ctl+Q
+    tl: /
+  - t: SLEEP
+    tl: PgUp
+  - t: ''
+    tl: MoErgo logo
+  - t: ''
+    tl: Home
+  - t: ''
+    tl: End
+  - t: ''
+    tl: ←
+  - t: '&linux_magic_sysrq'
+    tl: →
+  - t: SLCK
+    tl: Bksp
+  - t: KP NUM
+    tl: Delete
+  - t: CAPS
+    tl: Alt
+  - t: APP
+    tl: Alt
+  - t: PSCRN
+    tl: Enter
+  - t: PAUSE BREAK
+    tl: Space
+  - t: LSFT
+    tl: ↑
+  - t: LGUI
+    tl: ↓
+  - t: LALT
+    tl: '['
+  - t: LCTL
+    tl: ']'
+  - t: POWER
+    tl: PgDn
+  Emoji:
+  - t: '&emoji_cloudy_macro'
+    s: '&emoji_cloudy_macro'
+    tl: F1
+  - t: '&emoji_mostly_cloudy_macro'
+    s: '&emoji_mostly_cloudy_macro'
+    tl: F2
+  - t: '&emoji_partly_cloudy_macro'
+    s: '&emoji_partly_cloudy_macro'
+    tl: F3
+  - t: '&emoji_mostly_sunny_macro'
+    s: '&emoji_mostly_sunny_macro'
+    tl: F4
+  - t: '&emoji_sunny_macro'
+    s: '&emoji_sunny_macro'
+    tl: F5
+  - t: '&emoji_new_moon_macro'
+    s: '&emoji_new_moon_macro'
+    tl: F6
+  - t: '&emoji_waning_crescent_moon_macro'
+    s: '&emoji_waxing_crescent_moon_macro'
+    tl: F7
+  - t: '&emoji_last_quarter_moon_macro'
+    s: '&emoji_first_quarter_moon_macro'
+    tl: F8
+  - t: '&emoji_waning_gibbous_moon_macro'
+    s: '&emoji_waxing_gibbous_moon_macro'
+    tl: F9
+  - t: '&emoji_full_moon_macro'
+    s: '&emoji_full_moon_macro'
+    tl: F10
+  - t: '&emoji_rainbow_macro'
+    s: '&emoji_rainbow_macro'
+    tl: '='
+  - t: '&emoji_light_skin_tone_macro'
+    s: '&emoji_light_skin_tone_macro'
+    tl: '1'
+  - t: '&emoji_medium_light_skin_tone_macro'
+    s: '&emoji_medium_light_skin_tone_macro'
+    tl: '2'
+  - t: '&emoji_medium_skin_tone_macro'
+    s: '&emoji_medium_skin_tone_macro'
+    tl: '3'
+  - t: '&emoji_medium_dark_skin_tone_macro'
+    s: '&emoji_medium_dark_skin_tone_macro'
+    tl: '4'
+  - t: '&emoji_dark_skin_tone_macro'
+    s: '&emoji_dark_skin_tone_macro'
+    tl: '5'
+  - t: '&emoji_tada_macro'
+    s: '&emoji_theme_party_face_macro'
+    tl: '6'
+  - t: '&emoji_theme_love_heart_macro'
+    s: '&emoji_theme_love_face_macro'
+    tl: '7'
+  - t: '&emoji_fire_macro'
+    s: '&emoji_theme_nature_water_macro'
+    tl: '8'
+  - t: '&emoji_muscle_macro'
+    s: '&emoji_theme_strength_lifting_macro'
+    tl: '9'
+  - t: '&emoji_person_climbing_macro'
+    s: '&emoji_theme_effort_juggle_macro'
+    tl: '0'
+  - t: '&emoji_nerd_macro'
+    s: '&emoji_lab_coat_macro'
+    tl: '-'
+  - t: '&emoji_left_arrow_macro'
+    s: '&emoji_left_arrow_macro'
+    tl: Tab
+  - t: '&emoji_bald_macro'
+    s: '&emoji_bald_macro'
+    tl: Q
+  - t: '&emoji_red_hair_macro'
+    s: '&emoji_red_hair_macro'
+    tl: W
+  - t: '&emoji_curly_hair_macro'
+    s: '&emoji_curly_hair_macro'
+    tl: E
+  - t: '&emoji_white_hair_macro'
+    s: '&emoji_white_hair_macro'
+    tl: R
+  - t: '&emoji_right_arrow_macro'
+    s: '&emoji_right_arrow_macro'
+    tl: T
+  - t: '&emoji_joy_macro'
+    s: '&emoji_rofl_macro'
+    tl: Y
+  - t: '&emoji_face_smile_up_macro'
+    s: '&emoji_face_smile_down_macro'
+    tl: U
+  - t: '&emoji_star_struck_macro'
+    s: '&emoji_love_struck_macro'
+    tl: I
+  - t: '&emoji_face_joke_wink_macro'
+    s: '&emoji_face_joke_tongue_macro'
+    tl: O
+  - t: '&emoji_face_fear_scared_macro'
+    s: '&emoji_face_fear_scream_macro'
+    tl: P
+  - t: '&emoji_shocked_face_macro'
+    s: '&emoji_face_surprise_dizzy_macro'
+    tl: \
+  - t: '&emoji_male_sign_macro'
+    s: '&emoji_male_sign_macro'
+    tl: Esc
+  - t: '&emoji_hair_style_preset'
+    tl: A
+  - t: '&emoji_skin_tone_preset'
+    tl: S
+  - t: '&emoji_gender_sign_preset'
+    tl: D
+  - t: LSHFT
+    h: sticky
+    tl: F
+  - t: '&emoji_female_sign_macro'
+    s: '&emoji_female_sign_macro'
+    tl: G
+  - t: '&emoji_snap_fingers_macro'
+    s: '&emoji_gesture_attention_wave_macro'
+    tl: H
+  - t: '&emoji_ok_hand_macro'
+    s: '&emoji_gesture_approval_cool_macro'
+    tl: J
+  - t: '&emoji_pray_macro'
+    s: '&emoji_saluting_face_macro'
+    tl: K
+  - t: '&emoji_sweat_smile_macro'
+    s: '&emoji_cold_sweat_macro'
+    tl: L
+  - t: '&emoji_disappointed_macro'
+    s: '&emoji_gesture_despair_cry_macro'
+    tl: ;
+  - t: '&emoji_thinking_macro'
+    s: '&emoji_monocle_face_macro'
+    tl: ''''
+  - t: '&emoji_old_man_macro'
+    s: '&emoji_old_man_macro'
+    tl: '`'
+  - t: '&emoji_man_macro'
+    s: '&emoji_man_macro'
+    tl: Z
+  - t: '&emoji_boy_macro'
+    s: '&emoji_boy_macro'
+    tl: X
+  - t: '&emoji_girl_macro'
+    s: '&emoji_girl_macro'
+    tl: C
+  - t: '&emoji_woman_macro'
+    s: '&emoji_woman_macro'
+    tl: V
+  - t: '&emoji_old_woman_macro'
+    s: '&emoji_old_woman_macro'
+    tl: B
+  - t: '&emoji_cityscape_macro'
+    s: '&emoji_cityscape_macro'
+    tl: Shift
+  - t: '&emoji_cityscape_dusk_macro'
+    s: '&emoji_cityscape_dusk_macro'
+    tl: Control
+  - t: '&emoji_cityscape_night_macro'
+    s: '&emoji_cityscape_night_macro'
+    tl: Layer
+  - t: '&emoji_theme_magic_wand_macro'
+    s: '&emoji_theme_magic_wizard_macro'
+    tl: System
+  - t: '&emoji_rocket_macro'
+    s: '&emoji_astronaut_macro'
+    tl: Control
+  - t: '&emoji_sparkles_macro'
+    s: '&emoji_theme_awesome_shine_macro'
+    tl: Shift
+  - t: '&emoji_person_tipping_hand_macro'
+    s: '&emoji_person_tipping_hand_macro'
+    tl: N
+  - t: '&emoji_person_gesturing_ok_macro'
+    s: '&emoji_person_gesturing_ok_macro'
+    tl: M
+  - t: '&emoji_person_bowing_macro'
+    s: '&emoji_person_bowing_macro'
+    tl: ','
+  - t: '&emoji_person_raising_hand_macro'
+    s: '&emoji_person_raising_hand_macro'
+    tl: .
+  - t: '&emoji_person_gesturing_no_macro'
+    s: '&emoji_person_gesturing_no_macro'
+    tl: /
+  - t: '&emoji_person_shrugging_macro'
+    s: '&emoji_theme_sigh_fail_macro'
+    tl: PgUp
+  - t: '&emoji_theme_game_dart_macro'
+    s: '&emoji_theme_game_dice_macro'
+    tl: MoErgo logo
+  - t: '&emoji_theme_trend_up_macro'
+    s: '&emoji_theme_trend_down_macro'
+    tl: Home
+  - t: '&emoji_baby_macro'
+    s: '&emoji_baby_macro'
+    tl: End
+  - t: '&emoji_baby_bottle_macro'
+    s: '&emoji_baby_bottle_macro'
+    tl: ←
+  - t: Emoji
+    h: toggle
+    type: held
+    tl: →
+  - t: '&emoji_zwj_macro'
+    s: '&emoji_zwj_macro'
+    tl: Bksp
+  - t: '&emoji_sunrise_macro'
+    s: '&emoji_sunrise_macro'
+    tl: Delete
+  - t: '&emoji_sunrise_mountains_macro'
+    s: '&emoji_sunrise_mountains_macro'
+    tl: Alt
+  - t: '&emoji_raised_hands_macro'
+    s: '&emoji_gesture_hands_clap_macro'
+    tl: Alt
+  - t: '&emoji_point_up_macro'
+    s: '&emoji_gesture_point_you_macro'
+    tl: Enter
+  - t: '&emoji_thumbs_up_macro'
+    s: '&emoji_gesture_thumbs_down_macro'
+    tl: Space
+  - t: '&emoji_check_macro'
+    s: '&emoji_check_macro'
+    tl: ↑
+  - t: '&emoji_100_macro'
+    s: '&emoji_100_macro'
+    tl: ↓
+  - t: '&emoji_warning_macro'
+    s: '&emoji_warning_macro'
+    tl: '['
+  - t: '&emoji_cross_macro'
+    s: '&emoji_cross_macro'
+    tl: ']'
+  - t: '&emoji_question_macro'
+    s: '&emoji_question_macro'
+    tl: PgDn
+  World:
+  - t: ''
+    tl: F1
+  - t: ''
+    tl: F2
+  - t: ''
+    tl: F3
+  - t: ''
+    tl: F4
+  - t: ''
+    tl: F5
+  - t: ''
+    tl: F6
+  - t: ''
+    tl: F7
+  - t: ''
+    tl: F8
+  - t: ''
+    tl: F9
+  - t: ''
+    tl: F10
+  - t: ''
+    tl: '='
+  - t: ''
+    tl: '1'
+  - t: ''
+    tl: '2'
+  - t: ''
+    tl: '3'
+  - t: ''
+    tl: '4'
+  - t: ''
+    tl: '5'
+  - t: ''
+    tl: '6'
+  - t: ''
+    tl: '7'
+  - t: ''
+    tl: '8'
+  - t: ''
+    tl: '9'
+  - t: ''
+    tl: '0'
+  - t: ''
+    tl: '-'
+  - t: ''
+    tl: Tab
+  - t: ''
+    tl: Q
+  - t: '&world_y_acute_lower_macro'
+    s: '&world_y_diaeresis_lower_macro'
+    tl: W
+  - t: '&world_o_acute_lower_macro'
+    s: '&world_o_tilde_lower_macro'
+    tl: E
+  - t: '&world_u_acute_lower_macro'
+    s: '&world_u_diaeresis_lower_macro'
+    tl: R
+  - t: '&world_sign_angle_degree_macro'
+    s: '&world_sign_angle_pi_macro'
+    tl: T
+  - t: ''
+    tl: Y
+  - t: ''
+    tl: U
+  - t: LALT
+    h: sticky
+    tl: I
+  - t: RALT
+    h: sticky
+    tl: O
+  - t: ''
+    tl: P
+  - t: ''
+    tl: \
+  - t: ''
+    tl: Esc
+  - t: '&world_consonants_cedilla_lower_macro'
+    s: '&world_consonants_eszett_lower_macro'
+    tl: A
+  - t: '&world_i_acute_lower_macro'
+    s: '&world_i_diaeresis_lower_macro'
+    tl: S
+  - t: '&world_a_acute_lower_macro'
+    s: '&world_a_tilde_lower_macro'
+    tl: D
+  - t: '&world_e_acute_lower_macro'
+    s: '&world_e_oe_lower_macro'
+    tl: F
+  - t: '&world_sign_dash_endash_macro'
+    s: '&world_sign_dash_emdash_macro'
+    tl: G
+  - t: ''
+    tl: H
+  - t: LSHFT
+    h: sticky
+    tl: J
+  - t: LCTRL
+    h: sticky
+    tl: K
+  - t: RCTRL
+    h: sticky
+    tl: L
+  - t: RSHFT
+    h: sticky
+    tl: ;
+  - t: ''
+    tl: ''''
+  - t: '&world_currency_dollar_lower_macro'
+    s: '&world_currency_yen_macro'
+    tl: '`'
+  - t: '&world_quotes_left_angle_lower_macro'
+    s: '&world_quotes_left_corner1_lower_macro'
+    tl: Z
+  - t: '&world_sign_landmark_section_macro'
+    s: '&world_sign_landmark_pilcrow_macro'
+    tl: X
+  - t: '&world_sign_ordinal_o_macro'
+    s: '&world_sign_ordinal_a_macro'
+    tl: C
+  - t: '&world_sign_exclaim_left_macro'
+    s: '&world_sign_exclaim_right_macro'
+    tl: V
+  - t: '&world_sign_question_left_macro'
+    s: '&world_sign_question_right_macro'
+    tl: B
+  - t: ''
+    tl: Shift
+  - t: ''
+    tl: Control
+  - t: ''
+    tl: Layer
+  - t: ''
+    tl: System
+  - t: ''
+    tl: Control
+  - t: ''
+    tl: Shift
+  - t: ''
+    tl: N
+  - t: ''
+    tl: M
+  - t: ''
+    tl: ','
+  - t: ''
+    tl: .
+  - t: ''
+    tl: /
+  - t: ''
+    tl: PgUp
+  - t: '&world_sign_copyright_regular_macro'
+    s: '&world_sign_trademark_regular_macro'
+    tl: MoErgo logo
+  - t: '&world_quotes_right_angle_lower_macro'
+    s: '&world_quotes_right_corner1_lower_macro'
+    tl: Home
+  - t: ''
+    tl: End
+  - t: ''
+    tl: ←
+  - t: ''
+    tl: →
+  - t: ''
+    tl: Bksp
+  - t: ''
+    tl: Delete
+  - t: ''
+    tl: Alt
+  - t: ''
+    tl: Alt
+  - t: ''
+    tl: Enter
+  - t: ''
+    tl: Space
+  - t: World
+    h: toggle
+    type: held
+    tl: ↑
+  - t: ''
+    tl: ↓
+  - t: ''
+    tl: '['
+  - t: ''
+    tl: ']'
+  - t: ''
     tl: PgDn
   Factory:
   - t: F1
@@ -4904,13 +4130,13 @@ layers:
     tl: F4
   - t: ''
     tl: F5
-  - t: KP NUM
+  - t: ''
     tl: F6
-  - t: KP SLASH
+  - t: ''
     tl: F7
-  - t: KP MULTIPLY
+  - t: ''
     tl: F8
-  - t: KP MINUS
+  - t: ''
     tl: F9
   - t: ''
     tl: F10
@@ -4926,106 +4152,113 @@ layers:
     tl: '4'
   - t: ''
     tl: '5'
-  - t: KP CLEAR
+  - t: ''
     tl: '6'
-  - t: KP 7
+  - t: ''
     tl: '7'
-  - t: KP 8
+  - t: ''
     tl: '8'
-  - t: KP 9
+  - t: ''
     tl: '9'
-  - t: KP MINUS
+  - t: ''
     tl: '0'
-  - t: FSLH
+  - t: ''
     tl: '-'
   - t: ''
     tl: Tab
-  - t: ''
+  - t: KP 1
     tl: Q
-  - t: ''
+  - t: KP 2
     tl: W
-  - t: ''
+  - t: KP 3
     tl: E
-  - t: ''
-    tl: R
-  - t: ''
-    tl: T
-  - t: KP LPAR
-    tl: Y
   - t: KP 4
-    tl: U
+    tl: R
   - t: KP 5
-    tl: I
+    tl: T
   - t: KP 6
+    tl: Y
+  - t: KP 7
+    tl: U
+  - t: KP 8
+    tl: I
+  - t: KP 9
     tl: O
-  - t: KP PLUS
+  - t: KP 0
     tl: P
-  - t: KP MULTIPLY
+  - t: ''
     tl: \
   - t: ''
     tl: Esc
-  - t: ''
+  - t: LCTL
+    h: sticky
     tl: A
-  - t: ''
+  - t: LALT
+    h: sticky
     tl: S
-  - t: ''
+  - t: LGUI
+    h: sticky
     tl: D
-  - t: ''
+  - t: LSFT
+    h: sticky
     tl: F
-  - t: ''
+  - t: KP MINUS
     tl: G
-  - t: KP RPAR
+  - t: KP SLASH
     tl: H
-  - t: KP 1
+  - t: LSFT
+    h: sticky
     tl: J
-  - t: KP 2
+  - t: LGUI
+    h: sticky
     tl: K
-  - t: KP 3
+  - t: LALT
+    h: sticky
     tl: L
-  - t: KP ENTER
+  - t: LCTL
+    h: sticky
     tl: ;
-  - t: KP EQUAL
+  - t: ''
     tl: ''''
-  - type: held
+  - t: ''
     tl: '`'
-  - t: ''
+  - t: KP LPAR
     tl: Z
-  - t: ''
+  - t: KP COMMA
     tl: X
-  - t: ''
+  - t: KP DOT
     tl: C
-  - t: ''
+  - t: KP RPAR
     tl: V
-  - t: ''
+  - t: KP PLUS
     tl: B
   - t: Function
     h: toggle
     tl: Shift
-  - t: ''
+  - type: held
     tl: Control
-  - t: ''
+  - t: RALT
     tl: Layer
-  - t: ''
+  - t: RALT
     tl: System
   - t: ''
     tl: Control
   - t: System
     h: toggle
     tl: Shift
-  - t: KP 0
+  - t: KP MULTIPLY
     tl: N
-  - t: KP 0
+  - t: KP NUM
     tl: M
-  - t: KP COMMA
+  - t: KP CLEAR
     tl: ','
-  - t: KP DOT
+  - t: KP EQUAL
     tl: .
   - t: KP ENTER
     tl: /
-  - t: ▽
-    type: trans
+  - t: ''
     tl: PgUp
-  - t: RALT
+  - t: ''
     tl: MoErgo logo
   - t: ''
     tl: Home
@@ -5062,6 +4295,723 @@ layers:
   - t: ''
     tl: ']'
   - t: ''
+    tl: PgDn
+  Mouse_slow:
+  - t: ▽
+    type: trans
+    tl: F1
+  - t: ▽
+    type: trans
+    tl: F2
+  - t: ▽
+    type: trans
+    tl: F3
+  - t: ▽
+    type: trans
+    tl: F4
+  - t: ▽
+    type: trans
+    tl: F5
+  - t: ▽
+    type: trans
+    tl: F6
+  - t: ▽
+    type: trans
+    tl: F7
+  - t: ▽
+    type: trans
+    tl: F8
+  - t: ▽
+    type: trans
+    tl: F9
+  - t: ▽
+    type: trans
+    tl: F10
+  - t: ▽
+    type: trans
+    tl: '='
+  - t: ▽
+    type: trans
+    tl: '1'
+  - t: ▽
+    type: trans
+    tl: '2'
+  - t: ▽
+    type: trans
+    tl: '3'
+  - t: ▽
+    type: trans
+    tl: '4'
+  - t: ▽
+    type: trans
+    tl: '5'
+  - t: ▽
+    type: trans
+    tl: '6'
+  - t: ▽
+    type: trans
+    tl: '7'
+  - t: ▽
+    type: trans
+    tl: '8'
+  - t: ▽
+    type: trans
+    tl: '9'
+  - t: ▽
+    type: trans
+    tl: '0'
+  - t: ▽
+    type: trans
+    tl: '-'
+  - t: ▽
+    type: trans
+    tl: Tab
+  - t: ▽
+    type: trans
+    tl: Q
+  - t: ▽
+    type: trans
+    tl: W
+  - t: ▽
+    type: trans
+    tl: E
+  - t: ▽
+    type: trans
+    tl: R
+  - t: ▽
+    type: trans
+    tl: T
+  - t: ▽
+    type: trans
+    tl: Y
+  - t: ▽
+    type: trans
+    tl: U
+  - t: ▽
+    type: trans
+    tl: I
+  - t: ▽
+    type: trans
+    tl: O
+  - t: ▽
+    type: trans
+    tl: P
+  - t: ▽
+    type: trans
+    tl: \
+  - t: ▽
+    type: trans
+    tl: Esc
+  - t: ▽
+    type: trans
+    tl: A
+  - t: ▽
+    type: trans
+    tl: S
+  - t: ▽
+    type: trans
+    tl: D
+  - t: ▽
+    type: trans
+    tl: F
+  - t: ▽
+    type: trans
+    tl: G
+  - t: ▽
+    type: trans
+    tl: H
+  - t: ▽
+    type: trans
+    tl: J
+  - t: ▽
+    type: trans
+    tl: K
+  - type: held
+    tl: L
+  - t: ▽
+    type: trans
+    tl: ;
+  - t: ▽
+    type: trans
+    tl: ''''
+  - t: ▽
+    type: trans
+    tl: '`'
+  - t: ▽
+    type: trans
+    tl: Z
+  - t: ▽
+    type: trans
+    tl: X
+  - t: ▽
+    type: trans
+    tl: C
+  - t: ▽
+    type: trans
+    tl: V
+  - t: ▽
+    type: trans
+    tl: B
+  - t: ▽
+    type: trans
+    tl: Shift
+  - t: ▽
+    type: trans
+    tl: Control
+  - t: ▽
+    type: trans
+    tl: Layer
+  - t: ▽
+    type: trans
+    tl: System
+  - t: ▽
+    type: trans
+    tl: Control
+  - t: ▽
+    type: trans
+    tl: Shift
+  - t: ▽
+    type: trans
+    tl: N
+  - t: ▽
+    type: trans
+    tl: M
+  - t: ▽
+    type: trans
+    tl: ','
+  - t: ▽
+    type: trans
+    tl: .
+  - t: ▽
+    type: trans
+    tl: /
+  - t: ▽
+    type: trans
+    tl: PgUp
+  - t: ▽
+    type: trans
+    tl: MoErgo logo
+  - t: ▽
+    type: trans
+    tl: Home
+  - t: ▽
+    type: trans
+    tl: End
+  - t: ▽
+    type: trans
+    tl: ←
+  - t: ▽
+    type: trans
+    tl: →
+  - t: ▽
+    type: trans
+    tl: Bksp
+  - t: ▽
+    type: trans
+    tl: Delete
+  - t: ▽
+    type: trans
+    tl: Alt
+  - t: ▽
+    type: trans
+    tl: Alt
+  - type: held
+    tl: Enter
+  - t: ▽
+    type: trans
+    tl: Space
+  - t: ▽
+    type: trans
+    tl: ↑
+  - t: ▽
+    type: trans
+    tl: ↓
+  - t: ▽
+    type: trans
+    tl: '['
+  - t: ▽
+    type: trans
+    tl: ']'
+  - t: ▽
+    type: trans
+    tl: PgDn
+  Mouse_fast:
+  - t: ▽
+    type: trans
+    tl: F1
+  - t: ▽
+    type: trans
+    tl: F2
+  - t: ▽
+    type: trans
+    tl: F3
+  - t: ▽
+    type: trans
+    tl: F4
+  - t: ▽
+    type: trans
+    tl: F5
+  - t: ▽
+    type: trans
+    tl: F6
+  - t: ▽
+    type: trans
+    tl: F7
+  - t: ▽
+    type: trans
+    tl: F8
+  - t: ▽
+    type: trans
+    tl: F9
+  - t: ▽
+    type: trans
+    tl: F10
+  - t: ▽
+    type: trans
+    tl: '='
+  - t: ▽
+    type: trans
+    tl: '1'
+  - t: ▽
+    type: trans
+    tl: '2'
+  - t: ▽
+    type: trans
+    tl: '3'
+  - t: ▽
+    type: trans
+    tl: '4'
+  - t: ▽
+    type: trans
+    tl: '5'
+  - t: ▽
+    type: trans
+    tl: '6'
+  - t: ▽
+    type: trans
+    tl: '7'
+  - t: ▽
+    type: trans
+    tl: '8'
+  - t: ▽
+    type: trans
+    tl: '9'
+  - t: ▽
+    type: trans
+    tl: '0'
+  - t: ▽
+    type: trans
+    tl: '-'
+  - t: ▽
+    type: trans
+    tl: Tab
+  - t: ▽
+    type: trans
+    tl: Q
+  - t: ▽
+    type: trans
+    tl: W
+  - t: ▽
+    type: trans
+    tl: E
+  - t: ▽
+    type: trans
+    tl: R
+  - t: ▽
+    type: trans
+    tl: T
+  - t: ▽
+    type: trans
+    tl: Y
+  - t: ▽
+    type: trans
+    tl: U
+  - t: ▽
+    type: trans
+    tl: I
+  - t: ▽
+    type: trans
+    tl: O
+  - t: ▽
+    type: trans
+    tl: P
+  - t: ▽
+    type: trans
+    tl: \
+  - t: ▽
+    type: trans
+    tl: Esc
+  - t: ▽
+    type: trans
+    tl: A
+  - t: ▽
+    type: trans
+    tl: S
+  - t: ▽
+    type: trans
+    tl: D
+  - t: ▽
+    type: trans
+    tl: F
+  - t: ▽
+    type: trans
+    tl: G
+  - t: ▽
+    type: trans
+    tl: H
+  - type: held
+    tl: J
+  - t: ▽
+    type: trans
+    tl: K
+  - t: ▽
+    type: trans
+    tl: L
+  - t: ▽
+    type: trans
+    tl: ;
+  - t: ▽
+    type: trans
+    tl: ''''
+  - t: ▽
+    type: trans
+    tl: '`'
+  - t: ▽
+    type: trans
+    tl: Z
+  - t: ▽
+    type: trans
+    tl: X
+  - t: ▽
+    type: trans
+    tl: C
+  - t: ▽
+    type: trans
+    tl: V
+  - t: ▽
+    type: trans
+    tl: B
+  - t: ▽
+    type: trans
+    tl: Shift
+  - t: ▽
+    type: trans
+    tl: Control
+  - t: ▽
+    type: trans
+    tl: Layer
+  - t: ▽
+    type: trans
+    tl: System
+  - t: ▽
+    type: trans
+    tl: Control
+  - t: ▽
+    type: trans
+    tl: Shift
+  - t: ▽
+    type: trans
+    tl: N
+  - t: ▽
+    type: trans
+    tl: M
+  - t: ▽
+    type: trans
+    tl: ','
+  - t: ▽
+    type: trans
+    tl: .
+  - t: ▽
+    type: trans
+    tl: /
+  - t: ▽
+    type: trans
+    tl: PgUp
+  - t: ▽
+    type: trans
+    tl: MoErgo logo
+  - t: ▽
+    type: trans
+    tl: Home
+  - t: ▽
+    type: trans
+    tl: End
+  - t: ▽
+    type: trans
+    tl: ←
+  - t: ▽
+    type: trans
+    tl: →
+  - t: ▽
+    type: trans
+    tl: Bksp
+  - t: ▽
+    type: trans
+    tl: Delete
+  - t: ▽
+    type: trans
+    tl: Alt
+  - t: ▽
+    type: trans
+    tl: Alt
+  - type: held
+    tl: Enter
+  - t: ▽
+    type: trans
+    tl: Space
+  - t: ▽
+    type: trans
+    tl: ↑
+  - t: ▽
+    type: trans
+    tl: ↓
+  - t: ▽
+    type: trans
+    tl: '['
+  - t: ▽
+    type: trans
+    tl: ']'
+  - t: ▽
+    type: trans
+    tl: PgDn
+  Mouse_warp:
+  - t: ▽
+    type: trans
+    tl: F1
+  - t: ▽
+    type: trans
+    tl: F2
+  - t: ▽
+    type: trans
+    tl: F3
+  - t: ▽
+    type: trans
+    tl: F4
+  - t: ▽
+    type: trans
+    tl: F5
+  - t: ▽
+    type: trans
+    tl: F6
+  - t: ▽
+    type: trans
+    tl: F7
+  - t: ▽
+    type: trans
+    tl: F8
+  - t: ▽
+    type: trans
+    tl: F9
+  - t: ▽
+    type: trans
+    tl: F10
+  - t: ▽
+    type: trans
+    tl: '='
+  - t: ▽
+    type: trans
+    tl: '1'
+  - t: ▽
+    type: trans
+    tl: '2'
+  - t: ▽
+    type: trans
+    tl: '3'
+  - t: ▽
+    type: trans
+    tl: '4'
+  - t: ▽
+    type: trans
+    tl: '5'
+  - t: ▽
+    type: trans
+    tl: '6'
+  - t: ▽
+    type: trans
+    tl: '7'
+  - t: ▽
+    type: trans
+    tl: '8'
+  - t: ▽
+    type: trans
+    tl: '9'
+  - t: ▽
+    type: trans
+    tl: '0'
+  - t: ▽
+    type: trans
+    tl: '-'
+  - t: ▽
+    type: trans
+    tl: Tab
+  - t: ▽
+    type: trans
+    tl: Q
+  - t: ▽
+    type: trans
+    tl: W
+  - t: ▽
+    type: trans
+    tl: E
+  - t: ▽
+    type: trans
+    tl: R
+  - t: ▽
+    type: trans
+    tl: T
+  - t: ▽
+    type: trans
+    tl: Y
+  - t: ▽
+    type: trans
+    tl: U
+  - t: ▽
+    type: trans
+    tl: I
+  - t: ▽
+    type: trans
+    tl: O
+  - t: ▽
+    type: trans
+    tl: P
+  - t: ▽
+    type: trans
+    tl: \
+  - t: ▽
+    type: trans
+    tl: Esc
+  - t: ▽
+    type: trans
+    tl: A
+  - t: ▽
+    type: trans
+    tl: S
+  - t: ▽
+    type: trans
+    tl: D
+  - t: ▽
+    type: trans
+    tl: F
+  - t: ▽
+    type: trans
+    tl: G
+  - t: ▽
+    type: trans
+    tl: H
+  - t: ▽
+    type: trans
+    tl: J
+  - type: held
+    tl: K
+  - t: ▽
+    type: trans
+    tl: L
+  - t: ▽
+    type: trans
+    tl: ;
+  - t: ▽
+    type: trans
+    tl: ''''
+  - t: ▽
+    type: trans
+    tl: '`'
+  - t: ▽
+    type: trans
+    tl: Z
+  - t: ▽
+    type: trans
+    tl: X
+  - t: ▽
+    type: trans
+    tl: C
+  - t: ▽
+    type: trans
+    tl: V
+  - t: ▽
+    type: trans
+    tl: B
+  - t: ▽
+    type: trans
+    tl: Shift
+  - t: ▽
+    type: trans
+    tl: Control
+  - t: ▽
+    type: trans
+    tl: Layer
+  - t: ▽
+    type: trans
+    tl: System
+  - t: ▽
+    type: trans
+    tl: Control
+  - t: ▽
+    type: trans
+    tl: Shift
+  - t: ▽
+    type: trans
+    tl: N
+  - t: ▽
+    type: trans
+    tl: M
+  - t: ▽
+    type: trans
+    tl: ','
+  - t: ▽
+    type: trans
+    tl: .
+  - t: ▽
+    type: trans
+    tl: /
+  - t: ▽
+    type: trans
+    tl: PgUp
+  - t: ▽
+    type: trans
+    tl: MoErgo logo
+  - t: ▽
+    type: trans
+    tl: Home
+  - t: ▽
+    type: trans
+    tl: End
+  - t: ▽
+    type: trans
+    tl: ←
+  - t: ▽
+    type: trans
+    tl: →
+  - t: ▽
+    type: trans
+    tl: Bksp
+  - t: ▽
+    type: trans
+    tl: Delete
+  - t: ▽
+    type: trans
+    tl: Alt
+  - t: ▽
+    type: trans
+    tl: Alt
+  - type: held
+    tl: Enter
+  - t: ▽
+    type: trans
+    tl: Space
+  - t: ▽
+    type: trans
+    tl: ↑
+  - t: ▽
+    type: trans
+    tl: ↓
+  - t: ▽
+    type: trans
+    tl: '['
+  - t: ▽
+    type: trans
+    tl: ']'
+  - t: ▽
+    type: trans
     tl: PgDn
   Magic:
   - t: Clear BT
@@ -5237,13 +5187,6 @@ combos:
   l:
   - QWERTY
   - Dvorak
-  - Typing
-  - LeftPinky
-  - LeftRingy
-  - LeftMiddy
-  - LeftIndex
-  - RightPinky
-  - RightRingy
 - p:
   - 56
   - 55
@@ -5253,13 +5196,6 @@ combos:
   l:
   - QWERTY
   - Dvorak
-  - Typing
-  - LeftPinky
-  - LeftRingy
-  - LeftMiddy
-  - LeftIndex
-  - RightPinky
-  - RightRingy
 - p:
   - 52
   - 53
@@ -5269,13 +5205,6 @@ combos:
   l:
   - QWERTY
   - Dvorak
-  - Typing
-  - LeftPinky
-  - LeftRingy
-  - LeftMiddy
-  - LeftIndex
-  - RightPinky
-  - RightRingy
 - p:
   - 57
   - 56
@@ -5285,55 +5214,27 @@ combos:
   l:
   - QWERTY
   - Dvorak
-  - Typing
-  - LeftPinky
-  - LeftRingy
-  - LeftMiddy
-  - LeftIndex
-  - RightPinky
-  - RightRingy
 - p:
-  - 53
-  - 70
-  k: '&mod_tab_chord LGUI 11'
+  - 52
+  - 69
+  k: '&mod_tab_chord LGUI 12'
   l:
   - QWERTY
   - Dvorak
-  - Typing
-  - LeftPinky
-  - LeftRingy
-  - LeftMiddy
-  - LeftIndex
-  - RightPinky
-  - RightRingy
 - p:
-  - 56
-  - 73
+  - 57
+  - 74
   k: Gui+Alt+Ctl+LSHFT
   l:
   - QWERTY
   - Dvorak
-  - Typing
-  - LeftPinky
-  - LeftRingy
-  - LeftMiddy
-  - LeftIndex
-  - RightPinky
-  - RightRingy
 - p:
   - 54
   - 71
-  k: '&mod_tab_chord LALT 11'
+  k: '&mod_tab_chord LALT 12'
   l:
   - QWERTY
   - Dvorak
-  - Typing
-  - LeftPinky
-  - LeftRingy
-  - LeftMiddy
-  - LeftIndex
-  - RightPinky
-  - RightRingy
 - p:
   - 55
   - 72
@@ -5341,44 +5242,23 @@ combos:
   l:
   - QWERTY
   - Dvorak
-  - Typing
-  - LeftPinky
-  - LeftRingy
-  - LeftMiddy
-  - LeftIndex
-  - RightPinky
-  - RightRingy
 - p:
+  - 53
   - 70
-  - 71
-  k: '&mod_tab_chord LCTL 11'
+  k: '&mod_tab_chord LCTL 12'
   l:
   - QWERTY
   - Dvorak
-  - Typing
-  - LeftPinky
-  - LeftRingy
-  - LeftMiddy
-  - LeftIndex
-  - RightPinky
-  - RightRingy
 - p:
+  - 56
   - 73
-  - 72
   k: Alt+Ctl+LSHFT
   l:
   - QWERTY
   - Dvorak
-  - Typing
-  - LeftPinky
-  - LeftRingy
-  - LeftMiddy
-  - LeftIndex
-  - RightPinky
-  - RightRingy
 - p:
   - 52
-  - 69
+  - 70
   k:
     t: '&sticky_key_oneshot LSFT'
     h: LSFT
@@ -5386,15 +5266,9 @@ combos:
   - QWERTY
   - Dvorak
   - Typing
-  - LeftPinky
-  - LeftRingy
-  - LeftMiddy
-  - LeftIndex
-  - RightPinky
-  - RightRingy
 - p:
   - 57
-  - 74
+  - 73
   k:
     t: '&sticky_key_oneshot RSFT'
     h: RSFT
@@ -5402,12 +5276,6 @@ combos:
   - QWERTY
   - Dvorak
   - Typing
-  - LeftPinky
-  - LeftRingy
-  - LeftMiddy
-  - LeftIndex
-  - RightPinky
-  - RightRingy
 - p:
   - 69
   - 70
@@ -5416,12 +5284,6 @@ combos:
   - QWERTY
   - Dvorak
   - Typing
-  - LeftPinky
-  - LeftRingy
-  - LeftMiddy
-  - LeftIndex
-  - RightPinky
-  - RightRingy
 - p:
   - 74
   - 73
@@ -5430,16 +5292,26 @@ combos:
   - QWERTY
   - Dvorak
   - Typing
-  - LeftPinky
-  - LeftRingy
-  - LeftMiddy
-  - LeftIndex
-  - RightPinky
-  - RightRingy
 - p:
-  - 52
+  - 53
+  - 71
+  k: CAPSLOCK
+  l:
+  - QWERTY
+  - Dvorak
+  - Typing
+- p:
+  - 56
+  - 72
+  k: CAPSLOCK
+  l:
+  - QWERTY
+  - Dvorak
+  - Typing
+- p:
   - 70
-  k: CAPSLOCK
+  - 71
+  k: Typing
   l:
   - QWERTY
   - Dvorak
@@ -5448,12 +5320,26 @@ combos:
   - LeftRingy
   - LeftMiddy
   - LeftIndex
-  - RightPinky
+  - RightIndex
+  - RightMiddy
   - RightRingy
+  - RightPinky
+  - Gaming
+  - Cursor
+  - Number
+  - Function
+  - Symbol
+  - Symbol_Dvorak
+  - Mouse
+  - System
+  - Emoji
+  - World
+  - Factory
+  - Lower
 - p:
-  - 57
   - 73
-  k: CAPSLOCK
+  - 72
+  k: Typing
   l:
   - QWERTY
   - Dvorak
@@ -5462,8 +5348,22 @@ combos:
   - LeftRingy
   - LeftMiddy
   - LeftIndex
-  - RightPinky
+  - RightIndex
+  - RightMiddy
   - RightRingy
+  - RightPinky
+  - Gaming
+  - Cursor
+  - Number
+  - Function
+  - Symbol
+  - Symbol_Dvorak
+  - Mouse
+  - System
+  - Emoji
+  - World
+  - Factory
+  - Lower
 - p:
   - 51
   - 68
@@ -5482,3 +5382,65 @@ combos:
   l:
   - QWERTY
   - Typing
+- p:
+  - 52
+  - 53
+  - 54
+  k:
+    t: QWERTY
+    h: toggle
+  l:
+  - QWERTY
+  - Dvorak
+  - Typing
+  - LeftPinky
+  - LeftRingy
+  - LeftMiddy
+  - LeftIndex
+  - RightIndex
+  - RightMiddy
+  - RightRingy
+  - RightPinky
+  - Gaming
+  - Cursor
+  - Number
+  - Function
+  - Symbol
+  - Symbol_Dvorak
+  - Mouse
+  - System
+  - Emoji
+  - World
+  - Factory
+  - Lower
+- p:
+  - 57
+  - 56
+  - 55
+  k:
+    t: QWERTY
+    h: toggle
+  l:
+  - QWERTY
+  - Dvorak
+  - Typing
+  - LeftPinky
+  - LeftRingy
+  - LeftMiddy
+  - LeftIndex
+  - RightIndex
+  - RightMiddy
+  - RightRingy
+  - RightPinky
+  - Gaming
+  - Cursor
+  - Number
+  - Function
+  - Symbol
+  - Symbol_Dvorak
+  - Mouse
+  - System
+  - Emoji
+  - World
+  - Factory
+  - Lower

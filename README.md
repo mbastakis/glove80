@@ -1,6 +1,6 @@
 # Glove80
 
-My Glove80 keymap: Sunaku's Glorious Engrammer v42-rc4, as set up in the
+My Glove80 keymap: Sunaku's Glorious Engrammer v52, as set up in the
 [Glove80 Layout Editor](https://my.moergo.com/glove80/#/layout/user/446f48b8-a21c-41dc-acec-89a60e99514b).
 The firmware is built locally in Docker and flashed with one command.
 
@@ -87,7 +87,7 @@ it again.
 | --- | --- |
 | Outer column: `F1` `=` `Tab` `Esc` (left), `F10` `-` `\` `'` (right) | That half's battery: four green is above 80%, three above 60%, two above 40%. Below 40% only the bottom key is lit, in yellow: charge soon |
 | `A` `S` `D` `F` / `J` `K` `L` `;`, dim | Home row mods: Ctrl, Alt, Cmd, Shift |
-| `Alt` (left thumb, lower row, outer), orange | Caps Lock is on (toggle: `Shift` + `Delete` on the left thumb, or `Shift` + `Enter` on the right) |
+| `Alt` (left thumb, lower row, outer), orange | Caps Lock is on (toggle: `Control` + `Alt` on either thumb) |
 
 **Holding a layer key**: the whole F-row shows the layer's colour as a badge.
 The layer's keys are coloured by what they do; keys outside these groups take
@@ -115,7 +115,7 @@ the layer's colour.
 | Red | System | `Shift` (right thumb) |
 | Cyan | World | `↑` |
 | Magenta | Emoji | `→` |
-| Lilac | Lower | `` ` `` or `PgUp` |
+| Lilac | Lower | `Control` (either thumb, upper row middle) |
 | Purple | Gaming | toggle: press `B` and `→` together. Lights only WASD (white), action keys and numbers (purple), and Space, Shift, Ctrl, Alt, Tab, Esc (dim); stays lit |
 
 In the Mouse layer, the F-row changes colour for slow (coral), fast (gold) and

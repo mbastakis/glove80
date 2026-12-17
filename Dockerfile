@@ -27,7 +27,9 @@ for patch in /config/patches/*.patch; do
   echo "Applying \$(basename "\$patch")" >&2
   git -C /src apply "\$patch"
 done
-nix-build /config/config --arg firmware 'import /src/default.nix {}' -j2 -o /tmp/combined --show-trace
+# One half at a time, one compiler at a time: the keymap is large enough that
+# two parallel builds run out of memory in a 2 GB Docker VM.
+nix-build /config/config --arg firmware 'import /src/default.nix {}' -j1 --cores 1 -o /tmp/combined --show-trace
 install -o "\$UID" -g "\$GID" /tmp/combined/glove80.uf2 /out/glove80.uf2
 EOF
 
