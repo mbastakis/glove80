@@ -22,6 +22,11 @@ COPY --chmod=755 <<EOF /bin/entrypoint.sh
 #!/usr/bin/env bash
 set -euo pipefail
 echo "Building Glove80 firmware with ${ZMK_REPO} ${ZMK_REF}" >&2
+shopt -s nullglob
+for patch in /config/patches/*.patch; do
+  echo "Applying \$(basename "\$patch")" >&2
+  git -C /src apply "\$patch"
+done
 nix-build /config/config --arg firmware 'import /src/default.nix {}' -j2 -o /tmp/combined --show-trace
 install -o "\$UID" -g "\$GID" /tmp/combined/glove80.uf2 /out/glove80.uf2
 EOF

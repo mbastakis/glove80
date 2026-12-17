@@ -21,6 +21,7 @@ The firmware is built locally in Docker and flashed with one command.
 | `config/keymap-drawer.yaml` | How `task draw` names keys in the diagrams |
 | `config/default.nix` | Builds both halves and joins them into one `glove80.uf2` |
 | `Dockerfile` | The toolchain, with the ZMK source set by `ZMK_REPO` and `ZMK_REF` in `Taskfile.yml` |
+| `patches/*.patch` | Changes applied to the ZMK source before each build |
 
 ## Build and flash
 
@@ -139,6 +140,18 @@ battery, Bluetooth and USB connection, and the active layers.
 The lights also turn off after 30 seconds idle. To change any of
 this, edit `config/lighting.json` and run `task lighting`, which rewrites the
 `underglow-layer` section of the keymap.
+
+## Patches
+
+`task build` applies every `patches/*.patch` to the ZMK source first.
+
+- `0001-usb-no-sof.patch` stops the left half dropping off USB until the cable
+  is replugged, while Bluetooth keeps working. MoErgo's firmware turns on USB
+  start-of-frame events, which ZMK doesn't use; when the processor is busy for
+  about 32 ms the USB driver switches USB off and never back on. ZMK removed the
+  setting in [zmkfirmware/zmk#3070](https://github.com/zmkfirmware/zmk/pull/3070).
+  Drop the patch once MoErgo's firmware includes that change. Only the left half
+  uses USB, so only the left half needs flashing for it.
 
 ## Firmware updates
 
