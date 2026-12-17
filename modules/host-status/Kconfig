@@ -1,0 +1,4 @@
+config ZMK_HOST_STATUS
+    bool "Send layer, battery and split link status over Raw HID"
+    depends on RAW_HID && ZMK_SPLIT_ROLE_CENTRAL && ZMK_SPLIT_BLE_CENTRAL_BATTERY_LEVEL_FETCHING
+    default y

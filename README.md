@@ -10,6 +10,7 @@ The firmware is built locally in Docker and flashed with one command.
 | --- | --- |
 | `config/glove80.keymap` | The ZMK keymap the firmware is built from, exported from the editor |
 | `config/glove80.conf` | Kconfig options (the editor's Advanced Configuration) |
+| `config/glove80_lh.conf` | Left-half-only options: right battery proxy, raw HID, ZMK Studio |
 | `config/layout.json` | The editor's own copy of the layout, to re-import it there |
 | `config/keycaps.json` | The legend printed on each physical keycap, by key position |
 | `config/info.json` | Key positions and their row/column names |
@@ -23,6 +24,7 @@ The firmware is built locally in Docker and flashed with one command.
 | `Dockerfile` | The toolchain, with the ZMK source set by `ZMK_REPO` and `ZMK_REF` in `Taskfile.yml` |
 | `patches/*.patch` | Changes applied to the ZMK source before each build |
 | `modules/underglow-output` | ZMK module: the `&ug_out` lighting behaviour for live Bluetooth and USB status |
+| `modules/host-status` | ZMK module: sends layer, both batteries and the halves link to the Mac over raw HID |
 
 ## Build and flash
 
@@ -156,6 +158,42 @@ battery, Bluetooth and USB connection, and the active layers.
 The lights also turn off after 30 seconds idle. To change any of
 this, edit `config/lighting.json` and run `task lighting`, which rewrites the
 `underglow-layer` section of the keymap.
+
+## On the Mac
+
+The left half reports to the Mac over USB or Bluetooth:
+
+- **Both batteries.** macOS shows the left battery; the right half's battery is
+  sent as a second battery (`CONFIG_ZMK_SPLIT_BLE_CENTRAL_BATTERY_LEVEL_PROXY`).
+- **Sketchybar.** `modules/host-status` sends a raw HID report (marker `0xF5`)
+  on every layer, battery or halves-link change. The `glove80` sketchybar item
+  in the dotfiles reads it and shows the layer (when not the base one), both
+  batteries, and red when the halves lose their link. It hides while the
+  keyboard isn't connected. Report layout: marker, version, layer bitmask
+  (4 bytes), left %, right %, linked flag, top layer index, layer name.
+- **KeyPeek.** The on-screen layer overlay
+  ([srwi/keypeek](https://github.com/srwi/keypeek), built from source by the
+  dotfiles) gets the active layer and pressed keys from
+  `zmk-keypeek-layer-notifier` over the same raw HID channel, and reads the
+  keymap through ZMK Studio (USB serial or Bluetooth). Studio locking is off so
+  KeyPeek connects without an unlock key. Don't save changes from Studio or
+  KeyPeek's key editor: they override `config/glove80.keymap` until the
+  keyboard's settings are reset. In KeyPeek's settings pick
+  `Glove80 Left [/dev/cu.usbmodem…]` and Connect; it doesn't remember the
+  device between launches.
+
+Two things about Studio are specific to this keymap's size:
+
+- `CONFIG_ZMK_BEHAVIOR_LOCAL_ID_TYPE_CRC16=y` is required. By default Studio
+  saves one settings entry per behaviour; with about 460 behaviours that fills
+  the left half's 32 KB settings storage and the right half stops linking.
+  Three pairs of behaviour names share a hash, so KeyPeek may mislabel those
+  keys; typing is unaffected.
+- The keyboard takes about 3 seconds to send the 17 KB keymap. The `keypeek`
+  formula in the Homebrew tap raises KeyPeek's 3-second limit to 15.
+
+Only the left half talks to the Mac, so all of this needs only the left half
+flashed.
 
 ## Patches
 
