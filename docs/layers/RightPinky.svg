@@ -629,11 +629,11 @@ text.tl { font-size: 9px; fill: #8a8f98; }
 <text x="0" y="-4" class="key tap">Mouse</text>
 <text x="-28" y="-28" class="key tl">Enter</text>
 </g>
-<g transform="translate(793, 397) rotate(-20.0)" class="key keypos-74">
-<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key side"/>
-<rect rx="4" ry="4" x="-24" y="-28" width="48" height="48" class="key"/>
-<text x="0" y="-4" class="key tap"><tspan style="font-size: 64%">Symbol_Dvo…</tspan></text>
-<text x="-28" y="-28" class="key tl">Space</text>
+<g transform="translate(793, 397) rotate(-20.0)" class="key trans keypos-74">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key trans side"/>
+<rect rx="4" ry="4" x="-24" y="-28" width="48" height="48" class="key trans"/>
+<text x="0" y="-4" class="key trans tap">▽</text>
+<text x="-28" y="-28" class="key trans tl">Space</text>
 </g>
 <g transform="translate(864, 352)" class="key keypos-75">
 <rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key side"/>

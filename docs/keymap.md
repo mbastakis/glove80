@@ -396,7 +396,6 @@ reach a layer.
 | / (R_C5R5) | `&right_index_tap KEY_RH_C5R5` |
 | Alt (R thumb) (R_T6) | `&right_index_tap KEY_RH_T6` |
 | Enter (R thumb) (R_T5) | `&mo LAY_RH_T5` |
-| Space (R thumb) (R_T4) | `&mo LAY_RH_T4` |
 | ↑ (R_C2R6) | `&mo LAY_RH_C2R6` |
 | ↓ (R_C3R6) | `&right_index_tap KEY_RH_C3R6` |
 | [ (R_C4R6) | `&right_index_tap KEY_RH_C4R6` |
@@ -442,7 +441,6 @@ reach a layer.
 | / (R_C5R5) | `&right_middy_tap KEY_RH_C5R5` |
 | Alt (R thumb) (R_T6) | `&right_middy_tap KEY_RH_T6` |
 | Enter (R thumb) (R_T5) | `&mo LAY_RH_T5` |
-| Space (R thumb) (R_T4) | `&mo LAY_RH_T4` |
 | ↑ (R_C2R6) | `&mo LAY_RH_C2R6` |
 | ↓ (R_C3R6) | `&right_middy_tap KEY_RH_C3R6` |
 | [ (R_C4R6) | `&right_middy_tap KEY_RH_C4R6` |
@@ -488,7 +486,6 @@ reach a layer.
 | / (R_C5R5) | `&right_ringy_tap KEY_RH_C5R5` |
 | Alt (R thumb) (R_T6) | `&right_ringy_tap KEY_RH_T6` |
 | Enter (R thumb) (R_T5) | `&mo LAY_RH_T5` |
-| Space (R thumb) (R_T4) | `&mo LAY_RH_T4` |
 | ↑ (R_C2R6) | `&mo LAY_RH_C2R6` |
 | ↓ (R_C3R6) | `&right_ringy_tap KEY_RH_C3R6` |
 | [ (R_C4R6) | `&right_ringy_tap KEY_RH_C4R6` |
@@ -534,7 +531,6 @@ reach a layer.
 | / (R_C5R5) | `&right_pinky_tap KEY_RH_C5R5` |
 | Alt (R thumb) (R_T6) | `&right_pinky_tap KEY_RH_T6` |
 | Enter (R thumb) (R_T5) | `&mo LAY_RH_T5` |
-| Space (R thumb) (R_T4) | `&mo LAY_RH_T4` |
 | ↑ (R_C2R6) | `&mo LAY_RH_C2R6` |
 | ↓ (R_C3R6) | `&right_pinky_tap KEY_RH_C3R6` |
 | [ (R_C4R6) | `&right_pinky_tap KEY_RH_C4R6` |

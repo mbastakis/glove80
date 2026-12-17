@@ -5156,17 +5156,7 @@
           }
         },
         {
-          "value": "Custom",
-          "params": [
-            {
-              "value": "&mo LAY_RH_T4"
-            }
-          ],
-          "decoration": {
-            "label": "Layer",
-            "icon": "fa-circle",
-            "background": "#d1c4e9"
-          }
+          "value": "&trans"
         },
         {
           "value": "Custom",
@@ -5814,17 +5804,7 @@
           }
         },
         {
-          "value": "Custom",
-          "params": [
-            {
-              "value": "&mo LAY_RH_T4"
-            }
-          ],
-          "decoration": {
-            "label": "Layer",
-            "icon": "fa-circle",
-            "background": "#d1c4e9"
-          }
+          "value": "&trans"
         },
         {
           "value": "Custom",
@@ -6472,17 +6452,7 @@
           }
         },
         {
-          "value": "Custom",
-          "params": [
-            {
-              "value": "&mo LAY_RH_T4"
-            }
-          ],
-          "decoration": {
-            "label": "Layer",
-            "icon": "fa-circle",
-            "background": "#d1c4e9"
-          }
+          "value": "&trans"
         },
         {
           "value": "Custom",
@@ -7130,17 +7100,7 @@
           }
         },
         {
-          "value": "Custom",
-          "params": [
-            {
-              "value": "&mo LAY_RH_T4"
-            }
-          ],
-          "decoration": {
-            "label": "Layer",
-            "icon": "fa-circle",
-            "background": "#d1c4e9"
-          }
+          "value": "&trans"
         },
         {
           "value": "Custom",

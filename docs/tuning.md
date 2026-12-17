@@ -19,6 +19,7 @@ setting overrides here` line.
 | Holding a home row Shift and letting go without typing should type the letter | Uncomment `#define SHIFT_FORGIVENESS` |
 | A same-hand shortcut (e.g. Cmd+S on the left) doesn't work | Comment out `#define ENFORCE_BILATERAL`, or use the other hand's mod |
 | Thumb layer keys type their tap when held too long and released | Leave `THUMB_FORGIVENESS` and `SPACE_FORGIVENESS` off. They also disable the per-key lighting for thumb layers |
+| `Space` (right thumb) does nothing while a right-hand home row mod is held | On the `RightIndex`, `RightMiddy`, `RightRingy` and `RightPinky` layers, `Space` must be `&trans`, not `&mo LAY_RH_T4`. Upstream uses `&mo`, so check after a keymap update |
 | Scrolling goes the wrong way | Comment out `#define NATURAL_SCROLLING` |
 
 `DIFFICULTY_LEVEL` 1 (slowest, 500) to 5 (fastest, 100) sets
