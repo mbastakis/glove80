@@ -505,23 +505,23 @@ text.tl { font-size: 9px; fill: #8a8f98; }
 <text x="0" y="-4" class="key trans tap">▽</text>
 <text x="-28" y="-28" class="key trans tl">Layer</text>
 </g>
-<g transform="translate(628, 456) rotate(-60.0)" class="key trans keypos-55">
-<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key trans side"/>
-<rect rx="4" ry="4" x="-24" y="-28" width="48" height="48" class="key trans"/>
-<text x="0" y="-4" class="key trans tap">▽</text>
-<text x="-28" y="-28" class="key trans tl">System</text>
+<g transform="translate(628, 456) rotate(-60.0)" class="key keypos-55">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key side"/>
+<rect rx="4" ry="4" x="-24" y="-28" width="48" height="48" class="key"/>
+<text x="0" y="-4" class="key tap"><tspan style="font-size: 64%">&amp;right_mid…</tspan></text>
+<text x="-28" y="-28" class="key tl">System</text>
 </g>
-<g transform="translate(672, 400) rotate(-45.0)" class="key trans keypos-56">
-<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key trans side"/>
-<rect rx="4" ry="4" x="-24" y="-28" width="48" height="48" class="key trans"/>
-<text x="0" y="-4" class="key trans tap">▽</text>
-<text x="-28" y="-28" class="key trans tl">Control</text>
+<g transform="translate(672, 400) rotate(-45.0)" class="key keypos-56">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key side"/>
+<rect rx="4" ry="4" x="-24" y="-28" width="48" height="48" class="key"/>
+<text x="0" y="-4" class="key tap">Lower</text>
+<text x="-28" y="-28" class="key tl">Control</text>
 </g>
-<g transform="translate(728, 356) rotate(-30.0)" class="key trans keypos-57">
-<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key trans side"/>
-<rect rx="4" ry="4" x="-24" y="-28" width="48" height="48" class="key trans"/>
-<text x="0" y="-4" class="key trans tap">▽</text>
-<text x="-28" y="-28" class="key trans tl">Shift</text>
+<g transform="translate(728, 356) rotate(-30.0)" class="key keypos-57">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key side"/>
+<rect rx="4" ry="4" x="-24" y="-28" width="48" height="48" class="key"/>
+<text x="0" y="-4" class="key tap">System</text>
+<text x="-28" y="-28" class="key tl">Shift</text>
 </g>
 <g transform="translate(800, 288)" class="key keypos-58">
 <rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key side"/>
@@ -617,49 +617,51 @@ text.tl { font-size: 9px; fill: #8a8f98; }
 <text x="0" y="-4" class="key trans tap">▽</text>
 <text x="-28" y="-28" class="key trans tl">Alt</text>
 </g>
-<g transform="translate(684, 488) rotate(-60.0)" class="key trans keypos-72">
-<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key trans side"/>
-<rect rx="4" ry="4" x="-24" y="-28" width="48" height="48" class="key trans"/>
-<text x="0" y="-4" class="key trans tap">▽</text>
-<text x="-28" y="-28" class="key trans tl">Alt</text>
+<g transform="translate(684, 488) rotate(-60.0)" class="key keypos-72">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key side"/>
+<rect rx="4" ry="4" x="-24" y="-28" width="48" height="48" class="key"/>
+<text x="0" y="-4" class="key tap"><tspan style="font-size: 64%">&amp;right_mid…</tspan></text>
+<text x="-28" y="-28" class="key tl">Alt</text>
 </g>
-<g transform="translate(730, 433) rotate(-40.0)" class="key trans keypos-73">
-<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key trans side"/>
-<rect rx="4" ry="4" x="-24" y="-28" width="48" height="48" class="key trans"/>
-<text x="0" y="-4" class="key trans tap">▽</text>
-<text x="-28" y="-28" class="key trans tl">Enter</text>
+<g transform="translate(730, 433) rotate(-40.0)" class="key keypos-73">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key side"/>
+<rect rx="4" ry="4" x="-24" y="-28" width="48" height="48" class="key"/>
+<text x="0" y="-4" class="key tap">Mouse</text>
+<text x="-28" y="-28" class="key tl">Enter</text>
 </g>
-<g transform="translate(793, 397) rotate(-20.0)" class="key trans keypos-74">
-<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key trans side"/>
-<rect rx="4" ry="4" x="-24" y="-28" width="48" height="48" class="key trans"/>
-<text x="0" y="-4" class="key trans tap">▽</text>
-<text x="-28" y="-28" class="key trans tl">Space</text>
+<g transform="translate(793, 397) rotate(-20.0)" class="key keypos-74">
+<rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key side"/>
+<rect rx="4" ry="4" x="-24" y="-28" width="48" height="48" class="key"/>
+<text x="0" y="-4" class="key tap"><tspan style="font-size: 64%">Symbol_Dvo…</tspan></text>
+<text x="-28" y="-28" class="key tl">Space</text>
 </g>
 <g transform="translate(864, 352)" class="key keypos-75">
 <rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key side"/>
 <rect rx="4" ry="4" x="-24" y="-28" width="48" height="48" class="key"/>
-<text x="0" y="-4" class="key tap">
-<tspan x="0" dy="-0.6em" style="font-size: 64%">&amp;right_mid…</tspan><tspan x="0" dy="1.2em" style="font-size: 64%">PAGE_UP</tspan>
-</text>
+<text x="0" y="-4" class="key tap">World</text>
 <text x="-28" y="-28" class="key tl">↑</text>
 </g>
 <g transform="translate(928, 352)" class="key keypos-76">
 <rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key side"/>
 <rect rx="4" ry="4" x="-24" y="-28" width="48" height="48" class="key"/>
-<text x="0" y="-4" class="key tap"><tspan style="font-size: 64%">&amp;right_mid…</tspan></text>
+<text x="0" y="-4" class="key tap">
+<tspan x="0" dy="-0.6em" style="font-size: 64%">&amp;right_mid…</tspan><tspan x="0" dy="1.2em" style="font-size: 64%">LBKT</tspan>
+</text>
 <text x="-28" y="-28" class="key tl">↓</text>
 </g>
 <g transform="translate(992, 352)" class="key keypos-77">
 <rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key side"/>
 <rect rx="4" ry="4" x="-24" y="-28" width="48" height="48" class="key"/>
-<text x="0" y="-4" class="key tap"><tspan style="font-size: 64%">&amp;right_mid…</tspan></text>
+<text x="0" y="-4" class="key tap">
+<tspan x="0" dy="-0.6em" style="font-size: 64%">&amp;right_mid…</tspan><tspan x="0" dy="1.2em" style="font-size: 64%">RBKT</tspan>
+</text>
 <text x="-28" y="-28" class="key tl">[</text>
 </g>
 <g transform="translate(1056, 384)" class="key keypos-78">
 <rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key side"/>
 <rect rx="4" ry="4" x="-24" y="-28" width="48" height="48" class="key"/>
 <text x="0" y="-4" class="key tap">
-<tspan x="0" dy="-0.6em" style="font-size: 64%">&amp;right_mid…</tspan><tspan x="0" dy="1.2em" style="font-size: 64%">PG_DN</tspan>
+<tspan x="0" dy="-0.6em" style="font-size: 64%">&amp;right_mid…</tspan><tspan x="0" dy="1.2em" style="font-size: 64%">GRAVE</tspan>
 </text>
 <text x="-28" y="-28" class="key tl">]</text>
 </g>
@@ -668,6 +670,28 @@ text.tl { font-size: 9px; fill: #8a8f98; }
 <rect rx="4" ry="4" x="-24" y="-28" width="48" height="48" class="key trans"/>
 <text x="0" y="-4" class="key trans tap">▽</text>
 <text x="-28" y="-28" class="key trans tl">PgDn</text>
+</g>
+<g class="combo combopos-0">
+<rect rx="6" ry="6" x="431" y="447" width="28" height="26" class="combo"/>
+<text x="445" y="460" class="combo tap">Typing</text>
+</g>
+<g class="combo combopos-1">
+<rect rx="6" ry="6" x="693" y="447" width="28" height="26" class="combo"/>
+<text x="707" y="460" class="combo tap">Typing</text>
+</g>
+<g class="combo combopos-2">
+<path d="M476,404 l-36,-33" class="combo"/>
+<path d="M476,404 l33,36" class="combo"/>
+<rect rx="6" ry="6" x="462" y="391" width="28" height="26" class="combo"/>
+<text x="476" y="404" class="combo tap">QWERTY</text>
+<text x="476" y="415" class="combo hold">toggle</text>
+</g>
+<g class="combo combopos-3">
+<path d="M676,404 l36,-33" class="combo"/>
+<path d="M676,404 l-33,36" class="combo"/>
+<rect rx="6" ry="6" x="662" y="391" width="28" height="26" class="combo"/>
+<text x="676" y="404" class="combo tap">QWERTY</text>
+<text x="676" y="415" class="combo hold">toggle</text>
 </g>
 </g>
 </g>

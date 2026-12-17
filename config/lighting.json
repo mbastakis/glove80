@@ -7,9 +7,9 @@
     "Symbol": "00FF00",
     "Symbol_Dvorak": "00FF00",
     "Mouse": "FF80BF",
-    "MouseSlow": "FF7C4D",
-    "MouseFast": "FFD900",
-    "MouseWarp": "80FF00",
+    "Mouse_slow": "FF7C4D",
+    "Mouse_fast": "FFD900",
+    "Mouse_warp": "80FF00",
     "System": "FF0000",
     "World": "00FFFF",
     "Emoji": "FF00FF",
@@ -115,9 +115,9 @@
     ]
   },
   "badge_only": [
-    "MouseSlow",
-    "MouseFast",
-    "MouseWarp",
+    "Mouse_slow",
+    "Mouse_fast",
+    "Mouse_warp",
     "Factory"
   ],
   "output_status": {

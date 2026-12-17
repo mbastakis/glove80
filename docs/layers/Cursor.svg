@@ -446,13 +446,11 @@ text.tl { font-size: 9px; fill: #8a8f98; }
 <g transform="translate(424, 356) rotate(30.0)" class="key keypos-52">
 <rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key side"/>
 <rect rx="4" ry="4" x="-24" y="-28" width="48" height="48" class="key"/>
-<text x="0" y="-4" class="key tap">Sft+TAB</text>
 <text x="-28" y="-28" class="key tl">Shift</text>
 </g>
 <g transform="translate(480, 400) rotate(45.0)" class="key keypos-53">
 <rect rx="6" ry="6" x="-30" y="-30" width="60" height="60" class="key side"/>
 <rect rx="4" ry="4" x="-24" y="-28" width="48" height="48" class="key"/>
-<text x="0" y="-4" class="key tap">TAB</text>
 <text x="-28" y="-28" class="key tl">Control</text>
 </g>
 <g transform="translate(524, 456) rotate(60.0)" class="key keypos-54">
@@ -637,6 +635,28 @@ text.tl { font-size: 9px; fill: #8a8f98; }
 <rect rx="4" ry="4" x="-24" y="-28" width="48" height="48" class="key"/>
 <text x="0" y="-4" class="key tap">Gui+K</text>
 <text x="-28" y="-28" class="key tl">PgDn</text>
+</g>
+<g class="combo combopos-0">
+<rect rx="6" ry="6" x="431" y="447" width="28" height="26" class="combo"/>
+<text x="445" y="460" class="combo tap">Typing</text>
+</g>
+<g class="combo combopos-1">
+<rect rx="6" ry="6" x="693" y="447" width="28" height="26" class="combo"/>
+<text x="707" y="460" class="combo tap">Typing</text>
+</g>
+<g class="combo combopos-2">
+<path d="M476,404 l-36,-33" class="combo"/>
+<path d="M476,404 l33,36" class="combo"/>
+<rect rx="6" ry="6" x="462" y="391" width="28" height="26" class="combo"/>
+<text x="476" y="404" class="combo tap">QWERTY</text>
+<text x="476" y="415" class="combo hold">toggle</text>
+</g>
+<g class="combo combopos-3">
+<path d="M676,404 l36,-33" class="combo"/>
+<path d="M676,404 l-33,36" class="combo"/>
+<rect rx="6" ry="6" x="662" y="391" width="28" height="26" class="combo"/>
+<text x="676" y="404" class="combo tap">QWERTY</text>
+<text x="676" y="415" class="combo hold">toggle</text>
 </g>
 </g>
 </g>
