@@ -1,0 +1,34 @@
+# SPDX-License-Identifier: MIT
+
+description: |
+  Underglow colour for one output's live state. The parameter is a Bluetooth
+  profile number, or 255 for USB.
+
+compatible: "zmk,behavior-underglow-output"
+
+include: one_param.yaml
+
+properties:
+  active-color:
+    type: int
+    default: 0xFFFFFF
+    description: Connected and receiving the keystrokes
+  connected-color:
+    type: int
+    default: 0x00FF00
+    description: Connected, but another output is in use
+  paired-color:
+    type: int
+    default: 0xFF0000
+    description: Bluetooth paired but not connected; USB power without data
+  unused-color:
+    type: int
+    default: 0x2A0C52
+    description: Bluetooth profile empty; no USB cable
+  pairing-color:
+    type: int
+    default: 0x0000FF
+    description: Blinks while the selected profile is empty and waiting to pair
+  blink-ms:
+    type: int
+    default: 400

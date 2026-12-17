@@ -120,6 +120,15 @@
     "MouseWarp",
     "Factory"
   ],
+  "output_status": {
+    "description": "Colours of `&ug_out N` keys: the live state of Bluetooth profile N, or of USB for 255. Used in guides below.",
+    "active": "FFFFFF",
+    "connected": "00FF00",
+    "paired": "FF0000",
+    "unused": "2A0C52",
+    "pairing": "0000FF",
+    "blink_ms": 400
+  },
   "guides": {
     "Magic": {
       "0": "FF0000",
@@ -141,11 +150,11 @@
       "45": "FF8000",
       "46": "FFFF00",
       "63": "FFFF00",
-      "52": "0000FF",
-      "53": "0000FF",
-      "69": "0000FF",
-      "70": "0000FF",
-      "71": "00FF00"
+      "52": "&ug_out 2",
+      "53": "&ug_out 3",
+      "69": "&ug_out 0",
+      "70": "&ug_out 1",
+      "71": "&ug_out 255"
     }
   },
   "groups": [

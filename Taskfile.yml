@@ -33,6 +33,8 @@ tasks:
       - config/glove80.keymap
       - config/glove80.conf
       - config/default.nix
+      - patches/*.patch
+      - modules/**/*
       - Dockerfile
       - Taskfile.yml
     generates:

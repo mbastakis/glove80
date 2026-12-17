@@ -21,6 +21,8 @@ The firmware is built locally in Docker and flashed with one command.
 | `config/keymap-drawer.yaml` | How `task draw` names keys in the diagrams |
 | `config/default.nix` | Builds both halves and joins them into one `glove80.uf2` |
 | `Dockerfile` | The toolchain, with the ZMK source set by `ZMK_REPO` and `ZMK_REF` in `Taskfile.yml` |
+| `patches/*.patch` | Changes applied to the ZMK source before each build |
+| `modules/underglow-output` | ZMK module: the `&ug_out` lighting behaviour for live Bluetooth and USB status |
 
 ## Build and flash
 
@@ -124,8 +126,8 @@ full colour.
 
 | Colour | Keys | Does |
 | --- | --- | --- |
-| Blue | `Bksp`, `Delete`, `Shift`, `Control` (left thumb) | Bluetooth device 1-4 |
-| Green | `Alt` (left thumb, lower row, outer) | USB |
+| Live status | `Bksp`, `Delete`, `Shift`, `Control` (left thumb) | Bluetooth device 1-4 |
+| Live status | `Alt` (left thumb, lower row, outer) | USB |
 | Red | `F1`, `F10` | Clear this / all Bluetooth pairings |
 | Orange | `Esc`, `'` | Bootloader (flash mode) |
 | Yellow | `` ` ``, `PgUp` | Restart |
@@ -133,12 +135,39 @@ full colour.
 | Purple | `W`-`T`, `S`-`G` | Lighting controls: saturation, hue, brightness, on/off, effect |
 | White | `=`, `1`, `Layer` (left thumb) | Switch to QWERTY, Dvorak, Factory |
 
+The Bluetooth and USB keys show each connection's state while Magic is held:
+
+| Colour | Bluetooth key | USB key |
+| --- | --- | --- |
+| White | Connected, and typing goes here | Connected, and typing goes here |
+| Green | Connected, but typing goes elsewhere | Connected, but typing goes elsewhere |
+| Red | Paired, not connected | Power only: the cable or port carries no data |
+| Dim purple | Empty | No cable |
+| Blinking blue | Selected and empty: waiting to pair | |
+
+Selecting USB only sets a preference. While USB carries no data the keyboard
+types over the selected Bluetooth device, and the USB key shows red or dim
+purple, never white. The colours and blink speed are `output_status` in
+`config/lighting.json`; the code is `modules/underglow-output`.
+
 Tapping Magic (not holding) shows MoErgo's status display for a few seconds:
 battery, Bluetooth and USB connection, and the active layers.
 
 The lights also turn off after 30 seconds idle. To change any of
 this, edit `config/lighting.json` and run `task lighting`, which rewrites the
 `underglow-layer` section of the keymap.
+
+## Patches
+
+`task build` applies every `patches/*.patch` to the ZMK source first.
+
+- `0001-usb-no-sof.patch` stops the left half dropping off USB until the cable
+  is replugged, while Bluetooth keeps working. MoErgo's firmware turns on USB
+  start-of-frame events, which ZMK doesn't use; when the processor is busy for
+  about 32 ms the USB driver switches USB off and never back on. ZMK removed the
+  setting in [zmkfirmware/zmk#3070](https://github.com/zmkfirmware/zmk/pull/3070).
+  Drop the patch once MoErgo's firmware includes that change. Only the left half
+  uses USB, so only the left half needs flashing for it.
 
 ## Firmware updates
 
