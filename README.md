@@ -167,9 +167,9 @@ The left half reports to the Mac over USB or Bluetooth:
   sent as a second battery (`CONFIG_ZMK_SPLIT_BLE_CENTRAL_BATTERY_LEVEL_PROXY`).
 - **Sketchybar.** `modules/host-status` sends a raw HID report (marker `0xF5`)
   on every layer, battery or halves-link change. The `glove80` sketchybar item
-  in the dotfiles reads it and shows the layer (when not the base one), both
-  batteries, and red when the halves lose their link. It hides while the
-  keyboard isn't connected. Report layout: marker, version, layer bitmask
+  in the dotfiles shows only warnings from it: yellow with the level when a half
+  is at 20% or below, and red when the halves have been apart for 15 seconds.
+  Otherwise it stays hidden. Report layout: marker, version, layer bitmask
   (4 bytes), left %, right %, linked flag, top layer index, layer name.
 - **KeyPeek.** The on-screen layer overlay
   ([srwi/keypeek](https://github.com/srwi/keypeek), built from source by the
